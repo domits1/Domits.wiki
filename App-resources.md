@@ -1,0 +1,1 @@
+All resources (research) needed for app below 
