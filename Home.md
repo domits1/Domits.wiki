@@ -16,20 +16,20 @@ Before you start, ensure you have [Node.js](https://nodejs.org/) installed on yo
 
 Open your terminal and run the following command to clone the develop branch of the Domits repository:
 
-git clone -b develop https://github.com/your-username/domits.git
+`git clone -b develop https://github.com/your-username/domits.git`
 Replace your-username with your actual GitHub username.
 
 ### Navigate to the Project Directory:
-cd domits
+`cd domits`
 
 Install Dependencies:
 Run the following command to install the project dependencies:
-npm install
+`npm install`
 This installs all the dependencies listed in the package.json file.
 
 Run the Project
 Now that you have cloned the repository and installed the dependencies, you can run the project using the following command:
-npm start
+`npm start`
 
 This command starts the development server, and you can view the application in your web browser by navigating to http://localhost:3000.
 
@@ -41,10 +41,10 @@ npm run build
 
 
 ### Run Tests:
-npm test
+`npm test`
 
 ### Eject from Create React App:
-npm run eject
+`npm run eject`
 
 ## Development Environment
 Node.js version: >=14.0.0* 
