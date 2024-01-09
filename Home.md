@@ -35,18 +35,18 @@ This command starts the development server, and you can view the application in 
 
 ##Additional Commands
 
-###Build the Project:
+### Build the Project:
 
 npm run build
 
 
-###Run Tests:
+### Run Tests:
 npm test
 
-###Eject from Create React App:
+### Eject from Create React App:
 npm run eject
 
-##Development Environment
+## Development Environment
 Node.js version: >=14.0.0* 
 React version: ^18.2.0* 
 
