@@ -1,5 +1,5 @@
 ## 📱  **App**
-* 
+* [App resources](https://github.com/domits1/Domits/wiki/App-resources)
 
 ## 💻  **Web**
 * [Code conventions](https://github.com/domits1/Domits/wiki/Code-conventions)
