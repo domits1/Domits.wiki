@@ -3,6 +3,7 @@
 
 ## 💻  **Web**
 * [Code conventions](https://github.com/domits1/Domits/wiki/Code-conventions)
+* [Web resources](https://github.com/domits1/Domits/wiki/Web-resources)
 
 ## 📈  **Testing**
 * [Introduction Cypress](https://github.com/domits1/Domits/wiki/Introduction-Cypress)
