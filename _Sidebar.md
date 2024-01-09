@@ -6,3 +6,4 @@
 
 ## 📈  **Testing**
 * [Introduction Cypress](https://github.com/domits1/Domits/wiki/Introduction-Cypress)
+* [Testing resources](https://github.com/domits1/Domits/wiki/Testing-resources)
