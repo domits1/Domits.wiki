@@ -1,4 +1,4 @@
-# Code Conventions for Domits a React JavaScript Project
+# Code Conventions for Domits
 ## Introduction
 Code conventions are essential for maintaining a consistent and readable codebase in any software project. This wiki outlines the conventions to be followed in a React JavaScript project. The primary focus is on organizing folder structures, with an emphasis on lowercase folder names and uppercase JavaScript file names.
 
