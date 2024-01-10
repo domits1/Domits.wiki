@@ -27,10 +27,13 @@ Uppercase JavaScript Files: JavaScript files, especially those containing React 
 
 - src/
   - components/
-    - header/
-      - logo/
+    - Header.js
+    - Logo.js
   - pages/
+    - HomePage.js
   - styles/
+    - main.css
+
 
 
 ## Naming Conventions
