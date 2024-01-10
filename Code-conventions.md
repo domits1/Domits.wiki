@@ -1,6 +1,6 @@
 # Code Conventions for Domits
 ## Introduction
-Code conventions are essential for maintaining a consistent and readable codebase in any software project. This wiki outlines the conventions to be followed in a React JavaScript project. The primary focus is on organizing folder structures, with an emphasis on lowercase folder names and uppercase JavaScript file names.
+Code conventions are essential for maintaining a consistent and readable codebase in any software project. This wiki outlines the conventions to be followed in a Domits. The primary focus is on organizing folder structures, with an emphasis on lowercase folder names and uppercase JavaScript file names.
 
 ## Folder Structure
 The project follows a standardized folder structure to enhance organization and maintainability. Key conventions include:
@@ -8,12 +8,13 @@ The project follows a standardized folder structure to enhance organization and 
 Lowercase Folders: All folder names within the project should be in lowercase. This applies to both top-level and nested folders.
 
 # Example:
-``src/
-  components/
-    header/
-      logo/
-  pages/
-  styles/``
+- src/
+  - components/
+    - header/
+      - logo/
+  - pages/
+  - styles/
+
 
 ## File Naming
 In addition to the folder structure, specific conventions are applied to file names, especially JavaScript files:
@@ -24,14 +25,13 @@ Uppercase JavaScript Files: JavaScript files, especially those containing React 
 
 (at this moment of writing we have not established how we split up things like homepage etc)
 
-``src/
-  components/
-    Header.js
-    Logo.js
-  pages/
-    HomePage.js
-  styles/
-    main.css``
+- src/
+  - components/
+    - header/
+      - logo/
+  - pages/
+  - styles/
+
 
 ## Naming Conventions
 Descriptive and consistent naming is crucial for code readability. Follow these guidelines:
