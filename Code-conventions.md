@@ -7,7 +7,7 @@ The project follows a standardized folder structure to enhance organization and 
 
 Lowercase Folders: All folder names within the project should be in lowercase. This applies to both top-level and nested folders.
 
-# Example:
+### Example:
 - src/
   - components/
     - header/
@@ -21,7 +21,7 @@ In addition to the folder structure, specific conventions are applied to file na
 
 Uppercase JavaScript Files: JavaScript files, especially those containing React components, should have uppercase filenames. This convention improves visibility and distinguishes these files from other types of files.
 
-## Example:
+### Example:
 
 (at this moment of writing we have not established how we split up things like homepage etc)
 
@@ -41,7 +41,7 @@ Descriptive and consistent naming is crucial for code readability. Follow these 
 
 Descriptive Component Names: When naming React components, use clear and descriptive names that reflect their purpose or functionality.
 
-## Example:
+### Example:
 
 
 // Good
