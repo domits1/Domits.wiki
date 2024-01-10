@@ -44,7 +44,8 @@ Descriptive Component Names: When naming React components, use clear and descrip
 ### Example:
 
 
-``` // Good
+``` 
+// Good
 const Header = () => {
   // component logic
 };
@@ -52,7 +53,8 @@ const Header = () => {
 // Avoid
 const Comp = () => {
   // unclear component logic
-}; ```
+}; 
+```
 
 ## Conclusion
 Adhering to these code conventions ensures a standardized and readable codebase, facilitating collaboration and maintenance in the long run. Developers are encouraged to follow these guidelines consistently throughout the project.
