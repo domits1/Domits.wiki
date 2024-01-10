@@ -1,2 +1,57 @@
-The code conventions are as following:
+# Code Conventions for React JavaScript Project
+## Introduction
+Code conventions are essential for maintaining a consistent and readable codebase in any software project. This wiki outlines the conventions to be followed in a React JavaScript project. The primary focus is on organizing folder structures, with an emphasis on lowercase folder names and uppercase JavaScript file names.
 
+## Folder Structure
+The project follows a standardized folder structure to enhance organization and maintainability. Key conventions include:
+
+Lowercase Folders: All folder names within the project should be in lowercase. This applies to both top-level and nested folders.
+
+# Example:
+``src/
+  components/
+    header/
+      logo/
+  pages/
+  styles/``
+
+## File Naming
+In addition to the folder structure, specific conventions are applied to file names, especially JavaScript files:
+
+Uppercase JavaScript Files: JavaScript files, especially those containing React components, should have uppercase filenames. This convention improves visibility and distinguishes these files from other types of files.
+
+## Example:
+
+(at this moment of writing we have not established how we split up things like homepage etc)
+
+``src/
+  components/
+    Header.js
+    Logo.js
+  pages/
+    HomePage.js
+  styles/
+    main.css``
+
+## Naming Conventions
+Descriptive and consistent naming is crucial for code readability. Follow these guidelines:
+
+Descriptive Component Names: When naming React components, use clear and descriptive names that reflect their purpose or functionality.
+
+## Example:
+
+
+// Good
+const Header = () => {
+  // component logic
+};
+
+// Avoid
+const Comp = () => {
+  // unclear component logic
+};
+
+## Conclusion
+Adhering to these code conventions ensures a standardized and readable codebase, facilitating collaboration and maintenance in the long run. Developers are encouraged to follow these guidelines consistently throughout the project.
+
+Remember, code conventions are meant to be guidelines, and it's essential to maintain flexibility based on project-specific needs.
