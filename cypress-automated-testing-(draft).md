@@ -18,4 +18,38 @@ git actions will be triggerd based on the files within the workflow. create now 
 
 within this script you can add actions github can take. for now the following script is used:
 
+```
+
+name: Cypress Tests
+
+on:
+  push:
+    branches:
+      - 'cypress'
+
+jobs:
+  cypress-run:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      # Install NPM dependencies, cache them correctly
+      - name: Install dependencies
+        run: |
+          npm ci --verbose
+
+      - name: Cypress install
+        uses: cypress-io/github-action@v6
+        with:
+          runTests: false
+
+      # and run all Cypress tests
+      - name: Cypress run
+        uses: cypress-io/github-action@v6
+        with:
+          build: npm run build
+          start: npx vite --host
+
+```
 
