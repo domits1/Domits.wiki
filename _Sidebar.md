@@ -12,3 +12,4 @@
 
 ## 📝  **General**
 * [Github basics](https://github.com/domits1/Domits/wiki/Github-basics)
+* [FAQ](https://github.com/domits1/Domits/wiki/Frequently-Asked-Questions-(FAQ))
