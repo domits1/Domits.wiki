@@ -1,78 +1,59 @@
-first make a test for what you want for example:
+### Introduction
+This guide outlines the setup and execution of automated tests for an authentication script using GitHub Actions. The tests cover various authentication scenarios such as login, registration, etc.
 
-a authentication script that checks if all forms of auth work. loging in registering etc
-
-| ![Image 1](https://github.com/domits1/Domits/assets/54837793/494f8963-c6e9-4f92-8dd5-13edebbd4c6f) | ![Image 2](https://github.com/domits1/Domits/assets/54837793/98cf8c9b-47f3-4d07-b679-59e3af1fef86) |
-|---|---|
-
-
-the automated tests are setup as a feature in github. to make sure it works we have to use the following folder structure:
+### Folder Structure
+Ensure your repository has the following structure:
 
 - root/
   - .github/
-    - workflow/
+    - workflows/
+      - ci.yml
+The GitHub Actions workflow is defined in the ci.yml file.
 
-git actions will be triggerd based on the files within the workflow. create now i new file named: ci.yml
-
-![image](https://github.com/domits1/Domits/assets/54837793/5992c374-94c6-4c21-bd14-84a13411595d)
-
-within this script you can add actions github can take. for now the following script is used:
+### GitHub Actions Workflow Script
+Create a file named ci.yml with the following content:
 
 ```
-
-name: Cypress Tests
+name: Authentication Tests
 
 on:
   push:
     branches:
-      - 'cypress'
+      - 'develop'
 
 jobs:
-  cypress-run:
+  authentication-tests:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout Repository
         uses: actions/checkout@v4
 
-      # Install NPM dependencies, cache them correctly
-      - name: Install dependencies
+      - name: Install Dependencies
         run: |
           npm ci --verbose
 
-      - name: Cypress install
+      - name: Install Cypress
         uses: cypress-io/github-action@v6
         with:
           runTests: false
 
-      # and run all Cypress tests
-      - name: Cypress run
+      - name: Run Cypress Tests
         uses: cypress-io/github-action@v6
         with:
           build: npm run build
           start: npx vite --host
 
 ```
+Adjust the branch name in the on section to the branch you want to test (e.g., 'develop').
 
-this script will run every test available in the cypress branch. make sure to adjust the branch name to the branch you want to test. (most likely develop)
-
-the only thing left to do is push it to github. after pushing go to actions 
-
+### Viewing Test Results
+1. Push the changes to GitHub.
+2. Navigate to the "Actions" tab in your repository.
 ![image](https://github.com/domits1/Domits/assets/54837793/77b51d99-6689-4702-ad10-a4baf7d347ed)
-
-
-this particular build failed. by clicking on the test you can see why the test failed
-
+3. Click on the specific workflow run to view details.
 ![image](https://github.com/domits1/Domits/assets/54837793/78ba2028-e460-4182-8fb2-728fc90d0b7d)
-
-that the overall test failed does not mean that every test failed. this one in particular passed 124 tests.
-
-if you click on the cypress-run button above you can view the log.
-
+4. Check the overall status and click on the "Cypress Tests" job to see individual test results.
 ![image](https://github.com/domits1/Domits/assets/54837793/1b2feaf3-4816-4a93-8a65-2868f23dfbab)
 
-in this example he tries to click on a button that does not exist. make sure to adjust the tests to the correct features within a branch
-
-if you for example try to click a button within a test script that does not exist on a certain branch you will get errors like this. from here on forward its trial and error.
-
-
-
+### Troubleshooting
+If a test fails, review the logs for detailed information. Adjust the tests to match the features present in the branch being tested.
