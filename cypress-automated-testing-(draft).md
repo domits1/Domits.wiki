@@ -8,3 +8,46 @@ a authentication script that checks if all forms of auth work. loging in registe
 
 the automated tests are setup as a feature in github. to make sure it works we have to use the following folder structure:
 
+- root/
+  - .github/
+    - workflow/
+
+git actions will be triggerd based on the files within the workflow. create now i new file named: ci.yml
+
+![image](https://github.com/domits1/Domits/assets/54837793/5992c374-94c6-4c21-bd14-84a13411595d)
+
+within this script you can add actions github can take. for now the following script is used:
+
+`name: Cypress Tests
+
+on:
+  push:
+    branches:
+      - 'cypress'
+
+jobs:
+  cypress-run:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      # Install NPM dependencies, cache them correctly
+      - name: Install dependencies
+        run: |
+          npm ci --verbose
+
+      - name: Cypress install
+        uses: cypress-io/github-action@v6
+        with:
+          runTests: false
+
+      # and run all Cypress tests
+      - name: Cypress run
+        uses: cypress-io/github-action@v6
+        with:
+          build: npm run build
+          start: npx vite --host
+`
+
+
