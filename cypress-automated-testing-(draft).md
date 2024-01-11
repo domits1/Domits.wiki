@@ -53,3 +53,7 @@ jobs:
 
 ```
 
+this script will run every test available in the cypress branch. make sure to adjust the branch name to the branch you want to test. (most likely develop)
+
+the only thing left to do is push it to github. after pushing go to actions 
+
