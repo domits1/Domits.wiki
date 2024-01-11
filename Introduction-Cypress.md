@@ -66,3 +66,6 @@ Now you are all set to learn more and more about Cypress. Make sure to read the 
 
 Good luck! =)
 
+
+Next step [Automated testing](https://github.com/domits1/Domits/wiki/cypress-automated-testing)
+
