@@ -18,7 +18,8 @@ git actions will be triggerd based on the files within the workflow. create now 
 
 within this script you can add actions github can take. for now the following script is used:
 
-`name: Cypress Tests
+`
+name: Cypress Tests
 
 on:
   push:
