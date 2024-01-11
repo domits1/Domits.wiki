@@ -57,3 +57,22 @@ this script will run every test available in the cypress branch. make sure to ad
 
 the only thing left to do is push it to github. after pushing go to actions 
 
+![image](https://github.com/domits1/Domits/assets/54837793/77b51d99-6689-4702-ad10-a4baf7d347ed)
+
+
+this particular build failed. by clicking on the test you can see why the test failed
+
+![image](https://github.com/domits1/Domits/assets/54837793/78ba2028-e460-4182-8fb2-728fc90d0b7d)
+
+that the overall test failed does not mean that every test failed. this one in particular passed 124 tests.
+
+if you click on the cypress-run button above you can view the log.
+
+![image](https://github.com/domits1/Domits/assets/54837793/1b2feaf3-4816-4a93-8a65-2868f23dfbab)
+
+in this example he tries to click on a button that does not exist. make sure to adjust the tests to the correct features within a branch
+
+if you for example try to click a button within a test script that does not exist on a certain branch you will get errors like this. from here on forward its trial and error.
+
+
+
