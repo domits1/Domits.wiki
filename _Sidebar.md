@@ -11,5 +11,5 @@
 * [Testing resources](https://github.com/domits1/Domits/wiki/Testing-resources)
 
 ## 📝  **General**
-* [Github basics](https://github.com/domits1/Domits/wiki/Github-basics)
+* [Github basics](https://github.com/domits1/Domits/wiki/Github-basics--(mention-everday-pull-and-when-you-should-merge))
 * [FAQ](https://github.com/domits1/Domits/wiki/Frequently-Asked-Questions-(FAQ))
