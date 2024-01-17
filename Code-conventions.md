@@ -29,8 +29,9 @@ css files should be lower case
 
 - src/
   - components/
-    - Header.js
-    - Logo.js
+    - contact/
+     - Contact.js
+     - contact.css
   - pages/
     - HomePage.js
   - styles/
