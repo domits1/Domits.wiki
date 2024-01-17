@@ -30,8 +30,8 @@ css files should be lower case
 - src/
   - components/
     - contact/
-     - Contact.js
-     - contact.css
+      - Contact.js
+      - contact.css
   - pages/
     - HomePage.js
   - styles/
