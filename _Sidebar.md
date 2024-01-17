@@ -6,6 +6,8 @@
 * [Web resources](https://github.com/domits1/Domits/wiki/Web-resources)
 
 ## 📈  **Testing**
+* [Why don't we start coding?](https://github.com/domits1/Domits/wiki/Why-don't-we-start-coding%3F)
+* [Checklist testing](https://github.com/domits1/Domits/wiki/Checklist-Testing)
 * [Introduction Cypress](https://github.com/domits1/Domits/wiki/Introduction-Cypress)
 * [Cypress automated testing](https://github.com/domits1/Domits/wiki/cypress-automated-testing)
 * [Testing resources](https://github.com/domits1/Domits/wiki/Testing-resources)
