@@ -10,10 +10,8 @@ Lowercase Folders: All folder names within the project should be in lowercase. T
 ### Example:
 - src/
   - components/
-    - header/
-      - logo/
-  - pages/
-  - styles/
+    - contact/
+ 
 
 
 ## File Naming
