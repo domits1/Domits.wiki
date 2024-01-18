@@ -4,9 +4,9 @@ Assortment (landing page of the site)
 - [ ] How it works
 - [ ] Why Domits
 - [ ] Jobs
-- [ ] About
+- [X] About
 - [ ] release needs to be added here 
-- [ ] Contact
+- [X] Contact
 
 ## Guest
 - [ ] discover and book
