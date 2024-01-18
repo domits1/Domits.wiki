@@ -32,10 +32,6 @@ css files should be lower case
     - contact/
       - Contact.js
       - contact.css
-  - pages/
-    - HomePage.js
-  - styles/
-    - main.css
 
 
 
