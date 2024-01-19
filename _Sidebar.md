@@ -29,6 +29,7 @@
 ## 📝  **General**
 * [Github basics](https://github.com/domits1/Domits/wiki/Github-basics--(mention-everday-pull-and-when-you-should-merge))
 * [Github workflow](https://github.com/domits1/Domits/wiki/Github:-workflow)
+* [Database schema design](https://github.com/domits1/Domits/wiki/Database-schema-design)
 * [UX/UI design](https://github.com/domits1/Domits/wiki/UX-UI-Design)
 * [Hosting](https://github.com/domits1/Domits/wiki/Hosting)
 * [Monitoring](https://github.com/domits1/Domits/wiki/Monitoring)
