@@ -10,6 +10,7 @@
 ## 💻  **Web**
 * [Code conventions](https://github.com/domits1/Domits/wiki/Code-conventions)
 * [Web resources](https://github.com/domits1/Domits/wiki/Web-resources)
+* [Web admin panel](https://github.com/domits1/Domits/wiki/Web-admin-panel)
 * [Web user profile management](https://github.com/domits1/Domits/wiki/Web-user-profile-management)
 * [Web search](https://github.com/domits1/Domits/wiki/Web-Search)
 * [Web payments](https://github.com/domits1/Domits/wiki/Web-payments)
