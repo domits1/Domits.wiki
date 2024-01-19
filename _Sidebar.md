@@ -36,6 +36,6 @@
 * [Performance & scalability](https://github.com/domits1/Domits/wiki/Performance-&-scalability)
 * [Portability & compatibility](https://github.com/domits1/Domits/wiki/Portability-&-compatibility)
 * [Reliability, availability & maintainability](https://github.com/domits1/Domits/wiki/Reliability,-availability-&-maintainability)
-* [Security & compliance](https://github.com/domits1/Domits/wiki/Security-&-compliance)
+* [Security, risk % compliance](https://github.com/domits1/Domits/wiki/Security,-risk-&-compliance)
 * [Localization](https://github.com/domits1/Domits/wiki/Localization)
 * [FAQ](https://github.com/domits1/Domits/wiki/Frequently-Asked-Questions-(FAQ))
