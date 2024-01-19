@@ -10,7 +10,6 @@
 ## 💻  **Web**
 * [Code conventions](https://github.com/domits1/Domits/wiki/Code-conventions)
 * [Web resources](https://github.com/domits1/Domits/wiki/Web-resources)
-* [Web admin panel](https://github.com/domits1/Domits/wiki/Web-admin-panel)
 * [Web user profile management](https://github.com/domits1/Domits/wiki/Web-user-profile-management)
 * [Web search](https://github.com/domits1/Domits/wiki/Web-Search)
 * [Web payments](https://github.com/domits1/Domits/wiki/Web-payments)
@@ -18,6 +17,7 @@
 * [Web chat](https://github.com/domits1/Domits/wiki/Web-chat)
 * [Web reviews](https://github.com/domits1/Domits/wiki/Web-reviews)
 * [Web help](https://github.com/domits1/Domits/wiki/Web-help)
+* [Web admin panel](https://github.com/domits1/Domits/wiki/Web-admin-panel)
 
 ## 📈  **Testing**
 * [Why don't we start coding?](https://github.com/domits1/Domits/wiki/Why-don't-we-start-coding%3F)
