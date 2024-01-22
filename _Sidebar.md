@@ -1,5 +1,7 @@
 ## 📱  **App**
 * [App resources](https://github.com/domits1/Domits/wiki/App-resources)
+* [App onboarding guest + dashboard](https://github.com/domits1/Domits/wiki/App-onboarding-guest-with-dashboard)
+* [App onboarding host + dashboard](https://github.com/domits1/Domits/wiki/App-onboarding-host-with-dashboard)
 * [App user profile management](https://github.com/domits1/Domits/wiki/App-user-profile-management)
 * [App search](https://github.com/domits1/Domits/wiki/App-Search)
 * [App payments](https://github.com/domits1/Domits/wiki/App-payments)
@@ -10,6 +12,8 @@
 ## 💻  **Web**
 * [Code conventions](https://github.com/domits1/Domits/wiki/Code-conventions)
 * [Web resources](https://github.com/domits1/Domits/wiki/Web-resources)
+* [Web onboarding guest + dashboard](https://github.com/domits1/Domits/wiki/Web-onboarding-guest-with-dashboard)
+* [Web onboarding host + dashboard](https://github.com/domits1/Domits/wiki/Web-onboarding-host-with-dashboard)
 * [Web user profile management](https://github.com/domits1/Domits/wiki/Web-user-profile-management)
 * [Web search](https://github.com/domits1/Domits/wiki/Web-Search)
 * [Web payments](https://github.com/domits1/Domits/wiki/Web-payments)
