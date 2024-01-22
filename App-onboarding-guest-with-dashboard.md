@@ -1,0 +1,1 @@
+App onboarding guest with dashboard
