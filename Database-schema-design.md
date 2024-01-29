@@ -3,3 +3,6 @@ DynamoDB schema design
 
 Amazon DynamoDB Deep Dive
 * https://www.youtube.com/watch?v=HaEPXoXVf2k
+
+How to model
+* https://medium.com/@ratulsaha/how-to-model-amazon-dynamodb-databases-with-nosql-workbench-bdb1bdbb6fcc
