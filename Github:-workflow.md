@@ -1,3 +1,7 @@
+## Git 
+For version control we use git. Here's the 'official' tutorial: https://git-scm.com/docs/gittutorial
+
+
 ## pulling/update before you start
 this is really important! 
 
