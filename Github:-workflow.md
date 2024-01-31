@@ -16,6 +16,10 @@ if you are not on the correct branch do:
 
 ``git checkout develop``
 
+once you are on the correct branch use:
+
+``git pull``
+
 
 ### pull request
 if you are done with a certain feature or task navigate to: https://github.com/domits1/Domits/pulls
