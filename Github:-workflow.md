@@ -1,4 +1,4 @@
-# pulling/update before you start
+## pulling/update before you start
 this is really important! 
 
 ### make sure you are on the develop branch
