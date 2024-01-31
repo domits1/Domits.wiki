@@ -14,6 +14,7 @@
 * [Localization](https://github.com/domits1/Domits/wiki/Localization)
 * [Apis](https://github.com/domits1/Domits/wiki/APIs)
 * [FAQ](https://github.com/domits1/Domits/wiki/Frequently-Asked-Questions-(FAQ))
+* [Debugging](https://github.com/domits1/Domits/wiki/Debugging)
 
 ## 📱  **App**
 * [App resources](https://github.com/domits1/Domits/wiki/App-resources)
