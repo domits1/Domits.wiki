@@ -1,8 +1,8 @@
-Mocht je een quick fix op willen pakken:
+Mocht je een quick fix op willen pakken: ±5 min
 
 https://github.com/domits1/Domits/issues/122
 
-Of een medium fix:
+Of een medium fix: ±30 min 
 
 https://github.com/domits1/Domits/issues/137
 
