@@ -36,6 +36,7 @@ css files should be lower case
 classes
 this also applies for classes
 example
+
 function Header() {
     const navigate = useNavigate();
 
