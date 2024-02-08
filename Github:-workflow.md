@@ -5,20 +5,20 @@ For version control we use git. Here's the 'official' tutorial: https://git-scm.
 ## pulling/update before you start
 this is really important! 
 
-### make sure you are on the develop branch
+### make sure you are on the acceptance branch
 `git status`
 
 ```
 git status
-On branch develop
-Your branch is up to date with 'origin/develop'.
+On branch acceptance
+Your branch is up to date with 'origin/acceptance'.
 
 nothing to commit, working tree clean
 ```
 
 if you are not on the correct branch do:
 
-``git checkout develop``
+``git checkout acceptance``
 
 once you are on the correct branch use:
 
@@ -34,7 +34,7 @@ if you are on the page click on: new pull request
 
 ![image](https://github.com/domits1/Domits/assets/54837793/0ecce412-9b94-45bb-b13c-4a02224d42cf)
 
-make sure that the left branch (base) is the develop branch. this is where your work goes to. the right branch should be the branch that you worked on.
+make sure that the left branch (base) is the acceptance branch. this is where your work goes to. the right branch should be the branch that you worked on.
 
 (in this image above is no comparable code. in the case of your branch there will be log with the commits that you made)
 
