@@ -1,13 +1,15 @@
-Mocht je een quick fix op willen pakken: ±5 min
+If you would like to tackle a quick fix: ±5 min
 
 https://github.com/domits1/Domits/issues/122
 
-Of een medium fix: ±30 min 
+Or a medium fix: ±30 min
 
 https://github.com/domits1/Domits/issues/137
 
-Zijn dit de stappen om het juist te doen:
+Are these the steps to do it correctly:
 
-In de main issue (links hierboven) check je de checkbox aan waaraan je werkt. Zodra je klaar bent met de issue ga je naar de sub issue door op de juiste link te klikken en close je die issue met een reactie (bijvoorbeeld een screenshot of iets). 
+1. In the main issue (links above), check the checkbox for the one you are working on before starting the fix.
+2. Once you are done with the issue, go to the sub-issue by clicking on the appropriate link, and
+3. close that issue with a comment (for example, a screenshot or something).
 
 Some issues are assigned to you because of small iterations on provided work.
