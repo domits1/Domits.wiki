@@ -2,7 +2,7 @@
 * Database ([AWS DynamoDB](https://aws.amazon.com/dynamodb/))
 * Build/test/deploy ([AWS Amplify](https://aws.amazon.com/amplify/))  
 * User mgmt ([AWS Cognito](https://aws.amazon.com/cognito/))
-* Secrets mgmt
+* Secrets mgmt [AWS Secrets Manager](https://aws.amazon.com/secrets-manager/)
 * Monitoring ([AWS Cloudwatch](https://aws.amazon.com/cloudwatch/))
 * Alerting dashboards (AWS Cloudwatch?)
 * Cache cluster ([AWS Elasticache](https://aws.amazon.com/elasticache/))
