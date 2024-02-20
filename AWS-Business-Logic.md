@@ -12,9 +12,9 @@ Current:
 
 
 Potential:
-https://aws.amazon.com/cloudsearch/ → Search
-https://aws.amazon.com/codedeploy/ → Code deployment
-https://aws.amazon.com/codepipeline/ → Code pipeline
-https://aws.amazon.com/codecatalyst/ → Planning, dev, delivery
-https://aws.amazon.com/codewhisperer/ → AI coding companion
-https://aws.amazon.com/device-farm/ → Testing on devices
+* https://aws.amazon.com/cloudsearch/ → Search
+* https://aws.amazon.com/codedeploy/ → Code deployment
+* https://aws.amazon.com/codepipeline/ → Code pipeline
+* https://aws.amazon.com/codecatalyst/ → Planning, dev, delivery
+* https://aws.amazon.com/codewhisperer/ → AI coding companion
+* https://aws.amazon.com/device-farm/ → Testing on devices
