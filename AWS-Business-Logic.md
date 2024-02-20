@@ -10,7 +10,7 @@
 * Load balancer ([AWS ELB](https://aws.amazon.com/elasticloadbalancing/))
 * Object Storage ([AWS S3](https://aws.amazon.com/s3/))
 
-Potential AWS products:
+**Potential AWS products:**
 
 **Front-End Web & Mobile** https://aws.amazon.com/products/frontend-web-mobile/
 * AWS Amplify: https://aws.amazon.com/amplify/
