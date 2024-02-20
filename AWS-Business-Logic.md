@@ -9,7 +9,7 @@
 * Messaging system ([AWS messaging](https://aws.amazon.com/messaging/), [SQS](https://aws.amazon.com/sqs/), [SNS](https://aws.amazon.com/sns/), [SES](https://aws.amazon.com/ses/))
 * Content delivery network ([AWS CloudFront](https://aws.amazon.com/cloudfront/))
 * Load balancer ([AWS ELB](https://aws.amazon.com/elasticloadbalancing/))
-* Object Storage [AWS S3](https://aws.amazon.com/s3/)
+* Object Storage ([AWS S3](https://aws.amazon.com/s3/))
 
 **Front-End Web & Mobile** https://aws.amazon.com/products/frontend-web-mobile/
 * AWS Amplify: https://aws.amazon.com/amplify/
