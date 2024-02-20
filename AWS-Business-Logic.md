@@ -1,4 +1,5 @@
-**Most used AWS products**
+**Most used AWS products:**
+
 * Database ([AWS DynamoDB](https://aws.amazon.com/dynamodb/))
 * Build/test/deploy ([AWS Amplify](https://aws.amazon.com/amplify/))  
 * User mgmt ([AWS Cognito](https://aws.amazon.com/cognito/))
