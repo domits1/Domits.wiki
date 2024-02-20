@@ -8,6 +8,7 @@
   * [Database schema design](https://github.com/domits1/Domits/wiki/Database-schema-design)
   * [UX/UI design](https://github.com/domits1/Domits/wiki/UX-UI-Design)
 * **Tools**
+  * [AWS Business Logic](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
   * [Hosting](https://github.com/domits1/Domits/wiki/Hosting)
   * [Monitoring](https://github.com/domits1/Domits/wiki/Monitoring)
   * [Performance & scalability](https://github.com/domits1/Domits/wiki/Performance-&-scalability)
