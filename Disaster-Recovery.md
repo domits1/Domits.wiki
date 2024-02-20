@@ -1,23 +1,16 @@
 Domits Disaster Recovery Plan
 
 1. Introduction:
-
 1.1 Purpose
-
 * The purpose of this document is to outline the strategies and procedures to ensure the continuity of operations for Mostpros in the event of a disaster.
-
 1.2 Scope
-
 * This plan covers the recovery of critical components of the web/app development project, including data, infrastructure, and applications.
 
 2. Risk Assessment:
-
 2.1 Identify Risks
-
 * List potential risks, including hardware failures, software bugs, natural disasters, cyber attacks, and other emergencies.
 
 2.2 Risk Classification
-
 * Classify risks based on severity and potential impact on the project.
 
 3. Backup and Restore Procedures:
