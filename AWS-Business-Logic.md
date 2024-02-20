@@ -53,8 +53,8 @@
 
 **Analytics** https://aws.amazon.com/big-data/datalakes-and-analytics/
 * AWS CloudSearch: https://aws.amazon.com/cloudsearch/
-* AWS Redshift
-* AWS Quicksight
+* AWS Redshift: https://aws.amazon.com/redshift/
+* AWS Quicksight: https://aws.amazon.com/quicksight/
 
 **Networking and content delivery** https://aws.amazon.com/products/networking/
 * AWS CloudFront: https://aws.amazon.com/cloudfront/
