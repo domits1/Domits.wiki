@@ -1,4 +1,4 @@
-**Most used **
+**Most used**
 * Database ([AWS DynamoDB](https://aws.amazon.com/dynamodb/))
 * Build/test/deploy ([AWS Amplify](https://aws.amazon.com/amplify/))  
 * User mgmt ([AWS Cognito](https://aws.amazon.com/cognito/))
@@ -11,7 +11,7 @@
 * Load balancer ([AWS ELB](https://aws.amazon.com/elasticloadbalancing/))
 * Object Storage [AWS S3](https://aws.amazon.com/s3/)
 
-Front-End Web & Mobile on AWS
+**Front-End Web & Mobile** https://aws.amazon.com/products/frontend-web-mobile/
 * AWS Amplify: https://aws.amazon.com/amplify/
 * AWS API Gateway: https://aws.amazon.com/api-gateway/
 * AWS Location Service: https://aws.amazon.com/location/
