@@ -12,66 +12,66 @@
 * Object Storage [AWS S3](https://aws.amazon.com/s3/)
 
 Front-End Web & Mobile on AWS
-AWS Amplify: https://aws.amazon.com/amplify/
-AWS API Gateway: https://aws.amazon.com/api-gateway/
-AWS Location Service: https://aws.amazon.com/location/
-AWS Pinpoint: https://aws.amazon.com/pinpoint/
-AWS AppSync: https://aws.amazon.com/appsync/
+* AWS Amplify: https://aws.amazon.com/amplify/
+* AWS API Gateway: https://aws.amazon.com/api-gateway/
+* AWS Location Service: https://aws.amazon.com/location/
+* AWS Pinpoint: https://aws.amazon.com/pinpoint/
+* AWS AppSync: https://aws.amazon.com/appsync/
 
 **Database** https://aws.amazon.com/products/databases/
-AWS DynamoDB: https://aws.amazon.com/dynamodb/
-AWS ElasticCache: https://aws.amazon.com/elasticache/
+* AWS DynamoDB: https://aws.amazon.com/dynamodb/
+* AWS ElasticCache: https://aws.amazon.com/elasticache/
 
 **Cloud Storage** https://aws.amazon.com/products/storage/
-AWS S3: https://aws.amazon.com/s3/
-AWS Backup: https://aws.amazon.com/backup/
+* AWS S3: https://aws.amazon.com/s3/
+* AWS Backup: https://aws.amazon.com/backup/
 
 **Cloud Financial Mgmt** https://aws.amazon.com/aws-cost-management/
-AWS Cost Explorer: https://aws.amazon.com/aws-cost-management/aws-cost-explorer/
-AWS Billing Conductor: https://aws.amazon.com/aws-cost-management/aws-billing-conductor/
-AWS Budgets: https://aws.amazon.com/aws-cost-management/aws-budgets/
-AWS Cost and Usage Reports: https://aws.amazon.com/aws-cost-management/aws-cost-and-usage-reporting/
+* AWS Cost Explorer: https://aws.amazon.com/aws-cost-management/aws-cost-explorer/
+* AWS Billing Conductor: https://aws.amazon.com/aws-cost-management/aws-billing-conductor/
+* AWS Budgets: https://aws.amazon.com/aws-cost-management/aws-budgets/
+* AWS Cost and Usage Reports: https://aws.amazon.com/aws-cost-management/aws-cost-and-usage-reporting/
 
 **Compute** https://aws.amazon.com/products/compute/
-AWS Compute Optimizer: https://aws.amazon.com/compute-optimizer/
+* AWS Compute Optimizer: https://aws.amazon.com/compute-optimizer/
 
 **Developer Tools** https://aws.amazon.com/products/developer-tools/
-AWS CodeCatalyst: https://aws.amazon.com/codecatalyst/
-AWS CodeBuild: https://aws.amazon.com/codebuild/
-AWS CodeCommit: https://aws.amazon.com/codecommit/
-AWS CodeDeploy: https://aws.amazon.com/codedeploy/
-AWS CodePipeline: https://aws.amazon.com/codepipeline/
-AWS Device Farm: https://aws.amazon.com/device-farm/
-AWS CodeStar: https://aws.amazon.com/codestar/
+* AWS CodeCatalyst: https://aws.amazon.com/codecatalyst/
+* AWS CodeBuild: https://aws.amazon.com/codebuild/
+* AWS CodeCommit: https://aws.amazon.com/codecommit/
+* AWS CodeDeploy: https://aws.amazon.com/codedeploy/
+* AWS CodePipeline: https://aws.amazon.com/codepipeline/
+* AWS Device Farm: https://aws.amazon.com/device-farm/
+* AWS CodeStar: https://aws.amazon.com/codestar/
 
 **Management and Governance** https://aws.amazon.com/products/management-and-governance/
-AWS Cloudwatch: https://aws.amazon.com/cloudwatch/
-AWS Auto Scaling: https://aws.amazon.com/autoscaling/
-AWS Trusted Advisor: https://aws.amazon.com/premiumsupport/technology/trusted-advisor/
+* AWS Cloudwatch: https://aws.amazon.com/cloudwatch/
+* AWS Auto Scaling: https://aws.amazon.com/autoscaling/
+* AWS Trusted Advisor: https://aws.amazon.com/premiumsupport/technology/trusted-advisor/
 
 **Analytics** https://aws.amazon.com/big-data/datalakes-and-analytics/
-AWS CloudSearch: https://aws.amazon.com/cloudsearch/
-AWS Redshift
-AWS Quicksight
+* AWS CloudSearch: https://aws.amazon.com/cloudsearch/
+* AWS Redshift
+* AWS Quicksight
 
 **Networking and content delivery** https://aws.amazon.com/products/networking/
-AWS CloudFront: https://aws.amazon.com/cloudfront/
+* AWS CloudFront: https://aws.amazon.com/cloudfront/
 
 **Security, Identity, and Compliance** https://aws.amazon.com/products/security/
-AWS Security Hub: https://aws.amazon.com/security-hub/
-AWS Identity and Access Management: https://aws.amazon.com/iam/
-AWS Cognito: https://aws.amazon.com/cognito/
-AWS Detective: https://aws.amazon.com/detective/
-AWS GuardDuty: https://aws.amazon.com/guardduty/
-AWS Inspector: https://aws.amazon.com/inspector/
-AWS Macie: https://aws.amazon.com/macie/
-AWS Security Lake: https://aws.amazon.com/security-lake/
-AWS Artifact: https://aws.amazon.com/artifact/
-AWS Audit Manager: https://aws.amazon.com/audit-manager/
-AWS Certificate Manager: https://aws.amazon.com/certificate-manager/
-AWS Firewall Manager: https://aws.amazon.com/firewall-manager/
-AWS Secrets Manager: https://aws.amazon.com/secrets-manager/
-AWS Shield: https://aws.amazon.com/shield/
+* AWS Security Hub: https://aws.amazon.com/security-hub/
+* AWS Identity and Access Management: https://aws.amazon.com/iam/
+* AWS Cognito: https://aws.amazon.com/cognito/
+* AWS Detective: https://aws.amazon.com/detective/
+* AWS GuardDuty: https://aws.amazon.com/guardduty/
+* AWS Inspector: https://aws.amazon.com/inspector/
+* AWS Macie: https://aws.amazon.com/macie/
+* AWS Security Lake: https://aws.amazon.com/security-lake/
+* AWS Artifact: https://aws.amazon.com/artifact/
+* AWS Audit Manager: https://aws.amazon.com/audit-manager/
+* AWS Certificate Manager: https://aws.amazon.com/certificate-manager/
+* AWS Firewall Manager: https://aws.amazon.com/firewall-manager/
+* AWS Secrets Manager: https://aws.amazon.com/secrets-manager/
+* AWS Shield: https://aws.amazon.com/shield/
 
 **Serverless** https://aws.amazon.com/serverless/
-AWS Lambda: https://aws.amazon.com/lambda/
+* AWS Lambda: https://aws.amazon.com/lambda/
