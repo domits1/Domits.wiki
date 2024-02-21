@@ -1,3 +1,5 @@
+![Solution architecture](https://github.com/domits1/Domits/assets/108460857/ac3e728f-af17-49cc-9bf5-20130fecd391)
+
 **Most used AWS products:**
 
 * Database ([AWS DynamoDB](https://aws.amazon.com/dynamodb/))
