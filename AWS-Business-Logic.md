@@ -1,4 +1,3 @@
-![Solution architecture](https://github.com/domits1/Domits/assets/108460857/ac3e728f-af17-49cc-9bf5-20130fecd391)
 
 **Most used AWS products:**
 
@@ -12,6 +11,9 @@
 * Content delivery network ([AWS CloudFront](https://aws.amazon.com/cloudfront/))
 * Load balancer ([AWS ELB](https://aws.amazon.com/elasticloadbalancing/))
 * Object Storage ([AWS S3](https://aws.amazon.com/s3/))
+
+![Solution architecture](https://github.com/domits1/Domits/assets/108460857/ac3e728f-af17-49cc-9bf5-20130fecd391)
+
 
 ***
 
