@@ -1,2 +1,2 @@
 Web payments
-![Payments flowchart Domits](https://github.com/domits1/Domits/assets/108460857/3048b383-defa-40fe-a5af-de0694a6f2c7)
+![Payment flow Domits com](https://github.com/domits1/Domits/assets/108460857/c36e91bb-46d7-4ddf-81a4-215d3c6d3ce7)
