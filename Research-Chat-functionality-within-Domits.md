@@ -22,4 +22,4 @@ Ensure that the components developed by Mostpros are compatible with the Domits 
 Ensure you have the necessary dependencies installed in Domits. for example, we are using AWS Amplify for backend services. we should install the dependencies needed for the chat functionality. but we should also make sure that those dependencies are not restircted to only typescript
 
 ### Step 3: convert the typescript components to Javascript
-Create necessary components for the chat functionality. You can use the provided components ChatMain.js, ChatBackend.js, and JoinChat.js. Ensure these components are placed in appropriate directories within your project.
+convert the components for the chat functionality. we can use the provided components in the mostpros repository ChatMain.js, ChatBackend.js, and JoinChat.js. Ensure these components are placed in appropriate directories within your project.
