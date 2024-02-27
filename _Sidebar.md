@@ -38,6 +38,7 @@
 * [Web onboarding host + dashboard](https://github.com/domits1/Domits/wiki/Web-onboarding-host-with-dashboard)
 * [Web user profile management](https://github.com/domits1/Domits/wiki/Web-user-profile-management)
 * [Web search](https://github.com/domits1/Domits/wiki/Web-Search)
+* [Web SEO](https://github.com/domits1/Domits/wiki/Web-SEO)
 * [Web payments](https://github.com/domits1/Domits/wiki/Web-payments)
 * [Web booking & availability](https://github.com/domits1/Domits/wiki/Web-booking-&-availability)
 * [Web chat](https://github.com/domits1/Domits/wiki/Web-chat)
