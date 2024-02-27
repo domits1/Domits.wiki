@@ -28,6 +28,7 @@ https://aws.amazon.com/products/
 * AWS Location Service: https://aws.amazon.com/location/
 * AWS Pinpoint: https://aws.amazon.com/pinpoint/
 * AWS AppSync: https://aws.amazon.com/appsync/
+* AWS Machine Translation: https://aws.amazon.com/translate/
 
 ***
 
