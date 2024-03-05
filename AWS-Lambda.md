@@ -1,0 +1,1 @@
+Know the difference between .mjs and .js. The code is a tiny bit different between eachother.
