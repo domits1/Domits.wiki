@@ -8,17 +8,17 @@ Assortment (landing page of the site)
 - [ ] release needs to be added here 
 - [X] Contact
 
-## Guest
-- [ ] discover and book
-- [ ] helpdesk for guests
+## Traveller
+- [ ] Search and book
+- [ ] Helpdesk
 
 ## Hosts
-- [ ] become a host
-- [ ] helpdesk for hosts
+- [ ] Become a host
+- [ ] Helpdesk for hosts
 
 
 ## Network
-- [ ] Guests
+- [ ] Travellers
 - [ ] Hosts
 - [ ] Developers
 - [ ] Partners
