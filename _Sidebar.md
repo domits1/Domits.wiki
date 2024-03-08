@@ -34,7 +34,7 @@
 
 ## 💻  **Web**
 * [Web resources](https://github.com/domits1/Domits/wiki/Web-resources)
-* [Web onboarding guest + dashboard](https://github.com/domits1/Domits/wiki/Web-onboarding-guest-with-dashboard)
+* [Web onboarding traveller + dashboard](https://github.com/domits1/Domits/wiki/Web-onboarding-traveller-with-dashboard)
 * [Web onboarding host + dashboard](https://github.com/domits1/Domits/wiki/Web-onboarding-host-with-dashboard)
 * [Web user profile management](https://github.com/domits1/Domits/wiki/Web-user-profile-management)
 * [Web search](https://github.com/domits1/Domits/wiki/Web-Search)
