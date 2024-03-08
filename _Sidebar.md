@@ -23,7 +23,7 @@
 
 ## 📱  **App**
 * [App resources](https://github.com/domits1/Domits/wiki/App-resources)
-* [App onboarding guest + dashboard](https://github.com/domits1/Domits/wiki/App-onboarding-guest-with-dashboard)
+* [App onboarding traveller + dashboard](https://github.com/domits1/Domits/wiki/App-onboarding-traveller-with-dashboard)
 * [App onboarding host + dashboard](https://github.com/domits1/Domits/wiki/App-onboarding-host-with-dashboard)
 * [App user profile management](https://github.com/domits1/Domits/wiki/App-user-profile-management)
 * [App search](https://github.com/domits1/Domits/wiki/App-Search)
