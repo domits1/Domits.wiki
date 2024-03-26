@@ -76,16 +76,12 @@ The provided code is an example of a login form in a web application that manage
    - The `handleSignOut` function allows users to sign out by calling the AWS Amplify `Auth.signOut` method.
    - The `useEffect` hook is used to check the authentication status (`currentAuthenticatedUser`) on component mount. If the user is authenticated, `isAuthenticated` is set to `true`.
 
-5. **API Call:**
-   - The `testFunc` function makes an asynchronous API call to `https://zuak8serw5.execute-api.eu-north-1.amazonaws.com/dev/CreateStripeAccount` with specified user email and ID.
-   - It handles the response and redirects the user to the received URL.
-
-6. **Rendering:**
+5. **Rendering:**
    - The component renders different content based on the authentication status:
      - If the user is authenticated, it displays a "Sign out" button.
      - If the user is not authenticated, it renders the registration form.
    
-7. **Input Fields:**
+6. **Input Fields:**
    - The registration form includes fields for username, email, password, and repeat password.
    - It also includes a link to the login page for users who already have an account.
 
