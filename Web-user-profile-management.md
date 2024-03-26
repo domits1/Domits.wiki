@@ -86,9 +86,6 @@ The provided code is an example of a login form in a web application that manage
    - It also includes a link to the login page for users who already have an account.
 
 ## Functional Overview of the ConfirmRegister Code
-Sure! Here's an explanation of the provided code:
-
-### Functional Overview:
 
 1. **State Management:**
    - The component uses the `useState` hook to manage the confirmation status (`isConfirmed`) and error message (`errorMessage`).
