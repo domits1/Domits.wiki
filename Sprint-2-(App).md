@@ -14,10 +14,10 @@
 **Sprint doel UX/UI:**
 * Optimalisaties van ontwerpen obv pijnpunten en resultaten van usability testing. Daarnaast optimalisaties en uitbreiding van de app en chat.
 * Customer journey
-* Employee journey (zie [Sprint #1](https://docs.google.com/document/d/1NAe5AK5Bsn_TS0pV8CxMd6TuN6jggnRq315RlekYZcA/edit))
+* Employee journey
 
 
-**Sprint duur: **
+**Sprint duur:**
 * 27 februari 2024 tot 12 maart 2024 ( 2 weken )
 * Sprint planning meeting:
 * 20 februari 2024 
