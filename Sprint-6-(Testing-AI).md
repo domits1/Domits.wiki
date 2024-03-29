@@ -13,7 +13,7 @@
 * General AI for Domits
 * AI for chat
 
-**Extra: **
+**Extra:**
 * Research 
 * AWS business logic 
 * Focus Web 20% & App 80%
