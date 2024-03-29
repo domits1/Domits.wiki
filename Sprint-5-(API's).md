@@ -36,7 +36,7 @@ Extra:
 
 
 **Sprint review:**
-* 9 april 2024
+* 23 april 2024
 * Duration of the review = 1 - 2 hours
 * All stakeholders present
 
