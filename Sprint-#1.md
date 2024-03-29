@@ -1,5 +1,6 @@
 **Domits sprint #1 (Web)**
-Sprint doel: 
+
+**Sprint doel: **
 * Het succesvol implementeren van een gebruikersvriendelijke boeking functie en onboarding voor de host in de webinterface van Domits.com, dynamische content vanuit de database en dashboard host en guest. (Ook zijn de eerste betalingen mogelijk.)
 
 **Sprint duur:**
@@ -22,7 +23,6 @@ Sprint doel:
 * Duur van de review = 1 tot 2 uur
 * Alle stakeholders aanwezig
 * Het boekingsproces is niet afgerond door Quinten door school. Onboarding host niet afgerond, revenue tool staat live. Prioriteiten hadden andersom gemoeten. Dynamische content zijn Hamza en Chahid niet aan toe gekomen. Wel staat er content om te gebruiken in de database door Sebastiaan. Dashboard host is bijna volledig qua front-end door Chahid, dynamische content / user roles werkt nog niet. Guest dashboard is bijna volledig af door Hamza, zonder dynamische content. De betalingen is nog niet gelukt door Muhammed. Search werkt niet door Kacper momenteel. 
-
 * Mogelijk afbeelding + video comprimeer tool zelf bouwen of kijken voor API.
 
 **Agenda sprint review:**
