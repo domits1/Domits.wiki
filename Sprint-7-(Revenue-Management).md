@@ -10,12 +10,12 @@
 
 **Sprint goal:**
 * Iterations Sprint 1, 2, 3, 4 & 5 (db, onboardings, dashboards, search, book, chat, pay, review, API)
-* [QA Testing Cypress & Jest](https://github.com/domits1/Domits/milestone/15) 
-* General AI for Domits
-* AI for chat
+* Revenue Management
+* Revenue Tool
+* Price optimization feature for dynamic pricing and monitoring
 
 **Extra:**
-* Research 
+* Research revenue management
 * AWS business logic 
 * Focus Web 20% & App 80%
 
@@ -25,11 +25,11 @@
 
 
 **Sprint duration:**
-* 23 april 2024 until 7 may 2024 ( 2 weeks )
+* 7 april 2024 until 21 may 2024 ( 2 weeks )
 
 
 **Sprint planning meeting:**
-* 23 april 2024 
+* 7 may 2024 
 * Introduce sprint goal
 * Determine together which backlog items are included (issues)
 * Division of tasks based on issues
@@ -37,7 +37,7 @@
 
 
 **Sprint review:**
-* 7 may 2024
+* 21 may 2024
 * Duration of the review = 1 - 2 hours
 * All stakeholders present
 
@@ -49,7 +49,7 @@
 * Discuss adjustments for the next sprint (retrospective)
 
 **Sprint milestones**
-* [QA Testing Cypress & Jest](https://github.com/domits1/Domits/milestone/15) 
+* [Revenue Management](https://github.com/domits1/Domits/milestone/37)
 * 
 
 …
