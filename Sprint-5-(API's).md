@@ -28,7 +28,7 @@ Extra:
 
 
 **Sprint planning meeting:**
-* 23 april 2024 
+* 9 april 2024 
 * Introduce sprint goal
 * Determine together which backlog items are included (issues)
 * Division of tasks based on issues
