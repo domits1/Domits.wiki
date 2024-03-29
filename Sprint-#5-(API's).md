@@ -22,29 +22,29 @@ Extra:
 * Flowcharts/wireframes API's
 
 
-**Sprint duration: **
+**Sprint duration:**
 * 9 april 2024 until 23 april 2024 ( 2 weeks )
 
 
 **Sprint planning meeting:**
 * 23 april 2024 
-* Sprint doel voorleggen
-* Samen bepalen welke backlog items meegenomen worden (issues)
-* Taakverdeling obv issues
-* Definition of done vaststellen (per issue?)
+* Introduce sprint goal
+* Determine together which backlog items are included (issues)
+* Division of tasks based on issues
+* Define definition of done
 
 
 **Sprint review:**
 * 9 april 2024
-* Duur van de review = 1 tot 2 uur
-* Alle stakeholders aanwezig
+* Duration of the review = 1 - 2 hours
+* All stakeholders present
 
 **Agenda sprint review:**
-* Introductie met sprintdoel
-* Presentatie voltooide items en demonstratie nieuwe functie
-* Bespreking items die niet voltooid zijn en waarom
-* Feedback en reflectie
-* Aanpassingen bespreken voor volgende sprint (retrospective)
+* Introduction with sprint goal
+* Presentation of completed items and demonstration of new feature
+* Discussion of items not completed and why
+* Feedback and reflection
+* Discuss adjustments for the next sprint (retrospective)
 
 **Sprint milestones**
 * [API’s research ](https://github.com/domits1/Domits/milestone/34)
