@@ -77,4 +77,5 @@
 * Diam - Design, employee journey, customer journey 
 
 **Sprint issues backlog**
-* Zie [Github projects](https://github.com/orgs/domits1/projects/4)
+[Web Github projects](https://github.com/orgs/domits1/projects/4)
+[App Github projects](https://github.com/orgs/domits1/projects/5)
