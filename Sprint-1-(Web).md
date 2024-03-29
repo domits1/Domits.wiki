@@ -1,4 +1,4 @@
-**Domits sprint #1 (Web)**
+**Domits sprint 1 (Web)**
 
 **Sprint doel:**
 * Het succesvol implementeren van een gebruikersvriendelijke boeking functie en onboarding voor de host in de webinterface van Domits.com, dynamische content vanuit de database en dashboard host en guest. (Ook zijn de eerste betalingen mogelijk.)
