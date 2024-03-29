@@ -10,7 +10,7 @@
 * Web/app reviews kunnen worden gegeven aan beide partijen. 
 
 
-**Extra: **
+**Extra:**
 * App Home: Scan - Pay (request, group cost, cashback) - Bookings - Wallet (Coupons, Cards, Bookings, Tickets)
 * Appcenter: Overview page for apps within the app for travel, transport, daily services, …
 * Web helpdesk met FAQ
