@@ -6,7 +6,7 @@
 ***
 
 
-**Sprint goal: **
+**Sprint goal:**
 * Iterations Sprint 1, 2, 3 & 4 (db, onboardings, dashboards, search, book, chat, pay, review)
 * [API’s research ](https://github.com/domits1/Domits/milestone/34)
 * [Marketplace for integrations](https://github.com/domits1/Domits/milestone/35)
