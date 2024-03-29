@@ -1,5 +1,5 @@
 **Domits sprint #2 (App)**
-* [Sprint #1](https://github.com/domits1/Domits/wiki/Sprint-1-(Web))
+* [Sprint 1](https://github.com/domits1/Domits/wiki/Sprint-1-(Web))
 
 ***
 
