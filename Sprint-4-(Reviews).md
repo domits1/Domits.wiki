@@ -62,7 +62,7 @@
 **Sprint milestones**
 * [Web Reviews](https://github.com/domits1/Domits/milestone/17)
 * [App Reviews](https://github.com/domits1/Domits/milestone/30)
-…
+
 
 **Verdeling team**
 * Tim Hart - Head of Product, Web/app
@@ -77,5 +77,5 @@
 * Diam - Design, employee journey, customer journey 
 
 **Sprint issues backlog**
-[Web Github projects](https://github.com/orgs/domits1/projects/4)
-[App Github projects](https://github.com/orgs/domits1/projects/5)
+* [Web Github projects](https://github.com/orgs/domits1/projects/4)
+* [App Github projects](https://github.com/orgs/domits1/projects/5)
