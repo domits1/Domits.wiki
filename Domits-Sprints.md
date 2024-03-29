@@ -7,4 +7,4 @@
 * [Sprint 6 (QA Testing/AI)](https://github.com/domits1/Domits/wiki/Sprint-6-(QA-Testing-AI))
 * [Sprint 7 (Revenue Management)](https://github.com/domits1/Domits/wiki/Sprint-7-(Revenue-Management))
 * [Sprint 8 (Property Management System (PMS))](https://github.com/domits1/Domits/wiki/Sprint-8-(Property-Management-System-(PMS)))
-* [Sprint 9 [(Channel Management)](https://github.com/domits1/Domits/wiki/Sprint-9-(Channel-Management))
+* [Sprint 9 (Channel Management)](https://github.com/domits1/Domits/wiki/Sprint-9-(Channel-Management))
