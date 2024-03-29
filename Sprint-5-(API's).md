@@ -14,6 +14,7 @@
 
 Extra: 
 * Research Domits general AI/ML & Domits Chat AI/ML
+* Research Testing with Cypress & Jest
 * AWS business logic 
 * Focus Web 20% & App 80%
 
