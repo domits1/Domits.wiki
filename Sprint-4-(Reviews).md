@@ -2,8 +2,10 @@
 * [Sprint 1](https://github.com/domits1/Domits/wiki/Sprint-1-(Web))
 * [Sprint 2](https://github.com/domits1/Domits/wiki/Sprint-2-(App))
 * [Sprint 3](https://github.com/domits1/Domits/wiki/Sprint-3-(Web-App))
+***
 
-**Sprint doel: **
+
+**Sprint doel:**
 * Iteraties Sprint 1, 2 en 3 (db, onboardings, dashboards, search, book, chat, pay)
 * Web/app reviews kunnen worden gegeven aan beide partijen. 
 
