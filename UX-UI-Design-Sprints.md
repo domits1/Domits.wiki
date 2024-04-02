@@ -2,6 +2,9 @@
 * [Changelog](https://www.figma.com/file/XcpolnYxqcUX9plo0IldHY/CHANGELOG?type=design&mode=design&t=lQdhCkSeRiFEe89r-0)
 * [Domits Engineering Sprints](https://github.com/domits1/Domits/wiki/Domits-Sprints)
 * [Scrum guide](https://scrumguides.org/scrum-guide.html)
+* [Web customer journey](https://github.com/domits1/Domits/issues/11) onboardings, dashboards, search, book, chat, pay, review, API
+* [App customer journey](https://github.com/domits1/Domits/issues/64) onboardings, dashboards, search, book, chat, pay, review, API
+* [Employee journey web/app](https://github.com/domits1/Domits/issues/158)
 
 **Design Sprints**
 * Sprint 1 Web
