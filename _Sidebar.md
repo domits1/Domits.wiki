@@ -7,7 +7,7 @@
   * [Github projects](https://github.com/domits1/Domits/wiki/Github-projects)
   * [Quick/Medium fixes](https://github.com/domits1/Domits/wiki/Quick-Medium-fixes-(issues))
   * [Database schema design](https://github.com/domits1/Domits/wiki/Database-schema-design)
-  * [UX/UI design](https://github.com/domits1/Domits/wiki/UX-UI-Design)
+  * [UX/UI design sprints](https://github.com/domits1/Domits/wiki/UX-UI-Design-Sprints)
 * **Tools**
   * [AWS Business Logic](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
   * [Hosting](https://github.com/domits1/Domits/wiki/Hosting)
