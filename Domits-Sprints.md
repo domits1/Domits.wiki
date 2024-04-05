@@ -5,7 +5,7 @@
 * [Sprint 4 (Reviews)](https://github.com/domits1/Domits/wiki/Sprint-4-(Reviews))
 * [Sprint 5 (Property Management System (PMS))](https://github.com/domits1/Domits/wiki/Sprint-(Property-Management-System-(PMS)))
 -
-* [Sprint X (API's)](https://github.com/domits1/Domits/wiki/Sprint-5-(API's))
-* [Sprint X (QA Testing/AI)](https://github.com/domits1/Domits/wiki/Sprint-6-(QA-Testing-AI))
-* [Sprint X (Revenue Management)](https://github.com/domits1/Domits/wiki/Sprint-7-(Revenue-Management))
-* [Sprint X (Channel Management)](https://github.com/domits1/Domits/wiki/Sprint-9-(Channel-Management))
+* [Sprint X (API's)](https://github.com/domits1/Domits/wiki/Sprint-(API's))
+* [Sprint X (QA Testing/AI)](https://github.com/domits1/Domits/wiki/Sprint-(QA-Testing-AI))
+* [Sprint X (Revenue Management)](https://github.com/domits1/Domits/wiki/Sprint-(Revenue-Management))
+* [Sprint X (Channel Management)](https://github.com/domits1/Domits/wiki/Sprint-(Channel-Management))
