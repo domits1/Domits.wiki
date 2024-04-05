@@ -1,4 +1,4 @@
-**Domits Sprint 8 Property Management System (PMS)**
+**Domits Sprint 5 Property Management System (PMS)**
 * [Sprint 1 (Web)](https://github.com/domits1/Domits/wiki/Sprint-1-(Web))
 * [Sprint 2 (App)](https://github.com/domits1/Domits/wiki/Sprint-2-(App))
 * [Sprint 3 (Web/App)](https://github.com/domits1/Domits/wiki/Sprint-3-(Web-App))
