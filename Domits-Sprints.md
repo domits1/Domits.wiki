@@ -3,7 +3,7 @@
 * [Sprint 2 (App)](https://github.com/domits1/Domits/wiki/Sprint-2-(App))
 * [Sprint 3 (Web/App)](https://github.com/domits1/Domits/wiki/Sprint-3-(Web-App))
 * [Sprint 4 (Reviews)](https://github.com/domits1/Domits/wiki/Sprint-4-(Reviews))
-* [Sprint 5 (Property Management System (PMS))](https://github.com/domits1/Domits/wiki/Sprint-8-(Property-Management-System-(PMS)))
+* [Sprint 5 (Property Management System (PMS))](https://github.com/domits1/Domits/wiki/Sprint-(Property-Management-System-(PMS)))
 -
 * [Sprint X (API's)](https://github.com/domits1/Domits/wiki/Sprint-5-(API's))
 * [Sprint X (QA Testing/AI)](https://github.com/domits1/Domits/wiki/Sprint-6-(QA-Testing-AI))
