@@ -1,13 +1,14 @@
 ## 📝  **General**
+* **Commercial**
+  * [Sprints](https://github.com/domits1/Domits/wiki/Domits-Sprints)
+  * [Github projects](https://github.com/domits1/Domits/wiki/Github-projects)
+  * [UX/UI design sprints](https://github.com/domits1/Domits/wiki/UX-UI-Design-Sprints)
 * **General workflow**
   * [Code conventions](https://github.com/domits1/Domits/wiki/Code-conventions)
   * [Github basics](https://github.com/domits1/Domits/wiki/Github-basics--(mention-everday-pull-and-when-you-should-merge))
   * [Github workflow](https://github.com/domits1/Domits/wiki/Github:-workflow)
-  * [Sprints](https://github.com/domits1/Domits/wiki/Domits-Sprints)
-  * [Github projects](https://github.com/domits1/Domits/wiki/Github-projects)
   * [Quick/Medium fixes](https://github.com/domits1/Domits/wiki/Quick-Medium-fixes-(issues))
   * [Database schema design](https://github.com/domits1/Domits/wiki/Database-schema-design)
-  * [UX/UI design sprints](https://github.com/domits1/Domits/wiki/UX-UI-Design-Sprints)
 * **Tools**
   * [AWS Business Logic](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
   * [Hosting](https://github.com/domits1/Domits/wiki/Hosting)
