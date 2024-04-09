@@ -9,7 +9,9 @@
 
 **Sprint goal:**
 * Iterations Sprint 1, 2, 3, & 4 (db, onboardings, dashboards, search, book, chat, pay, review, API, Rev)
+* [Website: Host dashboard main (PMS)](https://github.com/domits1/Domits/issues/149)
 * [(Property Management System (PMS)](https://github.com/domits1/Domits/milestone/38)
+
 
 **Extra:**
 * Research 
@@ -49,11 +51,12 @@
 * Discuss adjustments for the next sprint (retrospective)
 
 **Sprint milestones**
+* [Host dashboard](https://github.com/domits1/Domits/milestone/23) 
 * [(Property Management System (PMS)](https://github.com/domits1/Domits/milestone/38)
 
 …
 **Responsibilities team**
-* Tim Hart - Product management, Web/app
+* Tim Hart - Product management
 * Tim Seijlhouwer - Product management
 * Hamza - Head of Engineering, AWS business logic
 * Chahid - Head of Apps, bookings, AWS business logic
