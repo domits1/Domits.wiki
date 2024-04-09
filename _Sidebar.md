@@ -9,6 +9,7 @@
   * [Github workflow](https://github.com/domits1/Domits/wiki/Github:-workflow)
   * [Quick/Medium fixes](https://github.com/domits1/Domits/wiki/Quick-Medium-fixes-(issues))
   * [Database schema design](https://github.com/domits1/Domits/wiki/Database-schema-design)
+  * [Daily summaries](https://github.com/domits1/Domits/wiki/Guide-for-Writing-Daily-Activity-Summaries)
 * **Tools**
   * [AWS Business Logic](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
   * [Hosting](https://github.com/domits1/Domits/wiki/Hosting)
