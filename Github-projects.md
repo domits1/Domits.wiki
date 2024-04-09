@@ -1,7 +1,7 @@
 Sprint issues backlog
 
-[Web Github projects](https://github.com/orgs/domits1/projects/4)
-[App Github projects](https://github.com/orgs/domits1/projects/5)
+* [Web Github projects](https://github.com/orgs/domits1/projects/4)
+* [App Github projects](https://github.com/orgs/domits1/projects/5)
 
 Github projects can be found here:
 
