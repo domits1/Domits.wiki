@@ -11,8 +11,8 @@
 * Sprint 2 App
 * Sprint 3 Web/App
 * Sprint 4 Reviews
+* Sprint 5 Property Management System (PMS)
 * Sprint X API's
 * Sprint X QA Testing/AI
-* Sprint X Job Management System 
 * Sprint X Revenue Management
 * Sprint X Channel Management
