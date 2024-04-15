@@ -54,5 +54,4 @@
 * [Checklist testing](https://github.com/domits1/Domits/wiki/Checklist-Testing)
 * [AWS testing tools](https://github.com/domits1/Domits/wiki/AWS-testing-tools)
 * [Cypress and Jest](https://github.com/domits1/Domits/wiki/Cypress-(e2e)-%E2%80%90-Jest-(Unit))
-* [Cypress automated testing](https://github.com/domits1/Domits/wiki/cypress-automated-testing)
-* [Testing resources](https://github.com/domits1/Domits/wiki/Testing-resources)
+* [Automated testing](https://github.com/domits1/Domits/wiki/cypress-automated-testing)
