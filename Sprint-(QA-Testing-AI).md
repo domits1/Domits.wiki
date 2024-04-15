@@ -9,7 +9,7 @@
 
 **Sprint goal:**
 * Iterations Sprint 1, 2, 3, 4 & 5 (db, onboardings, dashboards, search, book, chat, pay, review, API)
-* [Wiki testing 101](https://github.com/domits1/Domits/wiki/Testing-101), [checklist](https://github.com/domits1/Domits/wiki/Checklist-Testing), [AWS testing tools](https://github.com/domits1/Domits/wiki/AWS-testing-tools), (https://github.com/domits1/Domits/wiki/Cypress-(e2e)-%E2%80%90-Jest-(Unit)
+* Wiki docs [testing 101](https://github.com/domits1/Domits/wiki/Testing-101), [checklist](https://github.com/domits1/Domits/wiki/Checklist-Testing), [AWS testing tools](https://github.com/domits1/Domits/wiki/AWS-testing-tools), [Cypress/Jest](https://github.com/domits1/Domits/wiki/Cypress-(e2e)-%E2%80%90-Jest-(Unit))
 * [QA Testing Cypress & Jest](https://github.com/domits1/Domits/milestone/15) 
 * [AI chat for trip planning, host onboarding, customer service](https://github.com/domits1/Domits/milestone/42)
 
@@ -45,18 +45,18 @@
 
 …
 **Responsibilities team**
-Tim Seijlhouwer - Product management, web/app
-Hamza - Head of Engineering, AWS business logic
-Chahid - Head of Apps, bookings, AWS business logic
-Sebastiaan - Head of Web, CI/CD pipeline, API, AWS business logic
-Jiaming - Reviews, Payments/Wallet, Testing, CI/CD pipeline, AWS business logic
-Kacper - Testing, Search web/app
-Muhammed - Payments, AWS business logic
-Nabil - Messages, Notifications, mail, AWS business logic
-Nick - Messages, AI chatbot
-Leila - Design - customer journey, employee journey
-Diam - Design, employee journey, customer journey
-General dev support: Tim Hart, Gianni, Quinten
+* Tim Seijlhouwer - Product management, web/app
+* Hamza - Head of Engineering, AWS business logic
+* Chahid - Head of Apps, bookings, AWS business logic
+* Sebastiaan - Head of Web, CI/CD pipeline, API, AWS business logic
+* Jiaming - Reviews, Payments/Wallet, Testing, CI/CD pipeline, AWS business logic
+* Kacper - Testing, Search web/app
+* Muhammed - Payments, AWS business logic
+* Nabil - Messages, Notifications, mail, AWS business logic
+* Nick - Messages, AI chatbot
+* Leila - Design - customer journey, employee journey
+* Diam - Design, employee journey, customer journey
+* General dev support: Tim Hart, Gianni, Quinten
 
 **Sprint issues backlog**
 * [Web Github projects](https://github.com/orgs/domits1/projects/4)
