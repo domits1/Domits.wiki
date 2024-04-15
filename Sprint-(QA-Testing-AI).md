@@ -1,32 +1,26 @@
-**Domits Sprint X (Testing/AI)**
+**Domits Sprint 6 (Testing/AI)**
 * [Sprint 1 (Web)](https://github.com/domits1/Domits/wiki/Sprint-1-(Web))
 * [Sprint 2 (App)](https://github.com/domits1/Domits/wiki/Sprint-2-(App))
 * [Sprint 3 (Web/App)](https://github.com/domits1/Domits/wiki/Sprint-3-(Web-App))
 * [Sprint 4 (Reviews)](https://github.com/domits1/Domits/wiki/Sprint-4-(Reviews))
+* [Sprint 5 (PMS)](https://github.com/domits1/Domits/wiki/Sprint-(Property-Management-System-(PMS))
+
 -
-* [Sprint X (API's)](https://github.com/domits1/Domits/wiki/Sprint-(API's))
 ***
 
 
 **Sprint goal:**
 * Iterations Sprint 1, 2, 3, 4 & 5 (db, onboardings, dashboards, search, book, chat, pay, review, API)
+* [Wiki testing 101](https://github.com/domits1/Domits/wiki/Testing-101), [checklist](https://github.com/domits1/Domits/wiki/Checklist-Testing), [AWS testing tools](https://github.com/domits1/Domits/wiki/AWS-testing-tools), (https://github.com/domits1/Domits/wiki/Cypress-(e2e)-%E2%80%90-Jest-(Unit)
 * [QA Testing Cypress & Jest](https://github.com/domits1/Domits/milestone/15) 
-* General AI for Domits
-* AI for chat
-
-**Extra:**
-* Research 
-* AWS business logic 
-* Focus Web 20% & App 80%
+* [AI chat for trip planning, host onboarding, customer service](https://github.com/domits1/Domits/milestone/42)
 
 **Sprint goal UX/UI:**
 * The intention is to be 1 or 2 sprints ahead of the engineering team
 * Flowcharts/wireframes
 
-
 **Sprint duration:**
 * 23 april 2024 until 7 may 2024 ( 2 weeks )
-
 
 **Sprint planning meeting:**
 * 23 april 2024 
@@ -34,7 +28,6 @@
 * Determine together which backlog items are included (issues)
 * Division of tasks based on issues
 * Define definition of done
-
 
 **Sprint review:**
 * 7 may 2024
@@ -50,20 +43,22 @@
 
 **Sprint milestones**
 * [QA Testing Cypress & Jest](https://github.com/domits1/Domits/milestone/15) 
-* 
+* [AI/ML research](https://github.com/domits1/Domits/milestone/42)
 
 …
 **Responsibilities team**
-* Tim Hart - Head of Product, Web/app
-* Chahid - Head of Engineering, bookings, AWS business logic
-* Sebastiaan - Head of Web, CI/CD pipeline, API, AWS business logic
-* Hamza - Head of Apps, AWS business logic
-* Jiaming - Reviews, Payments/Wallet, Testing, CI/CD pipeline, AWS business logic
-* Kacper - Testing, Search web/app
-* Muhammed - Payments, AWS business logic
-* Nabil - Messages, Notifications, mail, AWS business logic
-* Leila - Design - customer journey, employee journey
-* Diam - Design, employee journey, customer journey 
+Tim Seijlhouwer - Product management, web/app
+Hamza - Head of Engineering, AWS business logic
+Chahid - Head of Apps, bookings, AWS business logic
+Sebastiaan - Head of Web, CI/CD pipeline, API, AWS business logic
+Jiaming - Reviews, Payments/Wallet, Testing, CI/CD pipeline, AWS business logic
+Kacper - Testing, Search web/app
+Muhammed - Payments, AWS business logic
+Nabil - Messages, Notifications, mail, AWS business logic
+Nick - Messages, AI chatbot
+Leila - Design - customer journey, employee journey
+Diam - Design, employee journey, customer journey
+General dev support: Tim Hart, Gianni, Quinten
 
 **Sprint issues backlog**
 * [Web Github projects](https://github.com/orgs/domits1/projects/4)
