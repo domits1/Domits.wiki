@@ -12,13 +12,6 @@
   * [Daily summaries](https://github.com/domits1/Domits/wiki/Guide-for-Writing-Daily-Activity-Summaries)
 * **Tools**
   * [AWS Business Logic](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
-  * [Hosting](https://github.com/domits1/Domits/wiki/Hosting)
-  * [Monitoring](https://github.com/domits1/Domits/wiki/Monitoring)
-  * [Performance & scalability](https://github.com/domits1/Domits/wiki/Performance-&-scalability)
-  * [Portability & compatibility](https://github.com/domits1/Domits/wiki/Portability-&-compatibility)
-  * [Reliability, availability & maintainability](https://github.com/domits1/Domits/wiki/Reliability,-availability-&-maintainability)
-  * [Security, risk & compliance](https://github.com/domits1/Domits/wiki/Security,-risk-&-compliance)
-  * [Localization](https://github.com/domits1/Domits/wiki/Localization)
   * [Apis](https://github.com/domits1/Domits/wiki/APIs)
   * [FAQ](https://github.com/domits1/Domits/wiki/Frequently-Asked-Questions-(FAQ))
   * [Debugging](https://github.com/domits1/Domits/wiki/Debugging)
