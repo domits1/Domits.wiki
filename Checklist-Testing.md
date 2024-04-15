@@ -2,6 +2,16 @@
 
 Monitoring the health of a test suite is crucial to ensure the reliability of your application and provide confidence to the commercial side. Here are some best practices:
 
+- **Static Testing**: 
+    - Static testing is conducted manually or with tools that evaluate code work. It is critically important for safety-critical systems and security testing. During this testing, requirements (functional, security, and business), architecture, design, code, contracts, plans, configuration, and infrastructure are verified.
+- **Dynamic Testing**: 
+    - Dynamic testing is conducted while executing a program and is done by levels (test activities are consolidated into groups to test software at certain developmental stages). Here we test both separated elements and the whole system. Test levels refer to different activities of the development lifecycle because system responses change during the development process.
+- **Test Design**: 
+    - Test design allows you to plan and prioritize test cases and their sets, define important data to support test conditions and cases, design test environments, determine necessary tools and infrastructure, and seize bidirectional traceability between the test basis, conditions, and cases and even provide automated testing in perspective for truly high-level quality assurance.
+ 
+ 
+Extensive checklist: 
+
 - **Small, Fast and Isolated Tests**: 
     - Ensure that your individual tests are small, fast and isolated from one another. Slow tests delay feedback. Tests that depend on each other can lead to false positives/negatives.
 - **Test Review**: 
