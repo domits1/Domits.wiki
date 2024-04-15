@@ -19,6 +19,13 @@
 
 **Potential AWS products:**
 https://aws.amazon.com/products/
+* Hosting
+* Monitoring
+* Performance & scalability
+* Portability & compatibility
+* Reliability, availability & maintainability
+* Security, risk & compliance
+* Localization
 
 ***
 
