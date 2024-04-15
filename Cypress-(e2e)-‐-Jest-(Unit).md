@@ -1,3 +1,6 @@
+* [Cypress](https://www.cypress.io/) e2e testing
+* [Jest](https://jestjs.io/) Unit testing
+
 # Introduction Cypress
 
 ### Step 1
