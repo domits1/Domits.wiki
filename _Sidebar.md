@@ -50,8 +50,9 @@
 * [Web admin panel](https://github.com/domits1/Domits/wiki/Web-admin-panel)
 
 ## 📈  **Testing**
-* [Why don't we start coding?](https://github.com/domits1/Domits/wiki/Why-don't-we-start-coding%3F)
+* [Testing 101](https://github.com/domits1/Domits/wiki/Testing-101)
 * [Checklist testing](https://github.com/domits1/Domits/wiki/Checklist-Testing)
-* [Introduction Cypress](https://github.com/domits1/Domits/wiki/Introduction-Cypress)
+* [AWS testing tools](https://github.com/domits1/Domits/wiki/AWS-testing-tools)
+* [Cypress and Jest](https://github.com/domits1/Domits/wiki/Cypress-(e2e)-%E2%80%90-Jest-(Unit))
 * [Cypress automated testing](https://github.com/domits1/Domits/wiki/cypress-automated-testing)
 * [Testing resources](https://github.com/domits1/Domits/wiki/Testing-resources)
