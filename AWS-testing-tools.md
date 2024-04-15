@@ -1,0 +1,8 @@
+**AWS Tools For Software Testing**
+
+* [AWS Device Farm](https://aws.amazon.com/device-farm/): A cloud-based mobile app testing service that allows developers to test their apps on real devices in the AWS Cloud. This service supports both Android and iOS devices and can be used to automate testing using frameworks such as Appium and Espresso.
+* [AWS Lambda](https://aws.amazon.com/lambda/): A serverless compute service that allows developers to run code in response to events or triggers. This service can be used to automate the execution of test cases and to perform continuous integration and continuous deployment (CI/CD) of test scripts.
+* [AWS CodeBuild](https://aws.amazon.com/codebuild/): A fully managed build service that can be used to compile, test, and package code. This service can be used to create a CI/CD pipeline for testing code changes automatically.
+* [AWS CodePipeline](https://aws.amazon.com/codepipeline/): A fully managed continuous delivery service that can be used to automate the release process for applications. This service can be used to automatically build, test, and deploy code changes to production.
+* [AWS CodeCommit](https://aws.amazon.com/codecommit/): A fully managed source control service that can be used to store and manage code repositories securely. This service can be used to store test scripts and to track changes to them over time.
+* [Amazon CloudWatch](https://aws.amazon.com/cloudwatch/): A monitoring service that can be used to collect and track metrics, collect and monitor log files, and set alarms. This service can be used to monitor the performance of test cases and to trigger alerts when issues arise.
