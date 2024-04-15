@@ -4,8 +4,6 @@
 * [Sprint 3 (Web/App)](https://github.com/domits1/Domits/wiki/Sprint-3-(Web-App))
 * [Sprint 4 (Reviews)](https://github.com/domits1/Domits/wiki/Sprint-4-(Reviews))
 * [Sprint 5 (PMS)](https://github.com/domits1/Domits/wiki/Sprint-(Property-Management-System-(PMS)))
-
--
 ***
 
 
