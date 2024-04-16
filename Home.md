@@ -34,14 +34,14 @@ You may also use the shortened version amplify pull if you already have the Ampl
 Assuming you are currently in the base folder for the repository, navigate to the correct folder by running cd web.
 Put the backend files on your system by running the pull command listed above.
 Running step 2's command will prompt you to fill in some inputs:
-Choose your default editor: Select None.
-Choose the type of app that you're building: Javascript.
-What type of Javascript framework are you using: react
-Source directory path: src
-Distribution Directory Path: Leave this as it is
-Build Command: Leave this as it is.
-Start Command: Leave this as it is.
-Do you plan on modifying this backend: no
+* Choose your default editor: Select None.
+* Choose the type of app that you're building: Javascript.
+* What type of Javascript framework are you using: react
+* Source directory path: src
+* Distribution Directory Path: Leave this as it is
+* Build Command: Leave this as it is.
+* Start Command: Leave this as it is.
+* Do you plan on modifying this backend: no
 
 
 ### Navigate to the Project Directory:
