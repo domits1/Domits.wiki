@@ -21,7 +21,7 @@ Open your terminal and run the following command to clone the develop branch of 
 ## Backend Setup
 ### Our backend is cloud-based and uses AWS Amplify. To get the backend up and running on your system, follow these instructions:
 
-Install the Amplify CLI globally with the following command:'npm install -g @aws-amplify/cli'
+Install the Amplify CLI globally with the following command:`npm install -g @aws-amplify/cli`
 After installing the CLI, running `amplify -v` will return the version number. Use this to check if the install went well. Example of an output from a successful install: 12.10.1
 Depending on whether you're working on the web app or the mobile app, navigate to the corresponding folder using **cd web**.
 
