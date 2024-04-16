@@ -18,7 +18,7 @@ Open your terminal and run the following command to clone the develop branch of 
 
 `git clone https://github.com/domits1/Domits.git
 
-##Backend Setup
+## Backend Setup
 Our backend is cloud-based and uses AWS Amplify. To get the backend up and running on your system, follow these instructions:
 
 Install the Amplify CLI globally with the following command: npm install -g @aws-amplify/cli
