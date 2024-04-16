@@ -16,8 +16,8 @@ Before you start, ensure you have [Node.js](https://nodejs.org/) installed on yo
 
 Open your terminal and run the following command to clone the develop branch of the Domits repository:
 
-`git clone -b develop https://github.com/your-username/domits.git`
-Replace your-username with your actual GitHub username.
+`git clone https://github.com/domits1/Domits.git
+
 
 ### Navigate to the Project Directory:
 `cd domits`
