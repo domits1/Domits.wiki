@@ -21,15 +21,16 @@ Open your terminal and run the following command to clone the develop branch of 
 ## Backend Setup
 Our backend is cloud-based and uses AWS Amplify. To get the backend up and running on your system, follow these instructions:
 
-Install the Amplify CLI globally with the following command: npm install -g @aws-amplify/cli
+### Install the Amplify CLI globally with the following command: npm install -g @aws-amplify/cli
 After installing the CLI, running amplify -v will return the version number. Use this to check if the install went well. Example of an output from a successful install: 12.10.1
 Depending on whether you're working on the web app or the mobile app, navigate to the corresponding folder using cd web, respectively.
-Hint: Before running the upcoming command, ask for the login credentials to the Domits AWS account.
 
-Ask for the login details to the Domits AWS account. Once you have the credentials, install the Amplify backend configuration using the following command: amplify pull --appId d2j290dx5bs7ht --envName acceptance If this fails, try removing the folders named amplify and rerun the command.
+### Hint: Before running the upcoming command, ask for the login credentials to the Domits AWS account.
+
+### Ask for the login details to the Domits AWS account. Once you have the credentials, install the Amplify backend configuration using the following command: amplify pull --appId d2j290dx5bs7ht --envName acceptance If this fails, try removing the folders named amplify and rerun the command.
 You may also use the shortened version amplify pull if you already have the Amplify backend on your system. Note: After running amplify pull, the files may end up in /web instead of /web/src. If that is the case, move the relevant files (aws-exports.js and amplifyconfiguration.json) to the /web/src folder.
 
-For web developers:
+### For web developers:
 Assuming you are currently in the base folder for the repository, navigate to the correct folder by running cd web.
 Put the backend files on your system by running the pull command listed above.
 Running step 2's command will prompt you to fill in some inputs:
