@@ -56,7 +56,7 @@
 * Nick - Messages, AI chatbot
 * Leila - Design - customer journey, employee journey
 * Diam - Design, employee journey, customer journey
-* General dev support: Tim Hart, Gianni, Quinten
+* General dev support: Tim Hart, 
 
 **Sprint issues backlog**
 * [Web Github projects](https://github.com/orgs/domits1/projects/4)
