@@ -50,6 +50,10 @@
 * Feedback and reflection
 * Discuss adjustments for the next sprint (retrospective)
 
+**Sprint retrospective**
+* These are improvements for the next sprint
+Check-in and check-out guests
+
 **Sprint milestones**
 * [Host dashboard](https://github.com/domits1/Domits/milestone/23) 
 * [(Property Management System (PMS)](https://github.com/domits1/Domits/milestone/38)
