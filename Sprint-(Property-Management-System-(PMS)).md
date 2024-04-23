@@ -53,6 +53,7 @@
 **Sprint retrospective**
 * These are improvements for the next sprint
 * Check-in and check-out guests
+* Plan, build, code, test, release, deploy, operate and monitor the software.
 
 **Sprint milestones**
 * [Host dashboard](https://github.com/domits1/Domits/milestone/23) 
