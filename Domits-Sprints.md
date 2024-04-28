@@ -10,5 +10,5 @@
 * [Sprint X (API's)](https://github.com/domits1/Domits/wiki/Sprint-(API's))
 * [Sprint X (Revenue Management)](https://github.com/domits1/Domits/wiki/Sprint-(Revenue-Management))
 * [Sprint X (Channel Management)](https://github.com/domits1/Domits/wiki/Sprint-(Channel-Management))
-
+-
 Reporting, Occupancy/ADR, IoT Hub, Dynamic pricing, Screening
