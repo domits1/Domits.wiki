@@ -69,4 +69,4 @@
 
 **Sprint issues backlog**
 * [Web Github projects](https://github.com/orgs/domits1/projects/4)
-* [App Github projects](https://github.com/orgs/domits1/projects/5)
+* [App Github projects](https://github.com/orgs/domits1/projects/5).
