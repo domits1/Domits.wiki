@@ -12,7 +12,8 @@
 * Iterations Sprint 1 - 6 (db, onboardings, dashboards, search, book, chat, pay, review, QA Test)
 * iOS/Android Apps live 
 * [Milestone App: General](https://github.com/domits1/Domits/milestone/11) 
-* [App testing main issue](https://github.com/domits1/Domits/issues/605) 
+* [App testing main issue](https://github.com/domits1/Domits/issues/605)
+* Test driven development  
 
 **Sprint goal UX/UI:**
 * The intention is to be 1 or 2 sprints ahead of the engineering team
@@ -27,6 +28,7 @@
 * Determine together which backlog items are included (issues)
 * Division of tasks based on issues
 * Define definition of done
+* Tot in hoe verre gaan wij test driven development toepassen
 
 **Sprint review:**
 * ... 2024
