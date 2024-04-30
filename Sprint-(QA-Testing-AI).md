@@ -39,6 +39,10 @@
 * Feedback and reflection
 * Discuss adjustments for the next sprint (retrospective)
 
+**Agenda sprint retrospective:**
+* Share on Friday the weekplanning of next week
+* Presentations: Web/App, database, payments, messages, booking/availability, AWS, Search, QA testing, reviews, APIs, AI/ML, people, growth, UX/UI designer, developer, product owner.
+
 **Sprint milestones**
 * [QA Testing Cypress & Jest](https://github.com/domits1/Domits/milestone/15) 
 * [AI/ML research](https://github.com/domits1/Domits/milestone/42)
