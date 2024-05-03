@@ -46,6 +46,7 @@ describe('Button component', () => {
     expect(screen.getByRole('button')).toHaveTextContent('Clicked');
   });
 });
+```
 
 **In this example:**
 
