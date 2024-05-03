@@ -6,8 +6,8 @@ This document outlines the Test-Driven Development (TDD) approach used in our Re
 
 
 
- ##Development Environment
- ###Tools and Technologies
+ ## Development Environment
+ ### Tools and Technologies
 •	React: A JavaScript library for building user interfaces.
 •	Jest: A JavaScript testing framework used for writing unit tests in our project.
 
