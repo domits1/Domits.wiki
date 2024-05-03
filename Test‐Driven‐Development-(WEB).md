@@ -66,13 +66,13 @@ Common Jest Issues: Address typical issues such as asynchronous testing errors o
 
 **Test Files Location**
 In our project, test files are organized under the __tests__ directory in the folder “components”. It should like like this:
-
-`/src
+```
+/src
 /components
   /__tests__
       Button.test.js
-      searchbar.test.js`
-
+      searchbar.test.js
+```
 
 **Running Tests**
 To run the tests use the npm scripts. Here’s how:
