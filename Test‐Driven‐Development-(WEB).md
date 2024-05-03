@@ -92,6 +92,7 @@ Using TDD with Jest for React development not only ensures that the code meets i
 
 **Sources:**
 https://martinfowler.com/bliki/TestDrivenDevelopment.html
+***
 https://opensource.com/article/20/1/test-driven-development
 
 
