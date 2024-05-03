@@ -1,1 +1,81 @@
-Web Search
+# Search Bar Component Documentation
+###
+## Overview
+The Search Bar component enables users to perform searches by selecting locations and accommodations, specifying dates, and configuring the number of guests. This interactive element enhances the user experience by offering dynamic search capabilities within the application. The filles that are resonsible for searching are: SearchBar.jsx in base folder and Accommodations.js in Home folder.
+###
+## Utilized Packages:
+* react-datepicker: Used for selecting dates.
+* react-icons/fa: Provides various icons (e.g., FaTimes, FaSearchLocation) used across the search bar for interactive elements.
+* react-country-flag: Displays country flags based on user location selections.
+* react-places-autocomplete: Allows for autocomplete functionality in the location input field, enhancing user interaction by suggesting possible locations based on typed text.
+* react-select: Renders the accommodation type dropdown, allowing users to choose from predefined options.
+* country-data: Supplies data related to countries, utilized mainly for retrieving country flags and additional country-specific information.
+###
+## Component Structure
+Date Selection: Utilizes DatePicker from react-datepicker to allow users to select check-in and check-out dates.
+Location Search: Incorporates PlacesAutocomplete to search and select geographical locations dynamically.
+Accommodation Type: Uses Select from react-select to enable selection from different types of accommodations like apartments, houses, villas, etc.
+Guest Counters: Custom sub-components manage the number of adults, children, infants, and pets. Each counter allows incrementing or decrementing values.
+Search Interaction: The component includes a search button that triggers the search process, fetching data based on user inputs using predefined APIs.
+###
+## Key Functions
+* handleSelect: Handles the selection of an address from the autocomplete dropdown and fetches latitude and longitude for the selected location.
+* handleSearch: Connects to a predefined API to fetch accommodation data based on user inputs.
+* toggleGuestDropdown, resetGuests, and resetDates: Functions to toggle visibility of dropdowns and reset selected values.
+###
+## Error Handling
+Displays error messages to users in case of unsuccessful search operations or API failures.
+CSS Styles
+The styles are defined in SearchBar.css, focusing on responsiveness and interactive elements like buttons and input fields.
+###
+
+# Interaction Between Accommodations Component and SearchBar
+## Overview
+The Accommodations component directly interacts with the SearchBar by receiving and dynamically updating its content based on search results. This interaction allows for real-time filtering and display of accommodation listings according to user inputs from the search bar.
+
+## Key Functionality
+* Receiving Search Results: The component accepts searchResults as a prop from the SearchBar. These results contain user-defined filters and criteria such as location, accommodation type, and date range.
+* Dynamic Updating: Utilizes the useEffect hook to listen for changes in the searchResults prop. Whenever searchResults is updated, the component immediately formats and displays these results without needing to fetch default data from the API.
+* Data Formatting: Before setting the search results to the accolist state, the component formats each item to ensure consistency in how data is displayed. This includes extracting and structuring fields like images, titles, city, country, and pricing details.
+###
+## Conditional Data Fetching
+Default Data Fetching: If no searchResults are provided (i.e., the search bar has not been used or no results are available from the search), the component defaults to fetching all accommodation data from a predefined API endpoint.
+Immediate Update on New Search: When new search results are provided, the component bypasses the default fetch and directly updates the accommodation list to reflect the search criteria, enhancing responsiveness and user interaction.
+###
+## Component Interaction
+Format Data Function: A dedicated function within the component transforms raw accommodation data into a user-friendly format that is then set to the accolist state. This ensures that all listings, whether fetched from the API or received from the search bar, maintain a uniform appearance and structure on the homepage.
+###
+## Usage Scenario
+When a user submits a search query via the SearchBar, relevant results are passed to the Accommodations component, which then immediately updates the displayed listings. This dynamic response to user input ensures that only relevant accommodations are shown, based on the user's search parameters.
+###
+# Backend Interaction for Search Functionality
+## Overview
+The backend component of the search functionality is primarily handled by an AWS Lambda function. This function is triggered via an API Gateway endpoint, which is called from the frontend when the user initiates a search through the handleSearch method in the React application.
+
+## AWS Lambda Function
+Functionality: The Lambda function retrieves accommodation data from a DynamoDB table based on search parameters such as accommodation type and location (city or country).
+Data Handling: It processes query string parameters to construct a filter expression used in querying DynamoDB. The function supports filtering by both accommodation type and location, with the location filter handling either city, country, or both.
+AWS Services Used
+API Gateway: Manages the HTTP endpoint that triggers the Lambda function. It handles incoming requests from the frontend and passes them to Lambda.
+Lambda: Executes the backend logic in response to API Gateway requests. It uses provided search parameters to query DynamoDB.
+DynamoDB: Stores the accommodation data that Lambda queries. The database is designed to scale with the application and provides quick data retrieval.
+###
+## Function Execution Flow
+ * Receive Input: Lambda receives an event object from API Gateway that contains query parameters.
+ * Parameter Parsing and Transformation:
+ Converts the query parameters (accommodation type and search term) to title case to ensure consistency in filtering.
+ Splits the search term into city and country components if applicable.
+ * DynamoDB Query Preparation:
+ Constructs a filter expression based on the parsed parameters.
+ Uses attribute names and values to dynamically build the query based on user input.
+ * Data Retrieval:
+ Executes a scan operation on DynamoDB using the constructed parameters.
+ Filters the scanned data according to the specified conditions.
+ * Response Handling:
+ On successful data retrieval, formats the result as JSON and returns it with a 200 OK status code.
+ On failure, logs the error and returns a 500 Internal Server Error status code with error details.
+###
+## Error Handling
+The Lambda function includes error handling to catch and respond to any issues during the execution, such as problems with the DynamoDB connection or query execution.
+Integration with Frontend
+The frontend invokes this backend functionality through a network request to the API Gateway endpoint, passing search parameters as query strings. The backend processes these parameters, queries DynamoDB, and returns the relevant accommodation data to the frontend for display.
