@@ -4,6 +4,8 @@
 **Introduction**
 This document outlines the Test-Driven Development (TDD) approach used in our React project. TDD is a software development process that relies on the repetition of a very short development cycle: first the developer writes a failing automated test case that defines a desired improvement or new function, then the code is produced to pass that test, and finally the code is refactored to acceptable standards.
 
+***
+
 ## Development Environment
 ### Tools and Technologies
 •	React: A JavaScript library for building user interfaces.
@@ -17,6 +19,7 @@ Make the Test Pass: Write the minimum amount of code necessary to make the test 
 Refactor: Optimize and simplify your code without changing functionality. This makes for a cleaner and more maintainable code base.
 Repeat: Repeat this cycle for each new feature or bug fix.
 
+***
 ### Test Specifications
 Unit Testing with Jest
 Test Structure
@@ -24,24 +27,25 @@ describe block: Used to group together similar tests.
 it block: Describes a single test case.
 Example: Testing a button component:
 
+`
+import React from 'react';
+import { render, screen } from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
+import Button from './Button';
 
-`import React from 'react';`
-`import { render, screen } from '@testing-library/react';`
-`import userEvent from '@testing-library/user-event';`
-`import Button from './Button';`
+describe('Button component', () => {
+it('renders the button with initial text', () => {
+render(<Button />);
+expect(screen.getByRole('button')).toHaveTextContent('Click me');
+});
 
-`describe('Button component', () => {`
-`it('renders the button with initial text', () => {`
-`render(<Button />);`
-`expect(screen.getByRole('button')).toHaveTextContent('Click me');`
-`});`
+it('changes text after click', () => {
+render(<Button />);
+userEvent.click(screen.getByRole('button'));
+expect(screen.getByRole('button')).toHaveTextContent('Clicked');
+});
+});`
 
-`it('changes text after click', () => {`
-`render(<Button />);`
-`userEvent.click(screen.getByRole('button'));`
-`expect(screen.getByRole('button')).toHaveTextContent('Clicked');`
-`});`
-`});`
 
 **In this example:**
 
@@ -61,10 +65,10 @@ Common Jest Issues: Address typical issues such as asynchronous testing errors o
 **Test Files Location**
 In our project, test files are organized under the __tests__ directory in the folder “components”. It should like like this:
 
-`/src`
-`/components`
-  `/__tests__`
-      `Button.test.js`
+`/src
+/components
+  /__tests__
+      Button.test.js
       `searchbar.test.js`
 
 
