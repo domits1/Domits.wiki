@@ -28,23 +28,24 @@ it block: Describes a single test case.
 Example: Testing a button component:
 
 
- `import React from 'react';
+ ```javascript
+import React from 'react';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import Button from './Button';
 
 describe('Button component', () => {
-it('renders the button with initial text', () => {
-render(<Button />);
-expect(screen.getByRole('button')).toHaveTextContent('Click me');
-});
+  it('renders the button with initial text', () => {
+    render(<Button />);
+    expect(screen.getByRole('button')).toHaveTextContent('Click me');
+  });
 
-it('changes text after click', () => {
-render(<Button />);
-userEvent.click(screen.getByRole('button'));
-expect(screen.getByRole('button')).toHaveTextContent('Clicked');
+  it('changes text after click', () => {
+    render(<Button />);
+    userEvent.click(screen.getByRole('button'));
+    expect(screen.getByRole('button')).toHaveTextContent('Clicked');
+  });
 });
-});`
 
 
 **In this example:**
