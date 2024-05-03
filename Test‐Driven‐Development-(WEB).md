@@ -54,8 +54,8 @@ describe('Button component', () => {
 The first test ensures the button renders with initial text.
 The second test checks if the button text changes on user interaction.
 
-**Best Practices**
-
+### *Best Practices*
+##
 Incremental Development: Focus on small increments for better test coverage and easier problem-solving.
 Isolation: Each test should be independent of others; setup and teardown methods can help isolate tests.
 Mocking: Use mocks to simulate behavior of complex dependencies like API calls.
