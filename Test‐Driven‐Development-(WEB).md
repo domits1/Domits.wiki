@@ -27,8 +27,8 @@ describe block: Used to group together similar tests.
 it block: Describes a single test case.
 Example: Testing a button component:
 
-`
-import React from 'react';
+
+ `import React from 'react';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import Button from './Button';
