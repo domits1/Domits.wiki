@@ -12,6 +12,7 @@ This document outlines the Test-Driven Development (TDD) approach used in our Re
 •	Jest: A JavaScript testing framework used for writing unit tests in our project.
 
 ### TDD Process Overview
+***
 The Tdd cycle is implemented through three main steps:
 
 Write a Failing Test: Start by writing a test that fails because it describes a feature or function not yet implemented.
