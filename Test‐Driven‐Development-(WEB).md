@@ -69,7 +69,7 @@ In our project, test files are organized under the __tests__ directory in the fo
 /components
   /__tests__
       Button.test.js
-      `searchbar.test.js`
+      searchbar.test.js`
 
 
 **Running Tests**
