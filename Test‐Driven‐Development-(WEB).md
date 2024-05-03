@@ -4,7 +4,7 @@
 **Introduction**
 This document outlines the Test-Driven Development (TDD) approach used in our React project. TDD is a software development process that relies on the repetition of a very short development cycle: first the developer writes a failing automated test case that defines a desired improvement or new function, then the code is produced to pass that test, and finally the code is refactored to acceptable standards.
 
-***
+
 
 ## Development Environment
 ### Tools and Technologies
