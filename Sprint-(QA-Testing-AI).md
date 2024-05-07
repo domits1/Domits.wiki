@@ -31,6 +31,7 @@
 * 7 may 2024
 * Duration of the review = 1 - 2 hours
 * All stakeholders present
+* Expert review frontend strategie
 
 **Agenda sprint review:**
 * Introduction with sprint goal
