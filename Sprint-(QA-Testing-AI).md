@@ -33,6 +33,7 @@
 * All stakeholders present
 * Expert review frontend strategie
 * App onboarding developer (Chahid, Hamza)
+* Iedereen onderzoek/leren tdd
 
 **Agenda sprint review:**
 * Introduction with sprint goal
