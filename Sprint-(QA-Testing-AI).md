@@ -32,6 +32,7 @@
 * Duration of the review = 1 - 2 hours
 * All stakeholders present
 * Expert review frontend strategie
+* App onboarding developer (Chahid, Hamza)
 
 **Agenda sprint review:**
 * Introduction with sprint goal
