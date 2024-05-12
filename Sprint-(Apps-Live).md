@@ -56,15 +56,15 @@
 …
 **Responsibilities team**
 * Tim Seijlhouwer - Product management, web/app
-* Hamza - Head of Engineering, AWS business logic
+* Hamza - Head of Engineering, AWS business logic, App Dev, Cyber Security
 * ? - Head of Apps, AWS business logic
-* Sebastiaan - Head of Web, CI/CD pipeline, API, AWS business logic
-* Chahid - Web/app dev, onboardings, dashboards, bookings, AWS business logic
-* Jiaming - Web/app dev, Testing, CI/CD pipeline, AWS business logic
+* Sebastiaan - Head of Web, CI/CD pipeline, Testing, API, AWS business logic, Cyber Security
+* Chahid - Web/app dev, Guest Experience, onboardings, dashboards, bookings, AWS business logic
+* Jiaming - Web/app dev, Host Experience, Testing, CI/CD pipeline, AWS business logic
 * Muhammed - Web/app dev, Payments, AWS business logic
-* Nick - Web/app dev, AI chatbot
+* Nick - Web/app dev, AI chatbot, AWS business logic
 * Nabil - Web/app Messages, Notifications, mail, AWS business logic
-* Kacper - Web/app Testing, Search
+* Kacper - Web/app Search, Testing
 * Leila - Design - customer journey, employee journey
 * Diam - Design, employee journey, customer journey
 * General dev support: Robert, Tim Hart
