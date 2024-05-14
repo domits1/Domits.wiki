@@ -1,6 +1,10 @@
 * [Cypress](https://www.cypress.io/) e2e testing
 * [Jest](https://jestjs.io/) Unit testing
 
+# Introduction Jest
+
+* [React testing guide](https://www.browserstack.com/guide/react-app-testing-with-jest)
+* [Jest Docs](https://jestjs.io/docs/getting-started)
 # Introduction Cypress
 
 ### Step 1
