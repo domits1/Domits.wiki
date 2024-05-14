@@ -5,6 +5,8 @@
 
 * [React testing guide](https://www.browserstack.com/guide/react-app-testing-with-jest)
 * [Jest Docs](https://jestjs.io/docs/getting-started)
+* [Testing In React Tutorial - Jest and React Testing Library](https://www.youtube.com/watch?v=JBSUgDxICg8)
+
 # Introduction Cypress
 
 ### Step 1
