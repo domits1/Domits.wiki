@@ -11,7 +11,7 @@
   * [Database schema design](https://github.com/domits1/Domits/wiki/Database-schema-design)
   * [Daily summaries](https://github.com/domits1/Domits/wiki/Guide-for-Writing-Daily-Activity-Summaries)
 * **Tools**
-  * [AWS Business Logic](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
+  * [AWS Cloud Infrastructure](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
   * [Apis](https://github.com/domits1/Domits/wiki/APIs)
   * [FAQ](https://github.com/domits1/Domits/wiki/Frequently-Asked-Questions-(FAQ))
   * [Debugging](https://github.com/domits1/Domits/wiki/Debugging)
