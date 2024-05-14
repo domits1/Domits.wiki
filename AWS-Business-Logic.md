@@ -1,5 +1,4 @@
-**AWS Cloud Infrastructure**
-**Most used AWS products:**
+**Most used AWS Cloud Infrastructure products:**
 
 * Database ([AWS DynamoDB](https://aws.amazon.com/dynamodb/))
 * Build/test/deploy ([AWS Amplify](https://aws.amazon.com/amplify/))  
