@@ -7,6 +7,15 @@
 * [Jest Docs](https://jestjs.io/docs/getting-started)
 * [Testing In React Tutorial - Jest and React Testing Library](https://www.youtube.com/watch?v=JBSUgDxICg8)
 
+### Step 1
+
+Install the following packages (if they are not already installed):
+- jest
+- @testing-library/react
+- @testing-library/jest-dom
+- babel-jest
+- babel-preset-react-app
+
 # Introduction Cypress
 
 ### Step 1
