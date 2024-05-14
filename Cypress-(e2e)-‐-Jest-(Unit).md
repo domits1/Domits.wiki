@@ -16,6 +16,14 @@ Install the following packages (if they are not already installed):
 - babel-jest
 - babel-preset-react-app
 
+### Step 2
+
+Go to your component in the components map, and create a folder named __tests__ in the component folder. An example is already present in the components folder.
+
+### Step 3
+
+Write your Jest test in the __tests__ folder in your component. Every component needs to gets the test folder.
+
 # Introduction Cypress
 
 ### Step 1
