@@ -24,6 +24,10 @@ Go to your component in the components map, and create a folder named __tests__ 
 
 Write your Jest test in the __tests__ folder in your component. Every component needs to gets the test folder.
 
+### Step 4
+
+To run all Jest test, run the command __jest__ in the terminal. This runs all Jest test.
+
 # Introduction Cypress
 
 ### Step 1
