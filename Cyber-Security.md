@@ -1,6 +1,6 @@
 Cyber Security
-[Milestone Cyber Security](https://github.com/domits1/Domits/milestone/43)
-[Presentation Cyber Security](https://docs.google.com/presentation/d/1L4n7fHJpXdMcJsxf9FtLNAone812w9VqZs2kmdwLHvI/)
+* [Milestone Cyber Security](https://github.com/domits1/Domits/milestone/43)
+* [Presentation Cyber Security](https://docs.google.com/presentation/d/1L4n7fHJpXdMcJsxf9FtLNAone812w9VqZs2kmdwLHvI/)
 
 Red Team:
 Offensive Security
