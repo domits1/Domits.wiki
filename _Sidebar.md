@@ -19,8 +19,8 @@
 
 ## 📱  **App**
 * [App resources](https://github.com/domits1/Domits/wiki/App-resources)
-* [App guest experience](https://github.com/domits1/Domits/wiki/App-onboarding-traveller-with-dashboard)
-* [App host experience](https://github.com/domits1/Domits/wiki/App-onboarding-host-with-dashboard)
+* [App guest experience](https://github.com/domits1/Domits/wiki/App-guest-experience)
+* [App host experience](https://github.com/domits1/Domits/wiki/App-host-experience)
 * [App user profile management](https://github.com/domits1/Domits/wiki/App-user-profile-management)
 * [App search](https://github.com/domits1/Domits/wiki/App-Search)
 * [App payments](https://github.com/domits1/Domits/wiki/App-payments)
@@ -30,8 +30,8 @@
 
 ## 💻  **Web**
 * [Web resources](https://github.com/domits1/Domits/wiki/Web-resources)
-* [Web guest experience](https://github.com/domits1/Domits/wiki/Web-onboarding-traveller-with-dashboard)
-* [Web host experience](https://github.com/domits1/Domits/wiki/Web-onboarding-host-with-dashboard)
+* [Web guest experience](https://github.com/domits1/Domits/wiki/Web-guest-experience)
+* [Web host experience](https://github.com/domits1/Domits/wiki/Web-host-experience)
 * [Web user profile management](https://github.com/domits1/Domits/wiki/Web-user-profile-management)
 * [Web search](https://github.com/domits1/Domits/wiki/Web-Search)
 * [Web SEO](https://github.com/domits1/Domits/wiki/Web-SEO)
