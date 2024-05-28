@@ -18,3 +18,30 @@ What I researched so far:
 Possibilities I see:
 
 Please advise.
+
+
+
+Debugging template
+
+
+### Example Usage
+
+```plaintext
+# Debugging Template
+
+## Issue Summary
+App crashes when saving a record with a long description.
+
+## Context
+- OS: Windows 10
+- Software Version: 1.2.3
+- Environment: Production
+
+## Code Snippet
+```java
+public void saveRecord(Record record) {
+    if (record.getDescription().length() > 1000) {
+        throw new IllegalArgumentException("Description too long");
+    }
+    // Saving logic
+}
