@@ -28,9 +28,10 @@ Please advise.
 
 ```plaintext
 
+I need assistance in debugging this code.
 ## Issue Summary
-App crashes when saving a record with a long description.
-
+{Issues}
+{Errors (if any)}
 ## 
 
 ## Context
