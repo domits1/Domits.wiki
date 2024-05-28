@@ -18,6 +18,7 @@
 * The intention is to be 1 or 2 sprints ahead of the engineering team
 * Flowcharts/wireframes
 * Guest booking engine add calender to listing details
+* Make a list of amenities.
 
 **Sprint duration:**
 * ... 2024 until ... 2024 ( 2/3/4 weeks )
