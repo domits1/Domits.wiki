@@ -21,7 +21,9 @@ Please advise.
 
 first version context for new chats: 
 
-```Domits is a company similar to Airbnb, currently in development. We utilize React and React Native for our front-end development, AWS for cloud services, and Cypress and Jest for testing. When providing code snippets or seeking assistance, assume the environment and frameworks mentioned.
+```plaintext 
+
+Domits is a company similar to Airbnb, currently in development. We utilize React and React Native for our front-end development, AWS for cloud services, and Cypress and Jest for testing. When providing code snippets or seeking assistance, assume the environment and frameworks mentioned.
 
 
 
