@@ -79,3 +79,6 @@ DynamoDB: Stores the accommodation data that Lambda queries. The database is des
 The Lambda function includes error handling to catch and respond to any issues during the execution, such as problems with the DynamoDB connection or query execution.
 Integration with Frontend
 The frontend invokes this backend functionality through a network request to the API Gateway endpoint, passing search parameters as query strings. The backend processes these parameters, queries DynamoDB, and returns the relevant accommodation data to the frontend for display.
+###
+## Fuzzy Search
+Comming soon!
