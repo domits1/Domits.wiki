@@ -13,7 +13,7 @@
 **Sprint goal:**
 * Iterations Sprint 1 - 8 (db, onboardings, dashboards, search, book, chat, pay, review, QA Test, apps)
 * [Milestone Revenue management](https://github.com/domits1/Domits/milestone/37)
-* [Presentation Revenue Management](https://docs.google.com/presentation/d/1ox24impK2iqQkAv9LMrQj8O0OnXMBkUYR6zGkQiMBo8/) 
+* [Presentation Revenue Management](https://github.com/domits1/Domits/issues/847)
 * [Website: Host dashboard (Revenues tab)](https://github.com/domits1/Domits/issues/510)
 * [Website: Onboarding host: Revenue tool](https://github.com/domits1/Domits/issues/190)
 * [Website: Host dashboard (Occupancy/ADR tab)](https://github.com/domits1/Domits/issues/511) 
