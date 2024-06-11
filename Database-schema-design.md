@@ -10,4 +10,4 @@ Amazon DynamoDB Deep Dive
 How to model
 * https://medium.com/@ratulsaha/how-to-model-amazon-dynamodb-databases-with-nosql-workbench-bdb1bdbb6fcc
 
-![Domits Database Schema Design](https://github.com/domits1/Domits/assets/108460857/7e755e30-78d8-4a2e-8ae3-fec9760da332)
+![Domits Database Schema Design](https://github.com/domits1/Domits/assets/134593650/b7354657-168d-40fe-a06b-1da0fd5b530f)
