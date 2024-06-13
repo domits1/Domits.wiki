@@ -4,12 +4,20 @@ Web payments
 
 Payments on Domits are handled with and through Stripe.
 
+Stripe's own documentation: https://docs.stripe.com/
+Their documentation is vast and covers pretty much everything.
+
 There are a multiple components to work with, as listed below:
 
 - Stripe Connect
 - Front-end integration
 - Back-end integration
-- Host & Guest components
+- Host & Guest differences
+
+## Used packages:
+
+- @stripe/react-stripe-js
+- @stripe/stripe-js
 
 # Stripe Connect
 
@@ -19,7 +27,7 @@ This is done by initializing Stripe with a Node package using an API key that is
 This API key however, is a secret key and should not be exposed to the front-end. So what we have done is make a button that calls an API endpoint which runs a lambda function in our AWS Backend.
 
 This button is found in components/hostdashboard/Pages.js. It uses the API called HostOnboardingAPI which is a trigger for the lambda function called CreateStripeAccount. The button also makes use of current user information which is gathered using Cognito.
-The code for that looks like this:
+The code for collecting current user info looks like this:
 
 ```
 useEffect(() => {
@@ -64,7 +72,71 @@ async function handleStripeAction() {
     }
   }
 ```
+As you can see in the code, it is being made sure that the information we need to send to the backend is there, and the errors are caught.
 
 The lambda function uses this information and the stripe package to create a connected stripe account and generate an URL for the Host to onboard into Stripe.
+
+# Lambda functions regarding Payments
+
+A couple of things you should know about the lambda functions:
+- How they have acces to node packages.
+- Their API triggers.
+- How to check their logs.
+- Overall configuration.
+
+## Lambda access to node packages:
+Within AWS Lambda there are **layers**. Essentially they are npm packages installed locally, which are then compressed into .zip files to upload them to AWS for use within Lambda.
+
+Here is how a Lambda package layer is made;
+
+#### Step 1: Create a Directory for Your Layer
+- First, create a directory where you will prepare the contents for your Lambda layer.
+
+in terminal/bash/cmd:
+```
+mkdir my-layer
+
+cd my-layer
+```
+#### Step 2: Create a nodejs Directory
+- AWS Lambda layers for Node.js require a specific structure. Create a nodejs directory inside your layer directory.
+
+in terminal/bash/cmd:
+```
+mkdir nodejs
+
+cd nodejs
+```
+#### Step 3: Install the Required Packages
+Install the Stripe package (or any other required packages) inside the nodejs directory.
+
+in terminal/bash/cmd:
+```
+npm init -y
+
+npm install stripe
+```
+#### Step 4: Zip the Contents
+Navigate back to the root of your layer directory and zip the contents.
+
+in terminal/bash/cmd:
+```
+cd ..
+
+zip -r my-layer.zip nodejs
+```
+#### Step 5: Upload the Layer to AWS Lambda
+Now, you need to upload the zipped file to AWS Lambda to create your layer. You can do this via the AWS Management Console.
+
+#### Using AWS Management Console:
+
+- Go to the [AWS Lambda Console](https://console.aws.amazon.com/lambda/).
+- In the left panel, click on "Layers".
+- Click on the "Create layer" button.
+- Provide a name, description, and upload the my-layer.zip file.
+- Choose the appropriate runtime (e.g., Node.js 14.x).
+- Click "Create".
+
+Now, on the page of any Lambda function's code tab, you can scroll down and find the layers section and add it there.
 
 [Payment flow Domits com](https://github.com/domits1/Domits/assets/108460857/c36e91bb-46d7-4ddf-81a4-215d3c6d3ce7)
