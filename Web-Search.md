@@ -1,6 +1,6 @@
 # Search Bar Component Documentation
-###
-## Overview
+
+### Overview
 The Search Bar component enables users to perform searches by selecting locations and accommodations, specifying dates, and configuring the number of guests. This interactive element enhances the user experience by offering dynamic search capabilities within the application. The filles that are resonsible for searching are: SearchBar.jsx in base folder and Accommodations.js in Home folder.
 ###
 ## Utilized Packages:
@@ -30,7 +30,7 @@ The styles are defined in SearchBar.css, focusing on responsiveness and interact
 ###
 
 # Interaction Between Accommodations Component and SearchBar
-## Overview
+### Overview
 The Accommodations component directly interacts with the SearchBar by receiving and dynamically updating its content based on search results. This interaction allows for real-time filtering and display of accommodation listings according to user inputs from the search bar.
 
 ## Key Functionality
@@ -81,4 +81,63 @@ Integration with Frontend
 The frontend invokes this backend functionality through a network request to the API Gateway endpoint, passing search parameters as query strings. The backend processes these parameters, queries DynamoDB, and returns the relevant accommodation data to the frontend for display.
 ###
 ## Fuzzy Search
-Comming soon!
+### Introduction
+The fuzzy search implemented in this AWS Lambda function allows for approximate matching of search terms against accommodation data stored in DynamoDB. This documentation provides a detailed explanation of the fuzzy search algorithm and its integration within the Lambda function.
+
+### Components
+
+#### Levenshtein Distance Calculation
+The `levenshteinDistance` function calculates the Levenshtein distance between two strings, `a` and `b`. This distance metric measures the minimum number of single-character edits (insertions, deletions, or substitutions) required to transform `a` into `b`. The function constructs a matrix to store intermediate distances and iteratively computes the distance based on character comparisons.
+
+```javascript
+// Levenshtein Distance calculation for fuzzy matching
+function levenshteinDistance(a, b) {
+  const matrix = Array(b.length + 1).fill(null).map(() => Array(a.length + 1).fill(null));
+  
+  // Initialize matrix with base values
+  for (let i = 0; i <= b.length; i++) matrix[i][0] = i;
+  for (let j = 0; j <= a.length; j++) matrix[0][j] = j;
+
+  // Fill the matrix based on character comparisons
+  for (let i = 1; i <= b.length; i++) {
+    for (let j = 1; j <= a.length; j++) {
+      matrix[i][j] = b.charAt(i - 1) === a.charAt(j - 1)
+        ? matrix[i - 1][j - 1]  // no operation needed
+        : Math.min(
+            matrix[i - 1][j - 1] + 1,  // substitution
+            matrix[i][j - 1] + 1,      // deletion
+            matrix[i - 1][j] + 1       // insertion
+          );
+    }
+  }
+
+  return matrix[b.length][a.length];  // return the Levenshtein distance
+}
+```
+
+#### Fuzzy Search Function
+The `fuzzySearch` function utilizes the Levenshtein distance and performs a fuzzy search on a list of `items` using a `searchTerm` and specific `keys` (e.g., `City` and `Country`). It normalizes both the `searchTerm` and each item's value to lowercase and removes spaces (`/\s/g`). The function checks if all characters of the normalized `searchTerm` are present in the normalized item value, allowing for flexible matching.
+
+```javascript
+// Fuzzy search function
+function fuzzySearch(searchTerm, items, keys) {
+  const normalizedSearchTerm = searchTerm.toLowerCase().replace(/\s/g, '');
+
+  return items.filter(item =>
+    keys.some(key => {
+      const normalizedItemValue = item[key].toLowerCase().replace(/\s/g, '');
+
+      // Check if all characters of normalized search term are present in item value
+      const containsAllCharacters = Array.from(normalizedSearchTerm).every(char =>
+        normalizedItemValue.includes(char)
+      );
+
+      return containsAllCharacters;
+    })
+  );
+}
+```
+### Integration in Lambda Function
+
+The fuzzy search function is integrated within the Lambda function's handler to enhance search capabilities based on user query parameters (type, searchTerm, guests). It filters DynamoDB scan results (data.Items) based on City and Country keys using the fuzzySearch function. If no matching accommodations are found, it returns an appropriate HTTP response.
+
