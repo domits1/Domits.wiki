@@ -9,6 +9,7 @@ Their documentation is vast and covers pretty much everything.
 
 There are a multiple components to work with, as listed below:
 
+- The Payment logic
 - Stripe Connect
 - Front-end integration
 - Back-end integration
@@ -18,6 +19,11 @@ There are a multiple components to work with, as listed below:
 
 - @stripe/react-stripe-js
 - @stripe/stripe-js
+
+
+# Payment logic:
+
+![Payment flow Domits com](https://github.com/domits1/Domits/assets/108460857/c36e91bb-46d7-4ddf-81a4-215d3c6d3ce7)
 
 # Stripe Connect
 
@@ -139,4 +145,14 @@ Now, you need to upload the zipped file to AWS Lambda to create your layer. You 
 
 Now, on the page of any Lambda function's code tab, you can scroll down and find the layers section and add it there.
 
-[Payment flow Domits com](https://github.com/domits1/Domits/assets/108460857/c36e91bb-46d7-4ddf-81a4-215d3c6d3ce7)
+## Lambda API Gateway trigger
+
+The Lambda functions that we use to realise payments on Domits are triggered through the front-end using API endpoints that are made with API Gateway. You have the option to manually make an API Gateway and connect it to a Lambda function of choice, or you can make one automatically using the "Triggers" section in the Lambda function itself. The automatic way is easier and the latest Lambda functions related to Stripe have been made automatically instead of manually as so improve efficiency.
+
+When we take a closer look at these Lambda's and API's, we can see that there is usage of JSON formatted information. In order for the API to carry this information however, we need to configure parameter mapping. This is done in the "Routes" screen of any API.
+
+
+## Checking logs
+
+Checking logs is rather simple, it is done through AWS CloudWatch. You just have to go to "Log groups" and find the specific log group for you Lambda Function. Keep note however that CloudWatch sometimes puts logs that are hours apart in the same log. Also sometimes logs will take some time before appearing in the group.
+
