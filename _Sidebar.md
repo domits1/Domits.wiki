@@ -29,6 +29,7 @@
 * [App booking & availability](https://github.com/domits1/Domits/wiki/App-booking-&-availability)
 * [App messages](https://github.com/domits1/Domits/wiki/App-chat)
 * [App reviews](https://github.com/domits1/Domits/wiki/App-reviews)
+* [App onboarding](https://github.com/domits1/Domits/wiki/App-onboarding)
 
 ## 💻  **Web**
 * [Web resources](https://github.com/domits1/Domits/wiki/Web-resources)
