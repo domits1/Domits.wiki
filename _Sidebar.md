@@ -30,6 +30,8 @@
 * [App messages](https://github.com/domits1/Domits/wiki/App-chat)
 * [App reviews](https://github.com/domits1/Domits/wiki/App-reviews)
 * [App onboarding](https://github.com/domits1/Domits/wiki/App-onboarding)
+* [App TestFlight](https://github.com/domits1/Domits/wiki/App-testflight)
+
 
 ## 💻  **Web**
 * [Web resources](https://github.com/domits1/Domits/wiki/Web-resources)
