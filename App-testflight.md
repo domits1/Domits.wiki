@@ -7,3 +7,8 @@ To get the app on TestFlight you need to have Xcode, make sure the build runs fi
 Can be done on other OS: 
 
 Once you've gotten a build on TestFlight you first need to validate it on appstoreconnect. Once you get access to appstoreconnect you go to Apps > Domits. Here you can see the build you just distributed, sign the compliance and the build should be updated on TestFlight in a few minutes.
+
+
+For App Store live submission: 
+
+We submitted a request and it got rejected. Make sure that there is no empty features on the app, so remove any unnecessary frontend that has no functionality. Also provide a working test account for the reviewers to be able to log into.
