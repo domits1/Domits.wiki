@@ -21,6 +21,8 @@
 
 ## 📱  **App**
 * [App resources](https://github.com/domits1/Domits/wiki/App-resources)
+* [App dev onboarding](https://github.com/domits1/Domits/wiki/App-Dev-Onboarding)
+* [App TestFlight](https://github.com/domits1/Domits/wiki/App-testflight)
 * [App guest experience](https://github.com/domits1/Domits/wiki/App-guest-experience)
 * [App host experience](https://github.com/domits1/Domits/wiki/App-host-experience)
 * [App user profile management](https://github.com/domits1/Domits/wiki/App-user-profile-management)
@@ -29,8 +31,8 @@
 * [App booking & availability](https://github.com/domits1/Domits/wiki/App-booking-&-availability)
 * [App messages](https://github.com/domits1/Domits/wiki/App-chat)
 * [App reviews](https://github.com/domits1/Domits/wiki/App-reviews)
-* [App onboarding](https://github.com/domits1/Domits/wiki/App-onboarding)
-* [App TestFlight](https://github.com/domits1/Domits/wiki/App-testflight)
+
+
 
 
 ## 💻  **Web**
