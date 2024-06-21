@@ -7,7 +7,7 @@ App Host Experience
 Host Dashboard:
 
 There is a host environment where a host can view their own listing and go to their detail pages. the edit/change buttons do not work yet.
-
+This is located at Listings, the Dashboard button leads to an unfinished work at the time of writing.
 Revenue Tool: 
 
 There is a revenue tool that calculates estimated monthly income for hosts using 3 input variables type, size and amount of sleeping places. 
