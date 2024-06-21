@@ -8,6 +8,7 @@
 * [Sprint 7 (Apps Live)](https://github.com/domits1/Domits/wiki/Sprint-(Apps-Live))
 * [Sprint 8 (Host Experience)](https://github.com/domits1/Domits/wiki/Sprint-(Host-Experience))
 * [Sprint 9 (Revenue Management)](https://github.com/domits1/Domits/wiki/Sprint-(Revenue-Management))
+* [Sprint 10 (Review Tool)](https://github.com/domits1/Domits/wiki/Sprint-(Review-Tool))
 -
 * [Sprint X (API's)](https://github.com/domits1/Domits/wiki/Sprint-(API's))
 * [Sprint X (Channel Management)](https://github.com/domits1/Domits/wiki/Sprint-(Channel-Management))
