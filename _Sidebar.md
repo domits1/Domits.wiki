@@ -5,7 +5,7 @@
   * [UX/UI design sprints](https://github.com/domits1/Domits/wiki/UX-UI-Design-Sprints)
 * **General workflow**
   * [Code conventions](https://github.com/domits1/Domits/wiki/Code-conventions)
-  * [Github basics](https://github.com/domits1/Domits/wiki/Github-basics--(mention-everday-pull-and-when-you-should-merge))
+  * [Github basics](https://github.com/domits1/Domits/wiki/Github-basics)
   * [Github workflow](https://github.com/domits1/Domits/wiki/Github:-workflow)
   * [Quick/Medium fixes](https://github.com/domits1/Domits/wiki/Quick-Medium-fixes-(issues))
   * [Database schema design](https://github.com/domits1/Domits/wiki/Database-schema-design)
