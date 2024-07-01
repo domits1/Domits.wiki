@@ -141,3 +141,8 @@ function fuzzySearch(searchTerm, items, keys) {
 
 The fuzzy search function is integrated within the Lambda function's handler to enhance search capabilities based on user query parameters (type, searchTerm, guests). It filters DynamoDB scan results (data.Items) based on City and Country keys using the fuzzySearch function. If no matching accommodations are found, it returns an appropriate HTTP response.
 
+### Google Places API
+
+De API key voor PlacesAutoComplete functie zit in de .env bestand. The API key kan worden gebruikt voor meerdere functionaliteiten die Google aanbied.
+
+
