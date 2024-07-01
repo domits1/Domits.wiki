@@ -342,3 +342,6 @@ If you make a lambda function, always remember to evaluate whether this function
 Don't forget to add the Layers that you need for your code to work.
 
 Don't forget to set the environment variables if you have to use them. (In the case of Payment functions this will most likely be needed to initiate Stripe).
+
+
+# Host & Guest differences.
