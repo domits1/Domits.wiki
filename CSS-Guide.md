@@ -73,4 +73,67 @@ Example:
 /* End Another Component Styles */
 ```
 
+### 4. Avoiding ID Selectors
+
+- Avoid Using ID Selectors in CSS:
+IDs are unique and should be used sparingly in CSS. Prefer classes over IDs for styling to maintain flexibility and reusability.
+
+Example:
+```
+/* Avoid this */
+#header {
+    /* styles */
+}
+
+/* Prefer this */
+.header {
+    /* styles */
+}
+```
+
+### 5. Responsive Design and Media Queries
+
+- Use Media Queries for Responsive Design:
+Ensure the application is responsive and works on various devices by using media queries.
+
+Example:
+```
+/* Base styles */
+.component {
+    /* styles */
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+    .component {
+        /* styles */
+    }
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+    .component {
+        /* styles */
+    }
+}
+```
+
+### 6. Use of !important
+
+- Minimize the Use of !important:
+The `!important` rule should be used sparingly. Overuse can make the CSS difficult to maintain and debug.
+
+Example:
+```
+/* Avoid this */
+.button {
+    background-color: red !important;
+}
+
+/* Prefer this */
+.button {
+    background-color: red;
+}
+```
+
 By following these guidelines, we ensure that our CSS and HTML are well-structured, maintainable, and scalable as the project continues to grow. This approach helps in keeping the codebase organized, makes it easier for all team members to work efficiently and prevents CSS overlap.
