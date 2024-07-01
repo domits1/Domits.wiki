@@ -143,6 +143,5 @@ The fuzzy search function is integrated within the Lambda function's handler to 
 
 ### Google Places API
 
-De API key voor PlacesAutoComplete functie zit in de .env bestand. The API key kan worden gebruikt voor meerdere functionaliteiten die Google aanbied.
-
+The API key for PlacesAutoComplete function is in the .env file. The API key can be used for several functionalities that Google offers.
 
