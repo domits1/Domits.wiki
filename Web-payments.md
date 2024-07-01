@@ -5,6 +5,7 @@ Web payments
 Payments on Domits are handled with and through Stripe.
 
 Stripe's own documentation: https://docs.stripe.com/
+
 Their documentation is vast and covers pretty much everything.
 
 There are a multiple components to work with, as listed below:
