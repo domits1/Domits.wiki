@@ -136,4 +136,6 @@ Example:
 }
 ```
 
+
+
 By following these guidelines, we ensure that our CSS and HTML are well-structured, maintainable, and scalable as the project continues to grow. This approach helps in keeping the codebase organized, makes it easier for all team members to work efficiently and prevents CSS overlap.
