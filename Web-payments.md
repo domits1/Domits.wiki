@@ -325,7 +325,9 @@ Now, on the page of any Lambda function's code tab, you can scroll down and find
 
 The Lambda functions that we use to realise payments on Domits are triggered through the front-end using API endpoints that are made with API Gateway. You have the option to manually make an API Gateway and connect it to a Lambda function of choice, or you can make one automatically using the "Triggers" section in the Lambda function itself. The automatic way is easier and the latest Lambda functions related to Stripe have been made automatically instead of manually as so improve efficiency.
 
-When we take a closer look at these Lambda's and API's, we can see that there is usage of JSON formatted information. In order for the API to carry this information however, we need to configure parameter mapping. This is done in the "Routes" screen of any API.
+When we take a closer look at these Lambda's and API's, we can see that there is usage of JSON formatted information. In order for the API to carry this information however, we need to configure parameter mapping. This is done in the "Routes" screen of any API. (See screenshot:)
+
+![image](https://github.com/domits1/Domits/assets/133259438/8b6a6a92-00dc-42c5-9f74-189cba721135)
 
 
 ## Checking logs
