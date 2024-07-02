@@ -53,7 +53,7 @@ When a user submits a search query via the SearchBar, relevant results are passe
 The backend component of the search functionality is primarily handled by an AWS Lambda function. This function is triggered via an API Gateway endpoint, which is called from the frontend when the user initiates a search through the handleSearch method in the React application.
 
 ## AWS Lambda Function
-#The Name of the Lambda Function getAcommodationTypes
+*The Name of the Lambda Function getAcommodationTypes
 Functionality: The Lambda function retrieves accommodation data from a DynamoDB table based on search parameters such as accommodation type and location (city or country).
 Data Handling: It processes query string parameters to construct a filter expression used in querying DynamoDB. The function supports filtering by both accommodation type and location, with the location filter handling either city, country, or both.
 AWS Services Used
