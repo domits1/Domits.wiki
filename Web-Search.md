@@ -172,4 +172,5 @@ Notes
 
 * Charges only apply after the monthly $200 credit is exhausted.
 * For more details, refer to the official Google Maps Platform pricing guide.
+
 https://developers.google.com/maps/documentation/places/web-service/usage-and-billing
