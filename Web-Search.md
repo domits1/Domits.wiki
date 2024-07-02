@@ -145,3 +145,31 @@ The fuzzy search function is integrated within the Lambda function's handler to 
 
 The API key for PlacesAutoComplete function is in the .env file. The API key can be used for several functionalities that Google offers.
 
+Google Places API Autocomplete Pricing
+Monthly Volume Range (Price per Call)
+
+SKU: Autocomplete Requests (New)
+
+* 0–100,000: $0.00283 per request (or $2.83 per 1000 requests)
+* 100,001–500,000: $0.00227 per request (or $2.27 per 1000 requests)
+* 500,000+: Contact Sales for volume pricing
+SKU: Autocomplete Session Usage
+
+Charges apply when an autocomplete session includes more than 12 requests.
+Cost for additional requests in the session:
+* 0–100,000: $0.00283 per request
+* 100,001–500,000: $0.00227 per request
+* 500,000+: Contact Sales for volume pricing
+SKU: Place Details (Location Only)
+
+* 0–500,000: Free
+ 500,000+: Contact Sales for volume pricing
+Monthly Credit
+
+You receive a $200 monthly credit applicable to all Google Maps Platform API usage.
+Example: 60,000 autocomplete requests = $169.80 (covered by the $200 credit, no additional cost)
+Notes
+
+* Charges only apply after the monthly $200 credit is exhausted.
+* For more details, refer to the official Google Maps Platform pricing guide.
+https://developers.google.com/maps/documentation/places/web-service/usage-and-billing
