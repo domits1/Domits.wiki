@@ -344,4 +344,6 @@ Don't forget to add the Layers that you need for your code to work.
 Don't forget to set the environment variables if you have to use them. (In the case of Payment functions this will most likely be needed to initiate Stripe).
 
 
-# Host & Guest differences.
+# Host & Guest difference(s)
+ 
+The difference between the Host and Guest experiences regarding Payments is that the Host has to a little more work in order to be able to receive payments. Guests simply checkout through a Stripe hosted page. Hosts have to create a Stripe account that is connected to our Stripe business account in order to receive payments. This way we can collect our fee and pay out the hosts.
