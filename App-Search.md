@@ -63,7 +63,7 @@ Styling considerations to match web aesthetics, with enhancements for search/fil
 
 ### Current API Usage
 Our search makes use of two APIs:
-- **Placesautocomplete**: Referenced in web index.html (security restrictions prevent inclusion).
+- **Placesautocomplete**: Referenced in web .env and Github Secret (security restrictions prevent inclusion).
 - **API Gateway**: Utilized by SearchBar.jsx to connect to Lambda via: https://dviy5mxbjj.execute-api.eu-north-1.amazonaws.com/dev/GetAccommodationTypes?
 
 ## AWS Lambda Integration
