@@ -48,6 +48,7 @@
 * [Web booking & availability](https://github.com/domits1/Domits/wiki/Web-booking-&-availability)
 * [Web messages](https://github.com/domits1/Domits/wiki/Web-chat)
 * [Web reviews](https://github.com/domits1/Domits/wiki/Web-reviews)
+* [Web revenue](https://github.com/domits1/Domits/wiki/Web-Revenue)
 * [Web help](https://github.com/domits1/Domits/wiki/Web-help)
 * [Web admin panel](https://github.com/domits1/Domits/wiki/Web-admin-panel)
 
