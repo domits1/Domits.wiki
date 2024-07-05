@@ -356,5 +356,6 @@ To illustrate the concept of over-nesting and how it can be avoided, consider th
 In the simplified version, the styles are still clear and maintainable without unnecessary nesting.
 
 **Conclusion**
+
 Nesting in Sass is a powerful feature that can greatly improve the readability, organization, and maintainability of your stylesheets. By following best practices and using nesting judiciously, you can create efficient and scalable CSS for your front-end projects. Embrace the power of Sass nesting, but always strive for a balance to keep your code clean and manageable.
 
