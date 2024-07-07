@@ -179,4 +179,4 @@ https://developers.google.com/maps/documentation/places/web-service/usage-and-bi
 
 _** WARNING**_
 
-The api Key wordt momenterly not working on acc/prod becuase of a bug in secret key in github secrets. The api key is added in the Env inside the github but for a reason i wont work now on acc and prod, thats a thing to keep in mind. On Locahost it wil work and that is because the api key is in the .env file this file cant be on acc/prod because its in gitignore for security reasons.
+The api Key is momentarily not working on acc/prod because of a bug in secret key in github secrets. The api key is added in the Env inside the github but for a reason i wont work now on acc and prod, thats a thing to keep in mind. On Locahost it wil work and that is because the api key is in the .env file this file cant be on acc/prod because its in gitignore for security reasons.
