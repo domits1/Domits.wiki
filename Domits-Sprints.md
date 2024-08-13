@@ -1,6 +1,5 @@
 <details>
 <summary>Old sprints</summary>
-<!--All you need is a blank line-->
 
   * [Scrum guide](https://scrumguides.org/scrum-guide.html)
 * [Sprint 1 (Web)](https://github.com/domits1/Domits/wiki/Sprint-1-(Web))
