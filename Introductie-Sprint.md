@@ -2,10 +2,14 @@
 
 **Sprint doel:**
 * Introductie cursus AWS
-* 
+* Read through the Wiki
+* Read through the issues
+* Scan https://www.domits.com
+* Get the code locally
+* Scan the code pipeline
 
 **Sprint duur:**
-* 2/3 september 2024 tot 19/20 september 2024 ( 1 week )
+* 2/3 september 2024 tot 9/10 september 2024 ( 1 week )
 
 **Sprint planning meeting:**
 * Maandag 2 september of Dinsdag 3 september. 
