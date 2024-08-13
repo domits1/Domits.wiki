@@ -1,7 +1,8 @@
 **Domits Introductie Sprint**
 
 **Sprint doel:**
-* Het succesvol implementeren van een gebruikersvriendelijke boeking functie en onboarding voor de host in de webinterface van Domits.com, dynamische content vanuit de database en dashboard host en guest. (Ook zijn de eerste betalingen mogelijk.)
+* Introductie cursus AWS
+* 
 
 **Sprint duur:**
 * 2/3 september 2024 tot 19/20 september 2024 ( 1 week )
@@ -20,7 +21,7 @@
 * 19/20 september 2024
 * Duur van de review = 1 tot 2 uur
 * Alle stakeholders aanwezig
-* >> Hier vertellen wat gelukt is en wat niet <<
+* ++ Hier vertellen wat gelukt is en wat niet ++
 
 **Agenda sprint review: (Waar gaan we het over hebben?)**
 * Introductie met sprintdoel
@@ -29,7 +30,7 @@
 * Feedback en reflectie
 * Aanpassingen bespreken voor volgende sprint (retrospective)
 * Sprint retrospective (uitleg)
-* >> Hier vertellen wat beter kan of goed ging <<
+* ++ Hier vertellen wat beter kan of goed ging ++
 
 **Sprint milestones**
 * [Guest dashboard + boekingsproces](https://github.com/domits1/Domits/milestone/22)
