@@ -22,17 +22,17 @@ Reporting, Occupancy/ADR, IoT Hub, Dynamic pricing, Screening
 
 <details open>
 <summary>New sprints</summary>
-<!--All you need is a blank line-->
 
-* [Sprint 1](https://github.com/domits1/Domits/wiki/Sprint-1-(Web))
-* [Sprint 1](https://github.com/domits1/Domits/wiki/Sprint-1-(Web))
-* [Sprint 2](https://github.com/domits1/Domits/wiki/Sprint-2-(App))
-* [Sprint 3](https://github.com/domits1/Domits/wiki/Sprint-3-(Web-App))
-* [Sprint 4](https://github.com/domits1/Domits/wiki/Sprint-4-(Reviews))
-* [Sprint 5](https://github.com/domits1/Domits/wiki/Sprint-(Property-Management-System-(PMS)))
-* [Sprint 6](https://github.com/domits1/Domits/wiki/Sprint-(QA-Testing-AI))
-* [Sprint 7](https://github.com/domits1/Domits/wiki/Sprint-(Apps-Live))
-* [Sprint 8](https://github.com/domits1/Domits/wiki/Sprint-(Host-Experience))
-* [Sprint 9](https://github.com/domits1/Domits/wiki/Sprint-(Revenue-Management))
-* [Sprint 10](https://github.com/domits1/Domits/wiki/Sprint-(Review-Tool))
+* [Scrum guide](https://scrumguides.org/scrum-guide.html)
+* [Introductie sprint](https://github.com/domits1/Domits/wiki/Introductie-Sprint)
+* [Sprint 1](https://github.com/domits1/Domits/wiki/Sprint-1)
+* [Sprint 2]()
+* [Sprint 3]()
+* [Sprint 4]()
+* [Sprint 5]()
+* [Sprint 6]()
+* [Sprint 7]()
+* [Sprint 8]()
+* [Sprint 9]()
+* [Sprint 10]()
 </details>
