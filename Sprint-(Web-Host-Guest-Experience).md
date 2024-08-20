@@ -1,4 +1,4 @@
-**Domits Sprint (Host/Guest Experience)**
+**Domits Sprint (Web Host/Guest Experience)**
 
 **Sprint goal:**
 * [Web: Host Experience (Onboarding + Dashboard)](https://github.com/domits1/Domits/milestone/23)
