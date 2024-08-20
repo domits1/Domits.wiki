@@ -1,7 +1,7 @@
 <details>
-<summary>Old sprints</summary>
+<summary>Sprints 1 to 10</summary>
 
-  * [Scrum guide](https://scrumguides.org/scrum-guide.html)
+* [Scrum guide](https://scrumguides.org/scrum-guide.html)
 * [Sprint 1 (Web)](https://github.com/domits1/Domits/wiki/Sprint-1-(Web))
 * [Sprint 2 (App)](https://github.com/domits1/Domits/wiki/Sprint-2-(App))
 * [Sprint 3 (Web/App)](https://github.com/domits1/Domits/wiki/Sprint-3-(Web-App))
@@ -20,18 +20,18 @@ Reporting, Occupancy/ADR, IoT Hub, Dynamic pricing, Screening
 </details>
 
 <details open>
-<summary>New sprints</summary>
+<summary>Sprints 11 to 20</summary>
 
 * [Scrum guide](https://scrumguides.org/scrum-guide.html)
-* [Introductie sprint](https://github.com/domits1/Domits/wiki/Introductie-Sprint)
-* [Sprint 1](https://github.com/domits1/Domits/wiki/Sprint-1)
-* [Sprint 2]()
-* [Sprint 3]()
-* [Sprint 4]()
-* [Sprint 5]()
-* [Sprint 6]()
-* [Sprint 7]()
-* [Sprint 8]()
-* [Sprint 9]()
-* [Sprint 10]()
+* [Intro sprint](https://github.com/domits1/Domits/wiki/Introductie-Sprint)
+* [Sprint 11 (Host-Guest-Experience)](https://github.com/domits1/Domits/wiki/Sprint-(Host-Guest-Experience))
+* [Sprint 12 ]()
+* [Sprint 13]()
+* [Sprint 14]()
+* [Sprint 15]()
+* [Sprint 16]()
+* [Sprint 17]()
+* [Sprint 18]()
+* [Sprint 19]()
+* [Sprint 20]()
 </details>
