@@ -24,15 +24,16 @@
 * [Scrum guide](https://scrumguides.org/scrum-guide.html)
 * [Intro sprint](https://github.com/domits1/Domits/wiki/Intro-Sprint)
 * [Sprint 11 (Web Host-Guest-Experience)](https://github.com/domits1/Domits/wiki/Sprint-(Web-Host-Guest-Experience))
-* [Sprint 12 (Feature I)](https://github.com/domits1/Domits/wiki/Sprint-(Feature-I))
-* [Sprint 13 (Feature II)](https://github.com/domits1/Domits/wiki/Sprint-(Feature-II))
-* [Sprint 14 (Feature III)](https://github.com/domits1/Domits/wiki/Sprint-(Feature-III))
-* [Sprint 15 (Feature IV)](https://github.com/domits1/Domits/wiki/Sprint-(Feature-IV))
-* [Sprint 16 (Feature V)](https://github.com/domits1/Domits/wiki/Sprint-(Feature-V))
-* [Sprint 17 (Feature VI)](https://github.com/domits1/Domits/wiki/Sprint-(Feature-VI))
-* [Sprint 18 (Feature VII)](https://github.com/domits1/Domits/wiki/Sprint-(Feature-VII))
-* [Sprint 19 (Feature VIII)](https://github.com/domits1/Domits/wiki/Sprint-(Feature-VIII))
-* [Sprint 20 (Feature IX)](https://github.com/domits1/Domits/wiki/Sprint-(Feature-IX))
+* [Sprint 12 (App Host-Guest-Experience)](https://github.com/domits1/Domits/wiki/Sprint-(App-Host-Guest-Experience))
+* [Sprint 13 (Feature I)](https://github.com/domits1/Domits/wiki/Sprint-(Feature-I))
+* [Sprint 14 (Feature II)](https://github.com/domits1/Domits/wiki/Sprint-(Feature-II))
+* [Sprint 15 (Feature III)](https://github.com/domits1/Domits/wiki/Sprint-(Feature-III))
+* [Sprint 16 (Feature IV)](https://github.com/domits1/Domits/wiki/Sprint-(Feature-IV))
+* [Sprint 17 (Feature V)](https://github.com/domits1/Domits/wiki/Sprint-(Feature-V))
+* [Sprint 18 (Feature VI)](https://github.com/domits1/Domits/wiki/Sprint-(Feature-VI))
+* [Sprint 19 (Feature VII)](https://github.com/domits1/Domits/wiki/Sprint-(Feature-VII))
+* [Sprint 20 (Feature VIII)](https://github.com/domits1/Domits/wiki/Sprint-(Feature-VIII))
+
 </details>
 
 Host features to be added: Reviews, Revenue management, Reporting, Channel Management, API'sOccupancy/ADR, IoT Hub, Dynamic pricing, Screening, Monitoring, Property Care, 
@@ -40,7 +41,7 @@ Host features to be added: Reviews, Revenue management, Reporting, Channel Manag
 <details>
 <summary>Sprints 21 to 30</summary>
 
-* Sprint 21 ()
+* [Sprint 21 (Feature IX)](https://github.com/domits1/Domits/wiki/Sprint-(Feature-IX))
 * Sprint 22 ()
 * Sprint 23 ()
 * Sprint 24 ()
