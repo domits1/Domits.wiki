@@ -19,8 +19,8 @@ Other subjects to understand:
 * [Quality Assurance, Automated Testing](https://github.com/domits1/Domits/wiki/Testing-101)
 * DevOps, Cloud management, Infrastructure Automation
 * ML, AI, Python, BI
-* [Sprints](https://github.com/domits1/Domits/wiki/Domits-Sprints), [Backlog](https://github.com/domits1/Domits/wiki/Github-projects), [Test Driven Development](https://docs.google.com/presentation/d/1TEtSnxW7MQ-IHensN8AE_cWoyQujoLa0m3h6tSWQLh4/), Prompt Engineering 
-* [Product](https://docs.google.com/spreadsheets/d/1-iQWSr2ebHOBEHUywoVlzVZKzWRqgsXeO_jMODXzKcM/): [Search](https://docs.google.com/presentation/d/19fJ6DWoYf4H3wBnC2eg077zcRIwVtojIajsVnFv76Hk/), [Guest Experience](https://docs.google.com/presentation/d/1gUuk6scZyZ0gudSsIvInRL3WKNuFK3Ju6uEg2Rv0CIw/), [Host Experience](https://docs.google.com/presentation/d/1NIZQ7X8giOzk5wkWEvBG1_sGyK3YzuYSIi7yqPX7v-M/), [Messaging](https://docs.google.com/presentation/d/1sK-o0pB0bkBA0qR2RcO6sPkPUsW7pdcKT-_FwWyqgX0/edit#slide=id.g2ddd027b691_0_172), [Payments](https://docs.google.com/presentation/d/1IaFLAoEEgV9Grk2XiXnovc79oVtgIQq0ZlQztj68qeY/)
+* [Sprints](https://github.com/domits1/Domits/wiki/Domits-Sprints), [Backlog](https://github.com/domits1/Domits/wiki/Github-projects), [Test Driven Development](https://docs.google.com/presentation/d/1TEtSnxW7MQ-IHensN8AE_cWoyQujoLa0m3h6tSWQLh4/), [Prompt Engineering](https://docs.google.com/presentation/d/1Ms0_FA-Q1vVSAWIoxPAaQUzf6Hj5MTJMBqECK_cUFqM/) 
+* [Product](https://docs.google.com/spreadsheets/d/1-iQWSr2ebHOBEHUywoVlzVZKzWRqgsXeO_jMODXzKcM/): [Search](https://docs.google.com/presentation/d/19fJ6DWoYf4H3wBnC2eg077zcRIwVtojIajsVnFv76Hk/), [Guest Experience](https://docs.google.com/presentation/d/1gUuk6scZyZ0gudSsIvInRL3WKNuFK3Ju6uEg2Rv0CIw/), [Host Experience](https://docs.google.com/presentation/d/1NIZQ7X8giOzk5wkWEvBG1_sGyK3YzuYSIi7yqPX7v-M/), [Messaging](https://docs.google.com/presentation/d/1sK-o0pB0bkBA0qR2RcO6sPkPUsW7pdcKT-_FwWyqgX0/), [Payments](https://docs.google.com/presentation/d/1IaFLAoEEgV9Grk2XiXnovc79oVtgIQq0ZlQztj68qeY/)
 
 **Sprint duration:**
 * 2 september 2024 until 9 september 2024 ( 1 week )
