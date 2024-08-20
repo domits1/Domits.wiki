@@ -9,6 +9,19 @@
 * Get the code locally
 * Understand the code pipeline
 
+Other things to understand:
+* [Domain Driven Design (DDD)](https://en.wikipedia.org/wiki/Domain-driven_design)
+* [Architecture](https://docs.google.com/presentation/d/1aACfbPCSo_Qn-gHBxr6kvS1aOTCQDTJH5D223Hk0AAk/)
+* [AWS Cloud Infrastructure](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
+* Tech: React (Native), Node,js, iOS, Android, Web, [DynamoDB](https://github.com/domits1/Domits/wiki/Database-schema-design), Cloudwatch, Github
+* CI/CD Pipeline
+* [Cyber Security Testing Red, Blue & Purple Team](https://docs.google.com/presentation/d/1L4n7fHJpXdMcJsxf9FtLNAone812w9VqZs2kmdwLHvI/), [OWASP Top 10](https://docs.google.com/presentation/d/1FcgQUWDacnWi4tbAO9uyBI3cVZTX-YVvZ62d1jWcnXE/)
+* [Quality Assurance, Automated Testing](https://github.com/domits1/Domits/wiki/Testing-101)
+* DevOps, Cloud management, Infrastructure Automation
+* ML, AI, Python, BI
+* [Sprints](https://github.com/domits1/Domits/wiki/Domits-Sprints), [Backlog](https://github.com/domits1/Domits/wiki/Github-projects), [Test Driven Development](https://docs.google.com/presentation/d/1TEtSnxW7MQ-IHensN8AE_cWoyQujoLa0m3h6tSWQLh4/), Prompt Engineering 
+* [Product](https://docs.google.com/spreadsheets/d/1-iQWSr2ebHOBEHUywoVlzVZKzWRqgsXeO_jMODXzKcM/): [Search](https://docs.google.com/presentation/d/19fJ6DWoYf4H3wBnC2eg077zcRIwVtojIajsVnFv76Hk/), [Guest Experience](https://docs.google.com/presentation/d/1gUuk6scZyZ0gudSsIvInRL3WKNuFK3Ju6uEg2Rv0CIw/), [Host Experience](https://docs.google.com/presentation/d/1NIZQ7X8giOzk5wkWEvBG1_sGyK3YzuYSIi7yqPX7v-M/), [Messaging](https://docs.google.com/presentation/d/1sK-o0pB0bkBA0qR2RcO6sPkPUsW7pdcKT-_FwWyqgX0/edit#slide=id.g2ddd027b691_0_172), [Payments](https://docs.google.com/presentation/d/1IaFLAoEEgV9Grk2XiXnovc79oVtgIQq0ZlQztj68qeY/)
+
 **Sprint duration:**
 * 2 september 2024 until 9 september 2024 ( 1 week )
 
