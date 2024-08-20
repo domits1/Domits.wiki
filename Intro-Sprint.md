@@ -1,15 +1,15 @@
 **Domits Intro Sprint**
 
 **Sprint goal:**
-* Read through Handbook
-* Understand the Wiki
-* Understand the milestones and issues
-* Follow intro courses AWS
+* Read through [Handbook](https://docs.google.com/document/d/1VxkKQtqS_B9NvDvtcBZ7BUZCSGPUG-PHEkayGi3D6mU/)
+* Understand the [Wiki](https://github.com/domits1/Domits/wiki/)
+* Understand the [milestones](https://github.com/domits1/Domits/milestones?direction=asc&sort=title&state=open) and [issues](https://github.com/domits1/Domits/issues)
+* Follow intro courses AWS. [AWS Cloud Practitioner Essentials (4 hours)](https://explore.skillbuilder.aws/learn/course/external/view/elearning/134/aws-cloud-practitioner-essentials)and [AWS Technical Essentials (4 hours)](https://explore.skillbuilder.aws/learn/course/external/view/elearning/1851/aws-technical-essentials?saa=sec&sec=prep)
 * Understand [www.domits.com](www.domits.com)
 * Get the code locally
 * Understand the code pipeline
 
-Other things to understand:
+Other subjects to understand:
 * [Domain Driven Design (DDD)](https://en.wikipedia.org/wiki/Domain-driven_design)
 * [Architecture](https://docs.google.com/presentation/d/1aACfbPCSo_Qn-gHBxr6kvS1aOTCQDTJH5D223Hk0AAk/)
 * [AWS Cloud Infrastructure](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
