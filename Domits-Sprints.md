@@ -24,7 +24,7 @@ Reporting, Occupancy/ADR, IoT Hub, Dynamic pricing, Screening
 
 * [Scrum guide](https://scrumguides.org/scrum-guide.html)
 * [Intro sprint](https://github.com/domits1/Domits/wiki/Intro-Sprint)
-* [Sprint 11 (Host-Guest-Experience)](https://github.com/domits1/Domits/wiki/Sprint-(Host-Guest-Experience))
+* [Sprint 11 (Web Host-Guest-Experience)](https://github.com/domits1/Domits/wiki/Sprint-(Web-Host-Guest-Experience))
 * [Sprint 12 ]()
 * [Sprint 13]()
 * [Sprint 14]()
