@@ -40,15 +40,44 @@ Host features to be added: Reviews, Revenue management, Reporting, Channel Manag
 <details>
 <summary>Sprints 21 to 30</summary>
 
-Sprint 21 ()
-Sprint 22 ()
-Sprint 23 ()
-Sprint 24 ()
-Sprint 25 ()
-Sprint 26 ()
-Sprint 27 ()
-Sprint 28 ()
-Sprint 29 ()
-Sprint 30 ()
+* Sprint 21 ()
+* Sprint 22 ()
+* Sprint 23 ()
+* Sprint 24 ()
+* Sprint 25 ()
+* Sprint 26 ()
+* Sprint 27 ()
+* Sprint 28 ()
+* Sprint 29 ()
+* Sprint 30 ()
+</details>
 
+<details>
+<summary>Sprints 31 to 40</summary>
+
+* Sprint 31 ()
+* Sprint 32 ()
+* Sprint 33 ()
+* Sprint 34 ()
+* Sprint 35 ()
+* Sprint 36 ()
+* Sprint 37 ()
+* Sprint 38 ()
+* Sprint 39 ()
+* Sprint 40 ()
+</details>
+
+<details>
+<summary>Sprints 41 to 50</summary>
+
+* Sprint 41 ()
+* Sprint 42 ()
+* Sprint 43 ()
+* Sprint 44 ()
+* Sprint 45 ()
+* Sprint 46 ()
+* Sprint 47 ()
+* Sprint 48 ()
+* Sprint 49 ()
+* Sprint 50 ()
 </details>
