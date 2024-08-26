@@ -1,5 +1,5 @@
 ## 📝  **General**
-  * [Intro sprint](https://github.com/domits1/Domits/wiki/intro-sprint)
+* * [Intro sprint](https://github.com/domits1/Domits/wiki/intro-sprint)
 * **Commercial**
   * [Sprints](https://github.com/domits1/Domits/wiki/Domits-Sprints)
   * [Github projects](https://github.com/domits1/Domits/wiki/Github-projects)
