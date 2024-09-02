@@ -56,8 +56,10 @@ Other subjects to understand:
 * Tasnim Kabir - Fullstack web/app dev
 * Fejsal Aziz - Fullstack web/app dev
 * Alessander Anthony - Fullstack web/app dev
+* Roozbeh Kouchaki - Fullstack web/app dev
 * Robin van Dijk - Cyber security
 * Mohamed Dinle - SysOps administrator
+
 
 **Sprint issues backlog**
 * [Web Github projects](https://github.com/orgs/domits1/projects/4)
