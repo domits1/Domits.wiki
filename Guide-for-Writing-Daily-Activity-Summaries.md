@@ -24,3 +24,5 @@ Reflect on your approach: were you concentrated, distracted, stuck, energetic, o
 
 **What is your main concern at this moment? Can the team help?**
 As we strive for autonomy, we want to give you the freedom to do your best. If that's not possible, we want to support you. Where are you stuck? Are you waiting for someone? Do you have complete information to continue? 
+
+Please add these daily summaries to channel #4engineering-security in Slack!
