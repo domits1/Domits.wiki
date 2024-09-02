@@ -56,7 +56,7 @@ const Comp = () => {
 ```
 
 ## Color usage
-Domits has a color preset to keep things consistent. 
+Domits has a color preset to keep things consistent. --primary-color is our green color (mostly used for guest side) and --secondary-color is used for the host side.
 
 ``` 
 // Good
