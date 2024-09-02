@@ -55,6 +55,21 @@ const Comp = () => {
 }; 
 ```
 
+## Color usage
+Domits has a color preset to keep things consistent. 
+
+``` 
+// Good
+background-color: var(--primary-color);
+color: var(--secondary-color);
+};
+
+// Avoid
+background-color: #4caf50;
+color: #036;
+}; 
+```
+
 ## Conclusion
 Adhering to these code conventions ensures a standardized and readable codebase, facilitating collaboration and maintenance in the long run. Developers are encouraged to follow these guidelines consistently throughout the project.
 
