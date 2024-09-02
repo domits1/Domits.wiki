@@ -56,7 +56,7 @@ const Comp = () => {
 ```
 
 ## Color usage
-Domits has a color preset to keep things consistent. --primary-color is our green color (mostly used for guest side) and --secondary-color is used for the host side.
+Domits has a color preset to keep things consistent. --primary-color is our green color (mostly used for guest side) and --secondary-color is used for the host side. 
 
 ``` 
 // Good
@@ -68,6 +68,13 @@ color: var(--secondary-color);
 background-color: #4caf50;
 color: #036;
 }; 
+```
+
+If you want to set a hover on a button for example please use the example below:
+``` 
+.personalMenuDropdown .personalMenuDropdownContent button:hover {
+    opacity: 90%;
+}
 ```
 
 ## Conclusion
