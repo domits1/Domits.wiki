@@ -50,10 +50,9 @@ Other subjects to understand:
 **Responsibilities team**
 * Santosh Kakkar - Product Owner, Fullstack web/app dev, UX/UI Design
 * Chant Balci - Product Owner, Fullstack web/app dev, UX/UI Design
-* Jiaming Yan - Head of engineering
-* Justin Chan - Head of AI 
-* Nick Ryan - Fullstack web/app dev, AI 
-* Tasnim Kabir - Fullstack web/app dev
+* Jiaming Yan - Head of engineering, Property Management (Host/Guest experience, listings, calendar, reservations, payments, Messaging, Reviews)
+* Justin Chan - Head of AI, Distribution/Channel Management
+* Nick Ryan - Fullstack web/app dev, AI Trip Planner Guest
 * Fejsal Aziz - Fullstack web/app dev
 * Alessander Anthony - Fullstack web/app dev
 * Roozbeh Kouchaki - Fullstack web/app dev
