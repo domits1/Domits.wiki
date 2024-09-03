@@ -48,7 +48,7 @@ Other subjects to understand:
 * [All milestones](https://github.com/domits1/Domits/milestones?direction=asc&sort=title&state=open) 
 
 **Responsibilities team**
-* Santosh Kakkar - Product Owner, Fullstack web/app dev, UX/UI Design
+* Santosh Kakkar - SysOps Administrator, Product Owner, Fullstack web/app dev, UX/UI Design
 * Chant Balci - Product Owner, Fullstack web/app dev, UX/UI Design, Reporting & Accounting Automation
 * Jiaming Yan - Head of engineering, Property Management (Host/Guest experience, listings, calendar, reservations, payments, Messaging, Reviews)
 * Justin Chan - Head of AI, Channel Management for Distribution
@@ -57,7 +57,7 @@ Other subjects to understand:
 * Alessander Anthony - Fullstack web/app dev
 * Roozbeh Kouchaki - Fullstack web/app dev, Revenue Management
 * Robin van Dijk - Cyber security
-* Mohamed Dinle - SysOps administrator
+* Mohamed Dinle - Fullstack web/app dev 
 
 
 **Sprint issues backlog**
