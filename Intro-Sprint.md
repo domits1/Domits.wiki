@@ -43,6 +43,9 @@ Other subjects to understand:
 **Sprint retrospective:**
 * ++Here we plan ways to increase quality and effectiveness with regards to individuals, interactions, processes, tools, and their Definition of Done++
 * ...
+* ...
+* The structure of milestones and issues: Overview Milestones > Milestone > main issue > issue > Add a comment
+Example: Overview https://github.com/domits1/Domits/milestones?direction=asc&sort=title&state=open > Milestone https://github.com/domits1/Domits/milestone/23 > main issue https://github.com/domits1/Domits/issues/149 > issue https://github.com/domits1/Domits/issues/151 > Add a comment https://github.com/domits1/Domits/issues/151#issuecomment-2045138833
 
 **Sprint milestones**
 * [All milestones](https://github.com/domits1/Domits/milestones?direction=asc&sort=title&state=open) 
