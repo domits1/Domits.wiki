@@ -51,6 +51,7 @@
 * [Web reviews](https://github.com/domits1/Domits/wiki/Web-reviews)
 * [Web revenue management](https://github.com/domits1/Domits/wiki/Web-Revenue)
 * [Web channel management](https://github.com/domits1/Domits/wiki/Research-Document-for-channel-management)
+* [Web Reporting & Accounting](https://github.com/domits1/Domits/wiki/Web-reporting-and-accounting-automation)
 * [Web help](https://github.com/domits1/Domits/wiki/Web-help)
 * [Web admin panel](https://github.com/domits1/Domits/wiki/Web-admin-panel)
 
