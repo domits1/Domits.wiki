@@ -41,6 +41,7 @@
 ## 💻  **Web**
 * [Web resources](https://github.com/domits1/Domits/wiki/Web-resources)
 * [Web guest experience](https://github.com/domits1/Domits/wiki/Web-guest-experience)
+* [Web AI travel planner](https://github.com/domits1/Domits/wiki/AI-travel-planner)
 * [Web host experience](https://github.com/domits1/Domits/wiki/Web-host-experience)
 * [Web user profile management](https://github.com/domits1/Domits/wiki/Web-user-profile-management)
 * [Web search](https://github.com/domits1/Domits/wiki/Web-Search)
@@ -52,6 +53,7 @@
 * [Web reviews](https://github.com/domits1/Domits/wiki/Web-reviews)
 * [Web channel management](https://github.com/domits1/Domits/wiki/Research-Document-for-channel-management)
 * [Web help](https://github.com/domits1/Domits/wiki/Web-help)
+* [Web AI Assistant for property managers](https://github.com/domits1/Domits/wiki/AI-Assistant-for-property-managers)
 * [Web admin panel](https://github.com/domits1/Domits/wiki/Web-admin-panel)
 
 ## 📈  **Testing**
