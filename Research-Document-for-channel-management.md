@@ -1,3 +1,6 @@
+[Milestone Channel Management for Distribution](https://github.com/domits1/Domits/milestone/39)
+
+
 Definition Channel Management
 -	Channel manager is a software tool
 -	Allows you to simultaneously update prices and availability across multiple channels
