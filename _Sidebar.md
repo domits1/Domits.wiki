@@ -49,7 +49,7 @@
 * [Web booking & availability](https://github.com/domits1/Domits/wiki/Web-booking-&-availability)
 * [Web messages](https://github.com/domits1/Domits/wiki/Web-chat)
 * [Web reviews](https://github.com/domits1/Domits/wiki/Web-reviews)
-* [Web revenue management](https://github.com/domits1/Domits/wiki/Web-Revenue)
+* [Web revenue management](https://github.com/domits1/Domits/wiki/Web-revenue-management)
 * [Web channel management](https://github.com/domits1/Domits/wiki/Research-Document-for-channel-management)
 * [Web reporting & accounting](https://github.com/domits1/Domits/wiki/Web-reporting-and-accounting-automation)
 * [Web help](https://github.com/domits1/Domits/wiki/Web-help)
