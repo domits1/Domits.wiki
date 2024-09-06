@@ -1,9 +1,11 @@
 Web reporting and accounting automation
 https://www.domits.com/hostdashboard/reporting
 
+Note: Revenue changed to Reporting
+
 # Host Reporting Page
 
-This guide provides an overview of the Host Revenues page, including the setup and handling of user authentication, Stripe integration, and fetching payment data.
+This guide provides an overview of the Host Reporting page, including the setup and handling of user authentication, Stripe integration, and fetching payment data.
 ## Code Overview
 Imports and Initial Setup
 
@@ -208,6 +210,6 @@ export default HostRevenues;
 
 ## Summary
 
-The HostRevenues component handles user authentication, Stripe integration, and fetching payment data. The flow includes checking if the user has a connected Stripe account, handling OAuth for new connections, and fetching payment data for display.
+The HostReporting component handles user authentication, Stripe integration, and fetching payment data. The flow includes checking if the user has a connected Stripe account, handling OAuth for new connections, and fetching payment data for display.
 
 Remember to replace the placeholder values like your Stripe publishable key and your Stripe secret key with actual values. Also, ensure your environment variables and API endpoints are correctly set up.
