@@ -29,10 +29,10 @@
 * [All milestones](https://github.com/domits1/Domits/milestones?direction=asc&sort=title&state=open) 
 
 **Responsibilities team**
-* Santosh Kakkar - SysOps Administrator, Product Owner, Fullstack web/app dev, UX/UI Design
+* Santosh Kakkar - Product Owner, Fullstack web/app dev, UX/UI Design, Guest Experience
 * Chant Balci - Product Owner, Fullstack web/app dev, UX/UI Design, Reporting & Accounting Automation
 * Tim Hart - Product Owner, UX/UI Design
-* Jiaming Yan - Head of engineering, Property Management (Host/Guest experience, listings, calendar, reservations, payments, Messaging, Reviews)
+* Jiaming Yan - Head of engineering, SysOps Administrator, Property Management (Host/Guest experience, listings, calendar, reservations, payments, messaging, reviews)
 * Justin Chan - Head of AI, Channel Management for Distribution
 * Nick Ryan - Fullstack web/app dev, AI Travel Planner Guest
 * Fejsal Aziz - Fullstack web/app dev, AI assistant for Property Manager
