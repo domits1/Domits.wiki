@@ -4,11 +4,11 @@ Writer: Robin van Dijk
 
 Date: [10-9-2024] 
 
-Version:[0.2] 
+Version:[0.3] 
 
 
 
-#### Table of contents	
+## Table of contents	
 - [1. Introduction](#Introduction)
 - [2. OWASP](#OWASP)
 - [2.1 Broken Access Control](#broken-access-control)
@@ -24,15 +24,18 @@ Version:[0.2]
 
 
 # 1. Introduction
-
+The digital world keeps evolving, ensuring the security of your web applications is very important. The Open Web Application Security Project (OWASP) provides a list of the top 10 most important cybersecurity risks that organizations should be aware of. This document focuses on the most severe vulnerabilities identified by OWASP. Understanding and testing for this vulnerability can help better protect web applications from unauthorized access and potential threats. This report covers the details of Broken Access Control,[] Describing the testing methodology used to identify this vulnerability, and presents the results of those tests. With these results an conclusion will be made.
 
 https://www.domits.com/ 
 
 # 2. OWASP 
- 
+The Open Web Application Security Project (OWASP) is a non-profit foundation dedicated to improving software security. What OWASP is most know for is the OWASP Top 10, a regularly updated list of the most important web application security risks.  
+The OWASP Top 10 serves as an important educational document for developers and web application security professionals. OWASP helps organizations focus their security efforts on the most serious vulnerabilities.  
+
+In this section, we will examine three major vulnerabilities from the OWASP Top 10, starting with broken access control, which has been ranked as the most significant web application security risk in recent years.
 ![image](https://github.com/user-attachments/assets/4d4da812-ee78-483d-82ea-858f548bec3b)
 
-[text]
+For more information about the OWASP Top Ten and other security guidelines, see the [OWASP Foundation](https://owasp.org/).
 
 ## 2.1 Broken Access Control
 The first vulnerability that will be tested is Broken Access Control.
@@ -82,3 +85,5 @@ To Check for Authorization regarding Broken access Control
 OWASP Top Ten | OWASP Foundation. (2021, September). https://owasp.org/www-project-top-ten/ 
 
 What is Broken Access Control. (2024, January 2). Sucuri. https://sucuri.net/guides/what-is-broken-access-control/
+
+OWASP Foundation, the Open Source Foundation for Application Security | OWASP Foundation. (n.d.). https://owasp.org/
