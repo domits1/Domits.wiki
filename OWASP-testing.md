@@ -74,6 +74,10 @@ After testing parameter-based (BAC) there where no dangerous parameters found as
 Authorization checks if the user is allowed to have access to certain resources where it is allowed to have access for.
 If this is not the case the authorization might be a vulnerability for your web page.
 
+
+When testing for broken Authorization access no major weaknesses where found. 
+When trying to access a page only an Host should not have access I was indeed was not able to get in using the role Traveler.
+There are some code tips regarding this subject.
 ![image](https://github.com/user-attachments/assets/782fdba1-8a86-400b-9014-fa242d26b073)
 
 
@@ -117,7 +121,8 @@ const HostProtectedRoute = ({ children }) => {
 export default HostProtectedRoute;
 ```
 An addition that can be added is a periodic rechecking of user rules so it adds another layer of security.
-Another addition could be error handling and redirection for unauthorized users.
+Another addition could be error handling for unauthorized users like an pop-up.
+
 
 
 ### 3.2 Cryptographic failure
