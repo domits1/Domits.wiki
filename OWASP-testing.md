@@ -2,9 +2,9 @@
 
 Writer: Robin van Dijk 
 
-Date: [10-9-2024] 
+Date: [12-9-2024] 
 
-Version:[0.3] 
+Version:[0.4] 
 
 
 
@@ -72,7 +72,35 @@ After testing parameter-based (BAC) there where no dangerous parameters found as
 
 ### 3.1.2 Authorization (BAC)
 
-To Check for Authorization regarding Broken access Control
+
+
+Creating the user group:
+```JavaScript
+        try {
+            const groupName = flowState.isHost ? "Host" : "Traveler";
+            await Auth.signUp({
+                username: email,
+                password,
+                attributes: {
+                    'custom:group': groupName,
+                    'custom:username': username
+                },
+            });
+```
+Here the group to be host is made. I don't see any issues other than there is no requirements for being Host. 
+
+When looking at the hostDashboard where the host should be able to access but not the Traveler. 
+I do see some checks regarding Stripe and CognitoID but i can't find any code that specifies what group the user is.
+This could lead to vulnerabilities so it would recommended to add a user group check:
+```JavaScript
+            const userRole = userInfo.attributes['custom:group'];
+            
+            if (userRole !== 'Host') {
+                console.error("Unauthorized access attempt");
+                navigate('/');
+                return;
+```
+  
 
 ### 3.2 Cryptographic failure
     
