@@ -89,18 +89,33 @@ Creating the user group:
 ```
 Here the group to be host is made. I don't see any issues other than there is no requirements for being Host. 
 
+
 When looking at the hostDashboard where the host should be able to access but not the Traveler. 
-I do see some checks regarding Stripe and CognitoID but i can't find any code that specifies what group the user is.
-This could lead to vulnerabilities so it would recommended to add a user group check:
+There is good authorization regarding Stripe and CognitoID.
+The client-side is well protected against authorization because of the HostProtectedRoute:
+import React from 'react';
+import {Navigate} from 'react-router-dom';
+import { useUser } from './UserContext';
 ```JavaScript
-            const userRole = userInfo.attributes['custom:group'];
-            
-            if (userRole !== 'Host') {
-                console.error("Unauthorized access attempt");
-                navigate('/');
-                return;
+const HostProtectedRoute = ({ children }) => {
+  const { role, isLoading } = useUser();
+
+  if (isLoading) {
+    return <div>Loading...</div>;
+  }
+
+  if (role !== 'Host') {
+    return <Navigate to="/" replace />;
+  }
+
+  return children;
+};
+
+export default HostProtectedRoute;
 ```
-  
+An addition that can be added is a periodic rechecking of user rules so it adds another layer of security.
+Another addition could be error handling and redirection for unauthorized users.
+
 
 ### 3.2 Cryptographic failure
     
