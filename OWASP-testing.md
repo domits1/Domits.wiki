@@ -4,7 +4,7 @@ Writer: Robin van Dijk
 
 Date: [12-9-2024] 
 
-Version:[0.4] 
+Version:[0.5] 
 
 
 
@@ -71,7 +71,10 @@ After testing parameter-based (BAC) there where no dangerous parameters found as
 
 
 ### 3.1.2 Authorization (BAC)
+Authorization checks if the user is allowed to have access to certain resources where it is allowed to have access for.
+If this is not the case the authorization might be a vulnerability for your web page.
 
+![image](https://github.com/user-attachments/assets/782fdba1-8a86-400b-9014-fa242d26b073)
 
 
 Creating the user group:
@@ -93,10 +96,10 @@ Here the group to be host is made. I don't see any issues other than there is no
 When looking at the hostDashboard where the host should be able to access but not the Traveler. 
 There is good authorization regarding Stripe and CognitoID.
 The client-side is well protected against authorization because of the HostProtectedRoute:
+```JavaScript
 import React from 'react';
 import {Navigate} from 'react-router-dom';
 import { useUser } from './UserContext';
-```JavaScript
 const HostProtectedRoute = ({ children }) => {
   const { role, isLoading } = useUser();
 
