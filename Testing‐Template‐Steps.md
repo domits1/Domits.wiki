@@ -55,4 +55,6 @@ https://www.cybercrimeadvocaten.nl/cybercrime/ethisch-hacken
 To make sure you hack safe and protect your own system it is recommended to use an VirtualMachine an few examples are VirtualBox, VMware or QEMU.
 When you have installed one of these VirtualMachines you will now need to install Kali Linux.
 
+Step by step on how to install: https://phoenixnap.com/kb/how-to-install-kali-linux-on-virtualbox
+
 
