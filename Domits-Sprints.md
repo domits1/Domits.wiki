@@ -13,7 +13,6 @@
 * [Sprint 9 (Revenue Management)](https://github.com/domits1/Domits/wiki/Sprint-(Revenue-Management))
 * [Sprint 10 (Review Tool)](https://github.com/domits1/Domits/wiki/Sprint-(Review-Tool))
 -
-* [Sprint X (API's)](https://github.com/domits1/Domits/wiki/Sprint-(API's))
 * [Sprint X (Channel Management)](https://github.com/domits1/Domits/wiki/Sprint-(Channel-Management))
 -
 </details>
@@ -36,7 +35,7 @@
 
 </details>
 
-Host features to be added: Reviews, Revenue management, Reporting, Channel Management, API'sOccupancy/ADR, IoT Hub, Dynamic pricing, Screening, Monitoring, Property Care, 
+Host features to be added: IoT Hub, Dynamic pricing, Screening, Monitoring 
 
 <details>
 <summary>Sprints 21 to 30</summary>
