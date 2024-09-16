@@ -125,8 +125,36 @@ Another addition could be error handling for unauthorized users like an pop-up.
 
 
 
-### 3.2 Cryptographic failure
-    
+## 3.2 Cryptographic failure
+
+## 3.3 Injection
+
+### 3.3.1 XSS injection
+   
+To test for XSS injection we will have to look at the website and identify where input what input fields there are.
+Look text boxes like the login form or review text box. 
+When you have identified these points you can try to run a simple script on here like:
+
+```
+<script>alert('XSS');</script>
+```
+Most of the time this type of injection is patched but it's always worth a try.
+When trying this on Domits it indeed was patched as the input cannot contain certain symbols.
+
+![image](https://github.com/user-attachments/assets/e7b5ecfe-9172-4c0a-919c-3b081fbb6306)
+
+Now another way by encoding in utf-8
+```
+&#x61;&#x6c;&#x65;&#x72;&#x74;&#x28;&#x27;XSS&#x27;&#x29;
+```
+This is also still blocked very well:
+![image](https://github.com/user-attachments/assets/e7b5cac2-a8f8-4dbf-b574-c423307f93d4)
+
+When trying this on every field of the website no XSS vulnerabilities where found.
+
+
+
+
 # 4. Results
 
 # 5. Conclusion
