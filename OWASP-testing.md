@@ -127,6 +127,19 @@ Another addition could be error handling for unauthorized users like an pop-up.
 
 ## 3.2 Cryptographic failure
 
+A cryptographic failure happens when cryptographic protections (like encryption, hashing, or signing) fail due to improper implementation or use of weak algorithms. These failures can result in attackers:
+
+1 Decrypting sensitive data, like passwords or personal information.
+
+2 Bypassing security mechanisms, like authentication.
+
+3 Impersonating other users or systems, by forging signatures or tokens.
+
+
+![image](https://github.com/user-attachments/assets/7341e928-d7ed-4f39-8052-c81e76fc99c3)
+
+### 3.2.1 Algorithms
+
 ## 3.3 Injection
 
 ### 3.3.1 XSS injection
