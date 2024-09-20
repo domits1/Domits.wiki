@@ -15,9 +15,10 @@ Version:[0.5]
    - [2.2 Vulnerability 2](#vulnerability)
    - [2.3 Vulnerability 3](#vulnerability)
 - [3. Testing](#Testing)	
-   - [3.1 Broken-Access-Control](#broken-access-control)	
-   - [3.2 Parameter-based (BAC)](Parameter-based (BAC))	
-   - [3.3 Authorization (BAC)](Authorization (BAC))	
+   - [3.1 Broken-Access-Control](#broken-access-control)
+      - [3.1.1 Parameter-based (BAC)](Parameter-based (BAC))	
+      - [3.1.2 Authorization (BAC)](Authorization (BAC))
+      - [3.1.3 Insecure Direct Object Reference(IDOR)](Insecure-Direct-Object-Reference(IDOR))
 - [4. Results](Results)	
 - [5. Conclusion](Conclusion)	
 - [6. Sources](Sources)	
@@ -123,6 +124,58 @@ export default HostProtectedRoute;
 An addition that can be added is a periodic rechecking of user rules so it adds another layer of security.
 Another addition could be error handling for unauthorized users like an pop-up.
 
+
+### 3.1.3 Insecure Direct Object Reference(IDOR)
+
+1 Open target website (www.domits.com)\
+![image](https://github.com/user-attachments/assets/402a8bcb-3481-4dd9-8d80-49fe07c4a7a6)
+
+2 Look at what parts of the website you would need special access for\
+In this case we are looking at enlisting your house on the website\
+With 1 click and no extra information we can become host\
+![image](https://github.com/user-attachments/assets/e44253ad-2491-4865-bd0f-06a92c63161f)
+
+3 What can we find?\
+In this case we found that the page where you can add your accommodation called /enlist\
+![image](https://github.com/user-attachments/assets/2ace01d8-c7c2-4263-b98d-8fa5bc7417c4)
+
+4 When uploading your accommodation you recieve all of the information from your accommodation and also the ID:\
+![image](https://github.com/user-attachments/assets/9d70707f-937b-4921-9c86-87ba1dafd305)
+
+5 Now that we have some information about how the website handles these request we can look for broken access control\
+We can see that editing the listing is possible\
+![image](https://github.com/user-attachments/assets/c4b1a0d4-a293-4ac7-825b-54e4c2dcaa58)
+
+6 Let's take a look at what we can find\
+As we can see the /enlist page is back but this time with an ID\
+![image](https://github.com/user-attachments/assets/f39ad533-5dca-41a1-a485-e8a50da0d57c)
+
+7 Now lets look for other accommodation ID's\
+We can look for this by just going to the landing page we can see all the accommodations\
+![image](https://github.com/user-attachments/assets/2c81d2b5-fef8-4459-954f-76c437fdb27e)
+
+8 Lets choose one and look how it is structured\
+When looking at the accommodation we can find the ID in the url\
+![image](https://github.com/user-attachments/assets/cdd77fe3-4770-4cb7-807b-922f10cc0918)
+
+9 Lets try going to the enlist page with the ID of the accommodation\
+![image](https://github.com/user-attachments/assets/d06483be-6ec1-481e-a8d6-4915d0f38540)
+
+10 We now have broken access for editing an accommodation of an host\
+Lets test this\
+Try changing from best house in Hoofddorp to worst\
+![image](https://github.com/user-attachments/assets/eca621ea-850b-4397-b94d-ed41f895083b)
+
+11 Here we can see the change\
+![image](https://github.com/user-attachments/assets/80feced6-1ee4-4965-9220-9fb11475b06d)
+
+12 Now confirm and update\
+![image](https://github.com/user-attachments/assets/bcd0ce18-84de-4958-80db-1332482ae7a8)
+
+13 Let's take a look at the results\
+![image](https://github.com/user-attachments/assets/c089bb68-b85e-4568-b1e7-93f1a714f1e0)
+
+As we can see we have successfully implemented an Insecure Direct Object Reference(IDOR) attack.
 
 
 ## 3.2 Cryptographic failure
