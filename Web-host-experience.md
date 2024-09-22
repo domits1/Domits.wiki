@@ -28,3 +28,9 @@ Good to know:
 * (Step 9) To enable cleaning fee, hosts need to use the checkbox located at amenities (Step 5) -> Extra Services, this should be changed in the future
 * (Step 10) Providing availabilities is optional, but the accommodation will be marked as draft by default because otherwise the guests cannot make any bookings. Additionally, the accommodation will also be marked as drafted if the host does not have a linked stripe account for payments.
 * To reassure the hosts, there is also a complete overview page where they can see the details they provided before they submit the listing.
+
+# Host Listing
+This component is where the hosts can manage their accommodations, the accommodations are separated by 2 categories: Live and Drafted, the difference is that drafted listings are not displayed on the homepage so that the guests cannot make bookings with it. These are the functionalities at the moment:
+1. Edit accommodation: Sends the host to the same component that the Host onboarding process used but with all forms filled in
+2. Delete accommodation: Deletes the accommodation object along with its images from the DynamoDB and S3
+3. Set Live/Drafted: Live accommodations can be set as drafted and vice versa
