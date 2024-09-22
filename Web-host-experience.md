@@ -24,7 +24,7 @@ Good to know:
 * Normal accommoations, Boat and Camper all have distinct attributes and therefore they have a different object structures saved in DynamoDB
 * (Step 3) For the boat type accommodations, the host needs to provide the name of the harbour instead of the street and postal code.
 * (Step 5) Boats and Campers share the same amenities with normal accommodations, but they have their own unique amenities added on top.
-* (Step 8) For boats and campers: hosts need to specify its specifications for the sake of clarity and safety reasons, see: https://www.figma.com/design/CTGbCIqZXdLBKgZCwo9XXE/Domits-Screens?node-id=0-1&node-type=canvas&t=AUYWIWI3Uo7jFqrX-0
+* (Step 8) For boats and campers: hosts need to specify its specifications for the sake of clarity and safety reasons, see: https://github.com/domits1/Domits/issues/182#issuecomment-2340551611
 * (Step 9) To enable cleaning fee, hosts need to use the checkbox located at amenities (Step 5) -> Extra Services, this should be changed in the future
 * (Step 10) Providing availabilities is optional, but the accommodation will be marked as draft by default because otherwise the guests cannot make any bookings. Additionally, the accommodation will also be marked as drafted if the host does not have a linked stripe account for payments.
 * To reassure the hosts, there is also a complete overview page where they can see the details they provided before they submit the listing.
