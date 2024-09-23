@@ -29,17 +29,19 @@
 * [All milestones](https://github.com/domits1/Domits/milestones?direction=asc&sort=title&state=open) 
 
 **Responsibilities team**
-* Santosh Kakkar - Product Owner, Fullstack web/app dev, UX/UI Design, Guest Experience
-* Chant Balci - Product Owner, Fullstack web/app dev, UX/UI Design, Reporting & Accounting Automation
-* Tim Hart - Product Owner, UX/UI Design
-* Jiaming Yan - Head of engineering, SysOps Administrator, Property Management (Host/Guest experience, listings, calendar, reservations, payments, messaging, reviews)
-* Justin Chan - Head of AI, Channel Management for Distribution
-* Nick Ryan - Fullstack web/app dev, AI Travel Planner Guest
-* Fejsal Aziz - Fullstack web/app dev, AI assistant for Property Manager
-* Alessander Anthony - Fullstack web/app dev, QA test dev
-* Roozbeh Kouchaki - Fullstack web/app dev, Revenue Management
-* Robin van Dijk - Cyber security
-* Mohamed Dinle - Fullstack web/app dev, QA test dev, Regulatory Compliance
+* Chant Balci - SysAdmin, Product Owner, Dev, UX/UI Design, Host Experience, Reporting
+* Santosh Kakkar - Product Owner, Dev, UX/UI Design, Guest Experience
+* Tim Hart - Product Owner, UX/UI Design, Guest/Host Experience (listings, calendar, reservations, payments, messaging, reviews)
+* Justin Chan - Dev, Channel Management for Distribution
+* Nick Ryan - Dev, AI Travel Planner Guest
+* Sam Siu - Dev
+* Fejsal Aziz - Dev, Host Experience, AI assistant for Property Manager
+* Alessander Anthony - Dev, QA Testing
+* Roozbeh Kouchaki - Dev, Revenue Management
+* Robin van Dijk - Dev, Cyber security
+* Mohamed Dinle - Dev, QA Testing, Regulatory Compliance
+* Jiaming Yan - Dev support, Property Management (Host/Guest experience, listings, calendar, reservations, payments, messaging, reviews)
+
 
 **Sprint issues backlog**
 * [Web Github projects](https://github.com/orgs/domits1/projects/4)
