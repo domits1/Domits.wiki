@@ -5,4 +5,6 @@ In the table 'Reviews' from DynamoDB, there is an attribute named 'userIdFrom' w
 
 Additionally, the page where the user can create the review is also finished, but the only way to access it is via the URL since the page hasn't been linked yet. Example of the URL: /review?ID=2026b13c-b0ba-49e6-95f8-189725c41942&TYPE=GuestToHost&ACCOID=245ab180-5dd6-4101-8203-329181fdb7e2
 
+This component is located at src -> components -> review -> ReviewPage.js
+
 In the future: Establish a link between chat and review creation page
