@@ -221,32 +221,30 @@ Step 7: Add the input text to payload.\
 
 #### Now the testing for injection can begin.
 
-### 3.3.1  Broad injection
-Here we will be checking that no injection methods are possible for hackers to exploit.
-To test this we will 
+### 3.3.1 Broad injection
 
-### 3.3.2 XSS injection
-   
-To test for XSS injection we will have to look at the website and identify where input what input fields there are.
-Look text boxes like the login form or review text box. 
-When you have identified these points you can try to run a simple script on here like:
+Lets start testing for injection now that you have set up an input field to test on:
 
-```
-<script>alert('XSS');</script>
-```
-Most of the time this type of injection is patched but it's always worth a try.
-When trying this on Domits it indeed was patched as the input cannot contain certain symbols.
+Step 1: Add your preferred injection payload .txt list:\
+![image](https://github.com/user-attachments/assets/04cbc71a-5bce-4f31-b418-6c0a26b53307)
 
-![image](https://github.com/user-attachments/assets/e7b5ecfe-9172-4c0a-919c-3b081fbb6306)
+Step 2: Start the attack:\
+![image](https://github.com/user-attachments/assets/432492a0-aff7-4002-98cb-508cfbe80cc6)
 
-Now another way by encoding in utf-8
-```
-&#x61;&#x6c;&#x65;&#x72;&#x74;&#x28;&#x27;XSS&#x27;&#x29;
-```
-This is also still blocked very well:
-![image](https://github.com/user-attachments/assets/e7b5cac2-a8f8-4dbf-b574-c423307f93d4)
+Step 3: Receive results:\
+![image](https://github.com/user-attachments/assets/9476fc4d-c82a-4cbb-a1b3-816f57d57455)
 
-When trying this on every field of the website no XSS vulnerabilities where found.
+Step 4: Look for 200 status(This shows the injection is processed)\
+![image](https://github.com/user-attachments/assets/82074a41-7505-4951-987a-6620b30a0eb8)
+
+Step 5: Look at the response to see if the code has processed or something else happened:\
+![image](https://github.com/user-attachments/assets/5bbd221b-598b-475b-9102-3870ada3de5a)
+
+Step 6: Document findings:\
+![image](https://github.com/user-attachments/assets/fe174129-45ce-4a95-ba91-733a3d0ad746)
+
+
+
 
 
 
