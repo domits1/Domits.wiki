@@ -11,14 +11,15 @@ Version:[0.5]
 ## Table of contents	
 - [1. Introduction](#Introduction)
 - [2. OWASP](#OWASP)
-- [2.1 Broken Access Control](#broken-access-control)
-   - [2.2 Vulnerability 2](#vulnerability)
+   - [2.1 Broken Access Control](#broken-access-control)
+   - [2.2 Injection ](#vulnerability)
    - [2.3 Vulnerability 3](#vulnerability)
 - [3. Testing](#Testing)	
    - [3.1 Broken-Access-Control](#broken-access-control)
       - [3.1.1 Parameter-based (BAC)](Parameter-based (BAC))	
       - [3.1.2 Authorization (BAC)](Authorization (BAC))
       - [3.1.3 Insecure Direct Object Reference(IDOR)](Insecure-Direct-Object-Reference(IDOR))
+   - [3.2 Injection](#injection)
 - [4. Results](Results)	
 - [5. Conclusion](Conclusion)	
 - [6. Sources](Sources)	
@@ -44,7 +45,7 @@ The first vulnerability that will be tested is Broken Access Control.
 ![image](https://github.com/user-attachments/assets/2c4c5ada-4f07-4e6f-8baf-c494c526b7f9)
 
 
-## 2.2 Vulnerability 2
+## 2.2 Injection
 [text]
 ## 2.3	Vulnerability 3
 [text]
@@ -194,8 +195,37 @@ A cryptographic failure happens when cryptographic protections (like encryption,
 ### 3.2.1 Algorithms
 
 ## 3.3 Injection
+Here we will be checking that no injection methods are possible for hackers to exploit.\
+Tools: Burpsuite
 
-### 3.3.1 XSS injection
+Step 1: Launch burpsuite and go to the proxy\
+![image](https://github.com/user-attachments/assets/9fa33bfd-9da1-43ad-a398-ba18c1c106ac)
+
+Step 2: Launch browser and go to the target site (www.domits.com). \
+![image](https://github.com/user-attachments/assets/800851f6-4e50-48f9-977f-a96a30d3c464)
+
+Step 3: Find input fields in the website.\
+![image](https://github.com/user-attachments/assets/93f87feb-38ee-446c-800b-69bf2c6252e0)
+
+Step 4: Turn on intercepts.\
+![image](https://github.com/user-attachments/assets/fd73eed5-c1e6-4cda-a707-3281cb1952d5)
+
+Step 5: Intercept te request that accesses the input field.\
+![image](https://github.com/user-attachments/assets/5ffc5add-5354-424e-af78-27a49248bd20)
+
+Step 6: Send to intruder.\
+![image](https://github.com/user-attachments/assets/f0abdf48-4bc8-4127-a009-d4775a09fbdc)
+
+Step 7: Add the input text to payload.\
+![image](https://github.com/user-attachments/assets/dd6fd25c-1d07-4913-9668-4cce32ae027a)
+
+#### Now the testing for injection can begin.
+
+### 3.3.1  Broad injection
+Here we will be checking that no injection methods are possible for hackers to exploit.
+To test this we will 
+
+### 3.3.2 XSS injection
    
 To test for XSS injection we will have to look at the website and identify where input what input fields there are.
 Look text boxes like the login form or review text box. 
