@@ -14,6 +14,7 @@ Infrastructure describes the actual set of components that make up a system, whi
 * Object Storage ([AWS S3](https://aws.amazon.com/s3/))
 
 **AWS Architecture for Domits V2:**
+
 <img width="517" alt="image" src="https://github.com/user-attachments/assets/8fee3480-21db-4e9e-b186-383744f88f0c">
 
 **AWS Architecture for Domits:**
