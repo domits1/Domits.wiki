@@ -15,7 +15,7 @@ Infrastructure describes the actual set of components that make up a system, whi
 
 **AWS Architecture for Domits V2:**
 
-<img width="517" alt="image" src="https://github.com/user-attachments/assets/8fee3480-21db-4e9e-b186-383744f88f0c">
+![Screenshot 2024-10-01 at 14 11 21](https://github.com/user-attachments/assets/9c9bc39d-46d9-4daa-9d5d-0faa7926b3cb)
 
 **AWS Architecture for Domits:**
 
