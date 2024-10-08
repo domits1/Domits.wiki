@@ -19,17 +19,21 @@ In addition to the folder structure, specific conventions are applied to file na
 
 Uppercase JavaScript Files: JavaScript files, especially those containing React components, should have uppercase filenames. This convention improves visibility and distinguishes these files from other types of files.
 
-css files should be lower case
-
 ### Example:
-
-(at this moment of writing we have not established how we split up things like homepage etc)
 
 - src/
   - components/
     - contact/
       - Contact.js
       - contact.css
+
+Files with multiple words:
+
+- src/
+  - components/
+    - contact/
+      - This-is-an-example.js
+      - this-is-an-example.css
 
 ##
 
