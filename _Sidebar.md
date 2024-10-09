@@ -62,7 +62,7 @@
 
 ## 🤖  **Security**
 * [Cyber Security](https://github.com/domits1/Domits/wiki/Cyber-Security)
-* [Security Hub]()
+* [Security Hub](https://github.com/domits1/Domits/wiki/Security-Hub)
 
 
 ## 🔍  **Test‐Driven‐Development**
