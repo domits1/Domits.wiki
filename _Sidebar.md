@@ -15,7 +15,6 @@
   * [Daily summaries](https://github.com/domits1/Domits/wiki/Guide-for-Writing-Daily-Activity-Summaries)
 * **Tools**
   * [AWS Cloud Infrastructure](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
-  * [Cyber Security](https://github.com/domits1/Domits/wiki/Cyber-Security)
   * [Compliance](https://github.com/domits1/Domits/wiki/Compliance)
   * [Apis](https://github.com/domits1/Domits/wiki/APIs)
   * [FAQ](https://github.com/domits1/Domits/wiki/Frequently-Asked-Questions-(FAQ))
@@ -34,8 +33,6 @@
 * [App booking & availability](https://github.com/domits1/Domits/wiki/App-booking-&-availability)
 * [App messages](https://github.com/domits1/Domits/wiki/App-chat)
 * [App reviews](https://github.com/domits1/Domits/wiki/App-reviews)
-
-
 
 
 ## 💻  **Web**
@@ -63,8 +60,13 @@
 * [Cypress and Jest](https://github.com/domits1/Domits/wiki/Cypress-(e2e)-%E2%80%90-Jest-(Unit))
 * [Automated testing](https://github.com/domits1/Domits/wiki/cypress-automated-testing)
 
+## 🤖  **Security**
+* [Cyber Security](https://github.com/domits1/Domits/wiki/Cyber-Security)
+* [Security Hub]()
+
+
 ## 🔍  **Test‐Driven‐Development**
 * [TDD (web)](https://github.com/domits1/Domits/wiki/Test%E2%80%90Driven%E2%80%90Development-(WEB))
 
-##  **Other**
+## ℹ️  **Other**
 * [Useful Links](https://github.com/domits1/Domits/wiki/Useful-Links)
