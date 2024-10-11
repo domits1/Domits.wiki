@@ -30,13 +30,9 @@ Depending on whether you're working on the web app or the mobile app, navigate t
 
 ### Hint: Before running the upcoming command, ask for the login credentials to the Domits AWS account.
 
-Ask for the login details to the Domits AWS account. Once you have the credentials, install the Amplify backend configuration using the following command: `amplify pull --appId d34jwd0sihmsus --envName develop` If this fails, try removing the folders named amplify and rerun the command.
-You may also use the shortened version `amplify pull` if you already have the Amplify backend on your system. Note: After running amplify pull, the files may end up in /web instead of /web/src. If that is the case, move the relevant files (aws-exports.js and amplifyconfiguration.json) to the /web/src folder.
+Ask for the login details to the Domits AWS account. Once you have the credentials, install the Amplify backend configuration using the following command: `amplify pull --appId d34jwd0sihmsus --envName develop` If this fails, try removing the folders named amplify and rerun the command. If the command succeeded you will be directed to the AWS login page (or if already logged in, then you will most likely be directed into the confirm page).
 
-### For web developers:
-Assuming you are currently in the base folder for the repository, navigate to the correct folder by running `cd web`.
-Put the backend files on your system by running the pull command listed above.
-Running step 2's command will prompt you to fill in some inputs:
+After you have logged in to AWS, go back to your Code editor and you will be proceeded to the following steps:
 * Choose your default editor: Select None.
 * Choose the type of app that you're building: Javascript.
 * What type of Javascript framework are you using: react
