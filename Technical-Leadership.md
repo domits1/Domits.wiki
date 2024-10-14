@@ -6,6 +6,8 @@ Suggestions for following roles.
 * CTO: 
 * VP Engineering: 
 
+---
+
 * Robert Hopman - Dev Advisor
 * Chant Balci - SysAdmin and Dev Host Experience
 * Santosh Kakkar - Dev Guest Experience
@@ -21,6 +23,8 @@ Suggestions for following roles.
 
 Previous Dev Support pool
 Jiaming Yan, Hamza Zaraoui, Muhammed Cetinkaya, Sebastiaan van der Wilt, Chahid Laaouar
+
+---
 
 Future technical leadership structure that can ensure technical excellence, foster innovation, and support business growth:
 
