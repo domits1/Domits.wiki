@@ -13,6 +13,7 @@
   * [Quick/Medium fixes](https://github.com/domits1/Domits/wiki/Quick-Medium-fixes-(issues))
   * [Database schema design](https://github.com/domits1/Domits/wiki/Database-schema-design)
   * [Daily summaries](https://github.com/domits1/Domits/wiki/Guide-for-Writing-Daily-Activity-Summaries)
+  * [Technical leadership](https://github.com/domits1/Domits/wiki/Technical-Leadership)
 * **Tools**
   * [AWS Cloud Infrastructure](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
   * [Compliance](https://github.com/domits1/Domits/wiki/Compliance)
