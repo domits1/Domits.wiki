@@ -3,21 +3,21 @@ Structuring technical leadership for a software company like Domits, which inten
 Current technical leadership that can ensure technical excellence, foster innovation, and support business growth:
 
 Suggestions for following roles. 
-CTO: 
-VP Engineering: 
+* CTO: 
+* VP Engineering: 
 
-Robert Hopman - Dev Advisor
-Chant Balci - SysAdmin and Dev Host Experience
-Santosh Kakkar - Dev Guest Experience
-Tim Hart - Product Owner Guest/Host Experience
-Justin Chan - Dev Channel Management for Distribution Host Experience
-Nick Ryan - Dev AI Travel Assistant Guest Experience
-Fejsal Aziz - Dev AI Assistant Host Experience
-Sam Siu - QA Testing Dev Guest/Host Experience
-Alessander Anthony - QA Testing Dev Guest/Host Experience
-Roozbeh Kouchaki - Dev Revenues Host Experience
-Robin van Dijk - Dev Cyber security
-Mohamed Dinle - Dev Regulatory Compliance Host Experience
+* Robert Hopman - Dev Advisor
+* Chant Balci - SysAdmin and Dev Host Experience
+* Santosh Kakkar - Dev Guest Experience
+* Tim Hart - Product Owner Guest/Host Experience
+* Justin Chan - Dev Channel Management for Distribution Host Experience
+* Nick Ryan - Dev AI Travel Assistant Guest Experience
+* Fejsal Aziz - Dev AI Assistant Host Experience
+* Sam Siu - QA Testing Dev Guest/Host Experience
+* Alessander Anthony - QA Testing Dev Guest/Host Experience
+* Roozbeh Kouchaki - Dev Revenues Host Experience
+* Robin van Dijk - Dev Cyber security
+* Mohamed Dinle - Dev Regulatory Compliance Host Experience
 
 Previous Dev Support pool
 Jiaming Yan, Hamza Zaraoui, Muhammed Cetinkaya, Sebastiaan van der Wilt, Chahid Laaouar
