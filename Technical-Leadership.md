@@ -2,12 +2,31 @@ Structuring technical leadership for a software company like Domits, which inten
 
 Current technical leadership that can ensure technical excellence, foster innovation, and support business growth:
 
+Suggestions for following roles. 
+CTO: 
+VP Engineering: 
+
+Robert Hopman - Dev Advisor
+Chant Balci - SysAdmin and Dev Host Experience
+Santosh Kakkar - Dev Guest Experience
+Tim Hart - Product Owner Guest/Host Experience
+Justin Chan - Dev Channel Management for Distribution Host Experience
+Nick Ryan - Dev AI Travel Assistant Guest Experience
+Fejsal Aziz - Dev AI Assistant Host Experience
+Sam Siu - QA Testing Dev Guest/Host Experience
+Alessander Anthony - QA Testing Dev Guest/Host Experience
+Roozbeh Kouchaki - Dev Revenues Host Experience
+Robin van Dijk - Dev Cyber security
+Mohamed Dinle - Dev Regulatory Compliance Host Experience
+
+Previous Dev Support pool
+Jiaming Yan, Hamza Zaraoui, Muhammed Cetinkaya, Sebastiaan van der Wilt, Chahid Laaouar
 
 Future technical leadership structure that can ensure technical excellence, foster innovation, and support business growth:
 
 **Chief Technology Officer (CTO)**
 Role: The CTO is the overall leader of the technology organization, setting the technical vision and aligning it with the company’s strategic goals. The CTO is responsible for technology innovation, long-term planning, and ensuring that the engineering organization delivers reliable, scalable products.
-**Focus Areas**:
+Focus Areas:
 * Technical Vision: Define the long-term technical roadmap, including decisions around architecture, technology stack, and innovation.
 * Cross-functional Alignment: Ensure collaboration between product, engineering, operations, and business teams to align technical efforts with business needs.
 * Leadership Development: Focus on building strong technical leadership across engineering teams.
