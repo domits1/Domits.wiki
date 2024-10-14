@@ -3,6 +3,7 @@ Structuring technical leadership for a software company like Domits, which inten
 Current technical leadership that can ensure technical excellence, foster innovation, and support business growth:
 
 Suggestions for following roles. 
+* Tech advisors:
 * CTO: 
 * VP Engineering: 
 
