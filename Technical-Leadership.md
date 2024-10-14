@@ -6,7 +6,7 @@ Current technical leadership that can ensure technical excellence, foster innova
 Future technical leadership structure that can ensure technical excellence, foster innovation, and support business growth:
 
 **Chief Technology Officer (CTO)**
-**Role**: The CTO is the overall leader of the technology organization, setting the technical vision and aligning it with the company’s strategic goals. The CTO is responsible for technology innovation, long-term planning, and ensuring that the engineering organization delivers reliable, scalable products.
+Role: The CTO is the overall leader of the technology organization, setting the technical vision and aligning it with the company’s strategic goals. The CTO is responsible for technology innovation, long-term planning, and ensuring that the engineering organization delivers reliable, scalable products.
 **Focus Areas**:
 * Technical Vision: Define the long-term technical roadmap, including decisions around architecture, technology stack, and innovation.
 * Cross-functional Alignment: Ensure collaboration between product, engineering, operations, and business teams to align technical efforts with business needs.
@@ -36,13 +36,13 @@ Focus Areas:
 **Engineering Managers (EMs)**
 Role: Engineering Managers are responsible for leading individual teams of software engineers, managing day-to-day execution, and acting as a bridge between engineering and product teams. They ensure their teams have the resources they need and are aligned with broader company goals.
 Focus Areas:
-**Team Leadership: Manage individual contributors, facilitate career development, and maintain team morale.**
-**Delivery Management: Ensure that projects are delivered on time, managing dependencies and removing blockers.**
-**Cross-team Collaboration: Coordinate with other teams (product, design, security, etc.) to align on goals, requirements, and timelines.**
+* Team Leadership: Manage individual contributors, facilitate career development, and maintain team morale.
+* Delivery Management: Ensure that projects are delivered on time, managing dependencies and removing blockers.
+* Cross-team Collaboration: Coordinate with other teams (product, design, security, etc.) to align on goals, requirements, and timelines.
 
 **Product and Engineering Collaboration**
 Chief Product Officer (CPO) or VP of Product: Works closely with the CTO and VP of Engineering to ensure that product and technical strategies are aligned. Together with technical leaders, they prioritize product features, balance technical debt with new development, and ensure that product and engineering are working toward shared goals.
-Product Managers (PMs): Each engineering team typically has dedicated product managers who define the product vision and roadmap. PMs work closely with engineering managers to set priorities, manage product backlogs, and define success metrics.
+* Product Managers (PMs): Each engineering team typically has dedicated product managers who define the product vision and roadmap. PMs work closely with engineering managers to set priorities, manage product backlogs, and define success metrics.
 
 **Data Leadership**
 VP or Director of Data Engineering / Data Science: Data is a critical part of decision-making at companies like Domits. Having dedicated leadership for data engineering and data science ensures that data is properly collected, managed, and analyzed to improve product and business decisions.
@@ -53,8 +53,8 @@ Focus Areas:
 
 **Security Leadership**
 Chief Information Security Officer (CISO): The CISO leads the security strategy, ensuring that the company’s infrastructure, data, and systems are secure from external threats and internal vulnerabilities.
-Security Engineers: Dedicated teams of security engineers report to the CISO and are responsible for threat detection, incident response, encryption, identity verification, and privacy compliance (e.g., GDPR).
-Trust and Safety: In a platform like Domits, trust and safety (including fraud detection, user verification, and abuse prevention) are critical. These teams work closely with security leadership to protect both the platform and the users.
+* Security Engineers: Dedicated teams of security engineers report to the CISO and are responsible for threat detection, incident response, encryption, identity verification, and privacy compliance (e.g., GDPR).
+* Trust and Safety: In a platform like Domits, trust and safety (including fraud detection, user verification, and abuse prevention) are critical. These teams work closely with security leadership to protect both the platform and the users.
 
 **Infrastructure and Platform Leadership**
 Director of Infrastructure / VP of Platform Engineering: Infrastructure leadership ensures that the company’s systems are scalable, reliable, and cost-efficient. This includes managing cloud services, DevOps, CI/CD pipelines, and internal developer tools.
