@@ -114,4 +114,89 @@ Channel Management Integration
 Becoming premier / preferred partners of Airbnb, Vrbo, Booking and Expedia
 -	Being shown on preferred partner page of Airbnb, Vrbo, booking and Expedia
 
+Requirements for partnerships
+Airbnb:
+-	Authorizing the Channel Manager software to link with your Airbnb account.
+-	Mapping existing Airbnb listings to the Channel Manager.
+-	Ensuring data such as pricing and availability syncs correctly with Airbnb.
+-	Reviewing listings to verify that all information is accurate after syncing.
+Booking.com:
+-	5k listing
+-	PCI (Payment Card Industry) & PII (personally identifiable information) compliance
+-	Cloud-based or Central Server based software
+-	Supports price and availability management:
+
+|                     | Standard pricing (default pricing)          | Derived pricing                          | Occupancy-based pricing (OBP)           | Length of stay pricing (LOS)             |
+|---------------------|---------------------------------------------|------------------------------------------|-----------------------------------------|------------------------------------------|
+| **Supports**         | - Pricing for maximum occupancy            | - Pricing for base occupancy             | - Pricing per occupancy                 | - Pricing per occupancy per length of stay |
+|                     | - Pricing for minimum occupancy (single guest) | - Pricing offset as a percentage of base price or an absolute value depending on the number of occupants |                                         |                                          |
+| **Benefits**         |                                             |                                          |                                         |                                          |
+| Supports single occupancy pricing | Yes, fixed price                            | Yes, pricing offsets per occupancy level | Yes, fixed price per occupancy level    | Yes, fixed price per occupancy level per length of stay |
+| Supports base or maximum occupancy pricing | Yes, fixed price                            | Yes, fixed price                         | Yes, fixed price per occupancy level    | Yes, fixed price per occupancy level per length of stay |
+| **Supports pricing per guest**                | No                                 | Yes, pricing offsets per occupancy level | Yes, fixed price per occupancy level    | Yes, fixed price per occupancy level per length of stay |
+| **Supports pricing per guest per length of stay** | No                                 | No                                       | No                                      | Yes                                      |
+| **Needs Booking.com certification**           | Yes                                | Yes                                      | Yes                                     | Yes                                      |
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+-	Supports reservation management
+o	Functionalities:
+* * Multiple dates: Supports reservations for multiple nights.
+* * Multiple rooms: Supports reservations for multiple rooms.
+* * Multiple rates: Supports different rate plans for rooms.
+* * Modifications and cancellations: Can handle reservation changes.
+* * UTF-8 characters: Supports various languages and alphabets.
+o	Reservation Details:
+* * Booking.com reservation ID
+* * Reservation status
+* * Timestamps: Creation and last change.
+* * Booker details: Name, alias email, phone, Genius status.
+* * Guest details: Name, number of guests, adults and children breakdown.
+* * Room and rate information: Names, IDs, meal plans, cancellation policies.
+* * Price and taxes: Total price per room night, including taxes and fees.
+* * Special requests and add-ons
+* * Credit card data (in a PCI-compliant format).
+-	Supports real-time updates of rates and availability:
+* * Functionalities:
+* * Multiple rooms: Supports multiple rooms with individual rates and availability.
+* * Multiple rates: Supports multiple rate plans per room.
+* * Single use: Sends prices for maximum occupancy and single-use rates.
+* * Restrictions: All restrictions supported by your system should be implemented.
+o	Restrictions:
+* * Minimum stay arrival: Must include a minimum number of nights for the arrival date.
+* * Minimum stay through: Requires a minimum number of nights for the entire reservation.
+* * Maximum stay arrival: Cannot exceed the maximum number of nights on arrival.
+* * Maximum stay through: Cannot exceed the maximum number of nights for the entire stay.
+* * Exact stay: Reservation must match the exact number of nights.
+* * Closed: No reservations allowed for closed dates.
+* * Closed on arrival: No reservations can arrive on the closed date.
+* * Closed on departure: No reservations can leave on the closed date.
+* * Minimum advance reservation: Reservations must be made a certain number of days or hours before arrival.
+* * Maximum advance reservation: Reservations can only be made within a certain period before arrival.
+-	Supports instant confirmation of incoming reservations
+-	Supports managing property content:
+* * Create or update a property's details such as name, property category, check in/out time and physical location without impacting other information.
+* * Edit the property location by changing the property's latitude and longitude values.
+* * Specify an external property ID while creating a property. This could be the ID of the property within your system and may be useful for you while you're debugging or testing your integration.
+* * Create a [property ID](https://developers.booking.com/connectivity/docs/property-api/property-api-introduction#what-can-you-do-with-property-ids) quickly by providing minimum information. Add the rest of the details later using other endpoints.
+Expedia Group:
+-	System type requirements: 
+* * Channel Manager
+* * Property Management System (PMS) and/or Central Reservation System (CRS)
+-	Technical requirements: 
+* * Availability/Rates API with support for Expedia Traveler Preference (ETP)
+* * Booking Retrieval/ Notification API with support for Expedia Virtual Card (EVC) 
+* * Value Add Promotions (VAP)
+* * PCI compliance (where applicable)
+-	Qualifying metrics
+
+| **Category**                     | **Metric**                                                                                       |
+|-----------------------------------|--------------------------------------------------------------------------------------------------|
+| **Production / Growth**           | Connected Properties NBV & Connected Properties NBV Growth (YoY)                                  |
+| **Partner engagement quality**    | Overall Partnership with EG through Annual Survey, Leadership engagement, Tech engagement, and commitment to partner with EG |
+| **Connection experience**         | Capability adoption and Capability Success Rates                                                  |
+| **Onboarding experience**         | Connectivity activation time                                                                     |
+| **Marketplace enhancements**      | Commercial and Technical Optimization Initiatives                                                 |
+
+-	Tripadviser: 
+-	No requirements
+
 
