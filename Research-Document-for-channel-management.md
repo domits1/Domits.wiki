@@ -115,11 +115,13 @@ Becoming premier / preferred partners of Airbnb, Vrbo, Booking and Expedia
 -	Being shown on preferred partner page of Airbnb, Vrbo, booking and Expedia
 
 Requirements for partnerships
+
 Airbnb:
 -	Authorizing the Channel Manager software to link with your Airbnb account.
 -	Mapping existing Airbnb listings to the Channel Manager.
 -	Ensuring data such as pricing and availability syncs correctly with Airbnb.
 -	Reviewing listings to verify that all information is accurate after syncing.
+
 Booking.com:
 -	5k listing
 -	PCI (Payment Card Industry) & PII (personally identifiable information) compliance
@@ -138,7 +140,7 @@ Booking.com:
 | **Needs Booking.com certification**           | Yes                                | Yes                                      | Yes                                     | Yes                                      |
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 -	Supports reservation management
-o	Functionalities:
+* * Functionalities:
 * * Multiple dates: Supports reservations for multiple nights.
 * * Multiple rooms: Supports reservations for multiple rooms.
 * * Multiple rates: Supports different rate plans for rooms.
@@ -196,7 +198,7 @@ Expedia Group:
 | **Onboarding experience**         | Connectivity activation time                                                                     |
 | **Marketplace enhancements**      | Commercial and Technical Optimization Initiatives                                                 |
 
--	Tripadviser: 
+Tripadviser: 
 -	No requirements
 
 
