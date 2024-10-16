@@ -198,6 +198,61 @@ Expedia Group:
 | **Onboarding experience**         | Connectivity activation time                                                                     |
 | **Marketplace enhancements**      | Commercial and Technical Optimization Initiatives                                                 |
 
+-	Availability and Rates API requirements:
+* Development Requirements
+* * Reliable Internet connection is required.
+* * HTTPS connections must be established using the Expedia Group URL (not IP addresses).
+* * TLS 1.2 protocol must be used (SSL is deprecated).
+* * Basic authentication (username/password) is required.
+* * XML documents must conform to API schemas (XSD).
+* * Sending rate and availability changes using XML messages is necessary.
+* * Retrieve bookings using XML and provide confirmation numbers for bookings.
+* * Troubleshoot errors and warnings according to Expedia specifications.
+* XML Requirements
+* * XML must be well-formed, adhere to the schema, and encoded in UTF-8.
+* * Correct schema version in the XML namespace must be used.
+* * No self-closing tags in XML elements.
+* * CDATA sections can be used for preserving whitespace formatting.
+* * Follow upper camel case (UCC) for elements and lower camel case (LCC) for attributes.
+* * Ensure validations (data type, size, format) are met according to schema rules.
+* * Security Requirements
+* * TLS 1.2 encryption must be used for all communications.
+* * Unsecured HTTP is not supported.
+* * Basic authentication is required for accessing the API.
+* Certification Requirements
+* * End-to-end certification with Expedia Group is mandatory.
+* * Support real-time availability updates.
+* * Must be able to close out rooms/rates and send availability updates.
+* * Implement rate updates for different pricing models and restrictions (e.g., length of stay, closed-to-arrival/departure).
+* Best Practices
+* * Use unique property, room, and rate IDs accurately mapped between systems.
+* * Synchronize rates and availability for the next 500 days.
+* * Avoid sending outdated or redundant messages.
+* * Ensure error and warning monitoring is in place for error detection.
+* * Implement rate limits with retry mechanisms to avoid overwhelming services.
+* Rate Limits
+* * Implement exponential backoff and retry mechanisms to handle HTTP 429 errors.
+* * Ensure rate monitoring to avoid exceeding update limits (180 updates/day per room).
+* Monitoring
+* * Monitoring for successful updates and error alarms (10% or more error rate should trigger an alarm).
+* * Ensure resyncs for any discrepancies in rates or availability.
+* Synchronizing Availability and Rates
+* * Trigger synchronization for at least 365 days of availability.
+* * Avoid duplicate updates to minimize processing time.
+* Rate and Room Management
+* * Map room types and rate plans between Expedia and your system.
+* * Use multiple AvailRateUpdate elements to bundle updates in one message.
+* * Keep track of linked rate plans to ensure proper rate updating.
+* Pricing Models
+* * Support different pricing models like occupancy-based pricing (OBP), per-day pricing (PDP), and length-of-stay pricing (LOS).
+* * Correctly send sell rate, net rate, or lowest available rate depending on the product configuration.
+* Length of Stay Restrictions
+* * Support minimum/maximum length-of-stay restrictions.
+* * Day of week attributes can be used to update availability/rates for specific days.
+* Inventory Management
+* * Keep inventory updates synchronized between your system and Expedia (up to 2 years ahead).
+* * Do not send inventory updates for Expedia Group bookings as they are automatically managed.
+
 Tripadviser: 
 -	No requirements
 
