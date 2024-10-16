@@ -54,6 +54,7 @@
 * [Web help](https://github.com/domits1/Domits/wiki/Web-help)
 * [Web AI Assistant for property managers](https://github.com/domits1/Domits/wiki/AI-Assistant-for-property-managers)
 * [Web admin panel](https://github.com/domits1/Domits/wiki/Web-admin-panel)
+* [Web 404 Not Found](https://github.com/domits1/Domits/wiki/Web-404-Not-Found)
 
 ## 📈  **Testing**
 * [Testing 101](https://github.com/domits1/Domits/wiki/Testing-101)
