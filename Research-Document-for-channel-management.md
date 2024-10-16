@@ -146,7 +146,7 @@ Booking.com:
 * * Multiple rates: Supports different rate plans for rooms.
 * * Modifications and cancellations: Can handle reservation changes.
 * * UTF-8 characters: Supports various languages and alphabets.
-o	Reservation Details:
+-	Reservation Details:
 * * Booking.com reservation ID
 * * Reservation status
 * * Timestamps: Creation and last change.
@@ -162,7 +162,7 @@ o	Reservation Details:
 * * Multiple rates: Supports multiple rate plans per room.
 * * Single use: Sends prices for maximum occupancy and single-use rates.
 * * Restrictions: All restrictions supported by your system should be implemented.
-o	Restrictions:
+-	Restrictions:
 * * Minimum stay arrival: Must include a minimum number of nights for the arrival date.
 * * Minimum stay through: Requires a minimum number of nights for the entire reservation.
 * * Maximum stay arrival: Cannot exceed the maximum number of nights on arrival.
