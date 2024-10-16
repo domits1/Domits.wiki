@@ -1,0 +1,7 @@
+Weekly Update:
+
+Product Backlog: This week, several key functionalities were added. The update feature for host onboarding is now fully functional. The Property Care and Finance tabs have been added to the host dashboard, though they are not yet fully complete. Additionally, the homepage has been populated with 32 dummy listings, and good progress has been made with channel management. The registration number has been added to the host onboarding process, and the AI chats for both hosts and guests have been updated and styled. Lastly, several tests were conducted across various pages, and most improvement points have been addressed.
+
+Roadmap: Next week, the goal is to have all pages in both the host and guest dashboards fully functional. The CRUD operations for the onboarding process must be completely operational, and we aim to start implementing user/host verification. Additionally, we plan to finalize the guest experience, ensuring it is fully functional and user-friendly.
+
+Vision: Our focus remains on completing the core functional aspects of the platform. In the coming period, we will concentrate on enhancing the experience for both hosts and guests, ensuring a smooth onboarding process for new users. At the same time, we are working to strengthen the robustness and functionality of the various dashboards.
