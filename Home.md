@@ -43,8 +43,7 @@ After you have logged in to AWS, go back to your Code editor and you will be pro
 * Do you plan on modifying this backend: no
 
 
-### Navigate to the Project Directory:
-`cd domits`
+### Starting the application
 
 Install Dependencies:
 Run the following command to install the project dependencies:
@@ -52,8 +51,9 @@ Run the following command to install the project dependencies:
 This installs all the dependencies listed in the package.json file.
 
 Run the Project
-Now that you have cloned the repository and installed the dependencies, you can run the project using the following command:
+Now that you have cloned the repository and installed the dependencies, you can run the project using the following command (NOTE: this run is for windows users):
 `npm start`
+For Apple users: `FAST_REFRESH=false npm start`
 
 This command starts the development server, and you can view the application in your web browser by navigating to http://localhost:3000.
 
