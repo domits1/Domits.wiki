@@ -5,6 +5,7 @@ To actually show relevant information to the user about the non-existing page, I
 
 # Approach
 ![image](https://github.com/user-attachments/assets/644b28c8-6e4f-4028-90ce-09ae66667ddd)
+
 The approach is rather simple: I created a new path within Domits/web/src/App.js where I use '*' (regular expression) as the URL for the path, so that every non-existing URL path leads to this component.
 
 This component is located at: Domits/web/src/components/error/404NotFound.js
