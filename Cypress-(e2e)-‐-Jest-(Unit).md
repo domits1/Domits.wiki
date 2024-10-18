@@ -98,11 +98,13 @@ Once you have set up a task/Cypress test, you can execute your end-to-end tests 
 
 ## 1. Run All Cypress Tests
 To run all tests in headless mode, use the following command:
-npx cypress run
+
+`npx cypress run`
 
 ## 2. Run a Specific Test File
 If you want to run a specific test file, you can specify the file path using the --spec option. replace TestName with your file name that you created.
-npx cypress run --spec "cypress/e2e/TestName.cy.js"
+
+`npx cypress run --spec "cypress/e2e/TestName.cy.js"`
 
 Good luck! =)
 
