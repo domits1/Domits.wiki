@@ -5,10 +5,10 @@
 * [App: Guest Experience (Booking Engine + Dashboard)](https://github.com/domits1/Domits/milestone/26)
 
 **Sprint duration:**
-* 23 September 2024 until 7 October 2024 (2 weeks)
+* 21 October 2024 until XX November 2024 (2 weeks)
 
 **Sprint planning meeting & goal:**
-* Monday 23 September
+* Monday 21 October
 * Introduce sprint goal
 * Determine together which backlog items are included (issues)
 * Division of tasks based on issues (Github Projects)
