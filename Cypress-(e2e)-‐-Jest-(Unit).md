@@ -93,6 +93,16 @@ Now you know how to work with Cypress and you've already finished your first tes
 
 Now you are all set to learn more and more about Cypress. Make sure to read the articles on [this page](https://github.com/mostpros1/repository/wiki/Testing-resources)
 
+# Running Cypress Tests after your done with your task
+Once you have set up a task/Cypress test, you can execute your end-to-end tests with a single command in your code editor terminal.
+
+## 1. Run All Cypress Tests
+To run all tests in headless mode, use the following command:
+npx cypress run
+
+## 2. Run a Specific Test File
+If you want to run a specific test file, you can specify the file path using the --spec option. replace TestName with your file name that you created.
+npx cypress run --spec "cypress/e2e/TestName.cy.js"
 
 Good luck! =)
 
