@@ -40,7 +40,7 @@
 ## 💻  **Web**
 * [Web resources](https://github.com/domits1/Domits/wiki/Web-resources)
 * [Web guest experience](https://github.com/domits1/Domits/wiki/Web-guest-experience)
-* [Web AI travel assistant](https://github.com/domits1/Domits/wiki/AI-travel-assistant-and-customer-support)
+* [Web AI Assistant for guests](https://github.com/domits1/Domits/wiki/AI-travel-assistant-and-customer-support)
 * [Web host experience](https://github.com/domits1/Domits/wiki/Web-host-experience)
 * [Web user profile management](https://github.com/domits1/Domits/wiki/Web-user-profile-management)
 * [Web search](https://github.com/domits1/Domits/wiki/Web-Search)
