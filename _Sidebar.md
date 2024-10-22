@@ -70,6 +70,7 @@
 * [Network and Application Protection](https://github.com/domits1/Domits/wiki/Network-and-application-protection)
 * [Data Protection](https://github.com/domits1/Domits/wiki/Data-protection)
 * [Compliance](https://github.com/domits1/Domits/wiki/Compliance)
+* [AI Safety](https://github.com/domits1/Domits/wiki/AI-safety)
 * [OWASP Top 10](https://github.com/domits1/Domits/wiki/OWASP-testing)
 
 ## 🔍  **Test‐Driven‐Development**
