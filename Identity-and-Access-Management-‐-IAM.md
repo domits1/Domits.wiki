@@ -3,6 +3,8 @@
 Identity and Access Management (IAM) is a important component of cloud security and resource management, providing a framework for securely managing who (identity) has access to what (resources) in a system or organization. It helps in ensuring that the right individuals have the appropriate access to resources, which helps mitigate security risks. This Wiki outlines the key components of IAM: Groups, Users, Roles, and Policies.
 
 
+![image](https://github.com/user-attachments/assets/249d0b78-8d34-4cd6-a418-22d058f8e341)
+
 ## Groups
 An IAM Group is a collection of IAM users. Groups allow you to manage permissions for multiple users at once by assigning policies to the group instead of individually managing user permissions.
 
