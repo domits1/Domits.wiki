@@ -3,12 +3,12 @@ Cyber Security
 * [Presentation Cyber Security](https://docs.google.com/presentation/d/1L4n7fHJpXdMcJsxf9FtLNAone812w9VqZs2kmdwLHvI/)
 
 **Foundational Security Pillars**
-Identity and access management (foundational security)
-Detection and response (foundational security)
-Network and application protection (foundational security)
-Data protection (foundational security)
-Compliance (foundational security)
-AI safety (foundational security)
+* Identity and access management (foundational security)
+* Detection and response (foundational security)
+* Network and application protection (foundational security)
+* Data protection (foundational security)
+* Compliance (foundational security)
+* AI safety (foundational security)
 
 **Red Team:**
 * Offensive Security
