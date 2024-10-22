@@ -24,17 +24,17 @@ Other subjects to understand:
 * [Product](https://docs.google.com/spreadsheets/d/1-iQWSr2ebHOBEHUywoVlzVZKzWRqgsXeO_jMODXzKcM/): [Search](https://docs.google.com/presentation/d/19fJ6DWoYf4H3wBnC2eg077zcRIwVtojIajsVnFv76Hk/), [Guest Experience](https://docs.google.com/presentation/d/1gUuk6scZyZ0gudSsIvInRL3WKNuFK3Ju6uEg2Rv0CIw/), [Host Experience](https://docs.google.com/presentation/d/1NIZQ7X8giOzk5wkWEvBG1_sGyK3YzuYSIi7yqPX7v-M/), [Messaging](https://docs.google.com/presentation/d/1sK-o0pB0bkBA0qR2RcO6sPkPUsW7pdcKT-_FwWyqgX0/), [Payments](https://docs.google.com/presentation/d/1IaFLAoEEgV9Grk2XiXnovc79oVtgIQq0ZlQztj68qeY/)
 
 **Sprint duration:**
-* 2 september 2024 until 9 september 2024 ( 1 week )
+* 1 week 
 
 **Sprint planning meeting & goal:**
-* Monday 2 september
+* First day of the week
 * Introduce sprint goal
 * Determine together which backlog items are included (issues)
 * Division of tasks based on issues (Github Projects)
 * Define definition of done
 
 **Sprint review:**
-* 9 september 2024
+* Last day of the week
 * Duration review = 60 to 120 minutes
 * All stakeholders present
 * ++ Here we demonstrate what's done, what's not, why and determine future adaptations++
@@ -43,7 +43,6 @@ Other subjects to understand:
 **Sprint retrospective:**
 * ++Here we plan ways to increase quality and effectiveness with regards to individuals, interactions, processes, tools, and their Definition of Done++
 * ...
-* ...
 * The structure of milestones and issues: Overview Milestones > Milestone > main issue > issue > Add a comment
 Example: Overview https://github.com/domits1/Domits/milestones?direction=asc&sort=title&state=open > Milestone https://github.com/domits1/Domits/milestone/23 > main issue https://github.com/domits1/Domits/issues/149 > issue https://github.com/domits1/Domits/issues/151 > Add a comment https://github.com/domits1/Domits/issues/151#issuecomment-2045138833
 
@@ -51,16 +50,20 @@ Example: Overview https://github.com/domits1/Domits/milestones?direction=asc&sor
 * [All milestones](https://github.com/domits1/Domits/milestones?direction=asc&sort=title&state=open) 
 
 **Responsibilities team**
-* Santosh Kakkar - SysOps Administrator, Product Owner, Fullstack web/app dev, UX/UI Design
-* Chant Balci - Product Owner, Fullstack web/app dev, UX/UI Design, Reporting & Accounting Automation
-* Jiaming Yan - Head of engineering, Property Management (Host/Guest experience, listings, calendar, reservations, payments, Messaging, Reviews)
-* Justin Chan - Head of AI, Channel Management for Distribution
-* Nick Ryan - Fullstack web/app dev, AI Trip Planner Guest
-* Fejsal Aziz - Fullstack web/app dev, AI assistant for Property Manager
-* Alessander Anthony - Fullstack web/app dev
-* Roozbeh Kouchaki - Fullstack web/app dev, Revenue Management
-* Robin van Dijk - Cyber security
-* Mohamed Dinle - Fullstack web/app dev 
+[Technical Leadership](https://github.com/domits1/Domits/wiki/Technical-Leadership)
+* CTO - Technical Vision, Cross-functional Alignment, Leadership Development
+* VP of Engineering - Engineering Operations, Team Scaling, Quality and Performance
+* Engineering Director - Domain Expertise, Project Ownership, Mentorship and leadership
+* Technical Architect / Principal Engineer - System Architecture, Technical Mentorship, Innovation
+* Engineering Manager - Team Leadership, Delivery Management, Cross-team Collaboration
+* Product Owner/Manager - Product Vision, Roadmap, Backlog
+* Data Engineer - Data Infrastructure, Machine Learning/AI, Data-Driven Culture 
+* Security Engineer - Security Strategy, Infrastructure, Data, Systems
+* Platform Infrastructure Engineer - Cloud Services, DevOps, CI/CD Pipelines
+* Innovation Engineer - Prototyping, Rapid Experimentation, Technical Exploration
+* SysOps Administrator
+* Fullstack Engineer
+* QA Testing Engineer
 
 
 **Sprint issues backlog**
