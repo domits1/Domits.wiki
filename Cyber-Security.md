@@ -3,12 +3,12 @@ Cyber Security
 * [Presentation Cyber Security](https://docs.google.com/presentation/d/1L4n7fHJpXdMcJsxf9FtLNAone812w9VqZs2kmdwLHvI/)
 
 **Foundational Security Pillars**
-* Identity and access management (foundational security)
-* Detection and response (foundational security)
-* Network and application protection (foundational security)
-* Data protection (foundational security)
-* Compliance (foundational security)
-* AI safety (foundational security)
+* [Identity and access management (foundational security)](https://github.com/domits1/Domits/wiki/Identity-and-Access-Management-%E2%80%90-IAM)
+* [Detection and response (foundational security)](https://github.com/domits1/Domits/wiki/Detection-and-response)
+* [Network and application protection (foundational security)](https://github.com/domits1/Domits/wiki/Network-and-application-protection)
+* [Data protection (foundational security)](https://github.com/domits1/Domits/wiki/Data-protection)
+* [Compliance (foundational security)](https://github.com/domits1/Domits/wiki/Compliance)
+* [AI safety (foundational security)](https://github.com/domits1/Domits/wiki/AI-safety)
 
 **Red Team:**
 * Offensive Security
@@ -36,7 +36,7 @@ Cyber Security
 * Red vs Blue Skill Testing
 * System Improvements
 
-**Open Web Application Security Project (OWASP)**
+[**Open Web Application Security Project (OWASP)**](https://github.com/domits1/Domits/wiki/OWASP-testing)
 *  A01:2021Broken Access Control
 *  A02:2021 Cryptographic Failures
 *  A03:2021 Injection
