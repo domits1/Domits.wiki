@@ -179,6 +179,7 @@ Booking.com:
 * * Edit the property location by changing the property's latitude and longitude values.
 * * Specify an external property ID while creating a property. This could be the ID of the property within your system and may be useful for you while you're debugging or testing your integration.
 * * Create a [property ID](https://developers.booking.com/connectivity/docs/property-api/property-api-introduction#what-can-you-do-with-property-ids) quickly by providing minimum information. Add the rest of the details later using other endpoints.
+
 Expedia Group:
 -	System type requirements: 
 * * Channel Manager
