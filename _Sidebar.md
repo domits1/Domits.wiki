@@ -17,7 +17,6 @@
   * [Technical leadership](https://github.com/domits1/Domits/wiki/Technical-Leadership)
 * **Tools**
   * [AWS Cloud Infrastructure](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
-  * [Compliance](https://github.com/domits1/Domits/wiki/Compliance)
   * [Apis](https://github.com/domits1/Domits/wiki/APIs)
   * [FAQ](https://github.com/domits1/Domits/wiki/Frequently-Asked-Questions-(FAQ))
   * [Debugging](https://github.com/domits1/Domits/wiki/Debugging)
@@ -66,7 +65,12 @@
 ## 🤖  **Security**
 * [Cyber Security](https://github.com/domits1/Domits/wiki/Cyber-Security)
 * [Security Hub](https://github.com/domits1/Domits/wiki/Security-Hub)
-
+* [Identity and Access Management IAM](https://github.com/domits1/Domits/wiki/Identity-and-Access-Management-%E2%80%90-IAM)
+* [Detection and Response](https://github.com/domits1/Domits/wiki/Detection-and-response)
+* [Network and Application Protection](https://github.com/domits1/Domits/wiki/Network-and-application-protection)
+* [Data Protection](https://github.com/domits1/Domits/wiki/Data-protection)
+* [Compliance](https://github.com/domits1/Domits/wiki/Compliance)
+* [OWASP Top 10](https://github.com/domits1/Domits/wiki/OWASP-testing)
 
 ## 🔍  **Test‐Driven‐Development**
 * [TDD (web)](https://github.com/domits1/Domits/wiki/Test%E2%80%90Driven%E2%80%90Development-(WEB))
