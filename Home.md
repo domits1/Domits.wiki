@@ -16,7 +16,7 @@ Before you start, ensure you have [Node.js](https://nodejs.org/) installed on yo
 
 Open your terminal and run the following command to clone the develop branch of the Domits repository:
 
-`git clone https://github.com/domits1/Domits.git
+`git clone https://github.com/domits1/Domits.git`
 
 ## Pre Backend Setup
 Before you start the backend setup make sure you `delete` the `amplify` map in the Domits folder inside your code editor (VsCode/Intellij). After you have deleted this folder enter the web folder (through your code editor terminal): `cd web`. Inside your web folder there is also an amplify map you can `delete` this one too (just to be sure). 
