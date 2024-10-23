@@ -32,8 +32,8 @@ As a host, I want to view my revenue from the last month on my dashboard, so I c
 * Robin van Dijk (Dev Cyber Security):
 As a platform admin, I want to ensure that the Domits platform is secure by implementing robust identity and access management, monitoring threats, and protecting data, so that our users' information and transactions remain safe.
 
-* Mohamed Dinle (Dev Regulatory Compliance Host Experience):
+* Mohamed Dinle (Sysadmin & Dev Regulatory Compliance Host Experience):
 As a host, I want to comply with local regulations by providing my registration number, verifying my identity, and verifying my phone number, so I can legally list my accommodation and build trust with potential guests.
 
 ### Vision:
-We remain focused on completing the platform’s core functionalities, particularly enhancing the host and guest experience. With user stories now integrated into the roadmap, each milestone will bring us closer to refining both the onboarding process and the overall stability of the platform. By aligning specific goals with each team member’s milestone, we ensure that progress is clear and measurable.
+To become the all-in-one travel application, we remain focused on completing the platform’s core functionalities, particularly enhancing the host and guest experience. With user stories now integrated into the roadmap, each milestone will bring us closer to refining both the onboarding process and the overall stability of the platform. By aligning specific goals with each team member’s milestone, we ensure that progress is clear and measurable.
