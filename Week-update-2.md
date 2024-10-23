@@ -1,7 +1,6 @@
 Weekly Update:
 
 ### Product Backlog:
-This week, we focused on refining several key features. The host onboarding update feature is now fully operational, and we’ve added both the Property Care and Finance tabs to the host dashboard, though they still require further work. We also populated the homepage with 32 dummy listings and made progress on channel management. The registration number has been successfully integrated into the host onboarding process. Additionally, AI chat functionality for both hosts and guests has been updated and styled. Numerous tests were conducted across the platform, and most identified improvement points were addressed.
 
 ### Roadmap:
 Moving forward, we will be adding user stories tied to individual milestones/issues in GitHub, this will be improved by the week. You can find the full list of user stories with example mapping and the accept criteria per user story [here](https://docs.google.com/spreadsheets/d/18fRkIULEoQXNUSx_dMdSNBrkuj0Zkl2lNF0_-UvrJLo/edit?gid=1206297013#gid=1206297013). Each team member has a dedicated milestone, and one user story will be added per milestone. Our immediate focus includes:
