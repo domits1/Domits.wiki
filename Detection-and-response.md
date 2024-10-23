@@ -20,7 +20,7 @@ AWS Macie: A data security service that automatically discovers and protects sen
 
 Response involves taking immediate action to contain and remediate security incidents once they are detected. AWS provides automation and integration tools to streamline the incident response process, ensuring rapid action against potential threats.
 
-AWS Response Tools:
+#### AWS Response Tools:
 
 AWS Lambda: Lambda can be triggered to automatically run remediation actions in response to specific security events. For example, it can be used to quarantine compromised instances, revoke access, or remediate misconfigurations.
 
