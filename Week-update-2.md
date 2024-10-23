@@ -19,7 +19,7 @@ As a host, I want to manage my accommodation listings across multiple distributi
 As a guest, I want to use the AI Travel Assistant to find accommodations that match my preferences quickly and easily, so I can make a booking with minimal effort.
 
 * Fejsal Aziz (Dev AI Assistant Host Experience):
-As a host, I want to [specific goal], so that [benefit].
+As a host, I want to use the AI Assistant to help manage my rental listings, get quick answers to my questions, and receive support, so I can efficiently handle my property and provide a better experience for guests.
 
 * Sam Siu (QA Testing Dev Guest/Host Experience):
 As a guest/host, I want to [specific goal], so that [benefit].
@@ -31,7 +31,7 @@ As a guest/host, I want to [specific goal], so that [benefit].
 As a host, I want to view my revenue from the last month on my dashboard, so I can track my earnings and make informed decisions for future bookings. 
 
 * Robin van Dijk (Dev Cyber Security):
-As a platform admin, I want to [specific goal], so that [benefit].
+As a platform admin, I want to ensure that the Domits platform is secure by implementing robust identity and access management, monitoring threats, and protecting data, so that our users' information and transactions remain safe.
 
 * Mohamed Dinle (Dev Regulatory Compliance Host Experience):
 As a host, I want to comply with local regulations by providing my registration number, verifying my identity, and verifying my phone number, so I can legally list my accommodation and build trust with potential guests.
