@@ -21,11 +21,11 @@ As a guest, I want to use the AI Travel Assistant to find accommodations that ma
 * Fejsal Aziz (Dev AI Assistant Host Experience):
 As a host, I want to use the AI Assistant to help manage my rental listings, get quick answers to my questions, and receive support, so I can efficiently handle my property and provide a better experience for guests.
 
-* Sam Siu (QA Testing Dev Guest/Host Experience):
-As a guest/host, I want to [specific goal], so that [benefit].
+* Sam Siu (QA Testing Dev Guest Experience):
+As a tester, I want to ensure that the guest dashboard and booking engine work seamlessly, so guests can book accommodations and manage their reservations without any problems.
 
-* Alessander Anthony (QA Testing Dev Guest/Host Experience):
-As a guest/host, I want to [specific goal], so that [benefit].
+* Alessander Anthony (QA Testing Dev Host Experience):
+As a tester, I want to ensure that the host dashboard and accommodation onboarding process function smoothly, so hosts can efficiently manage their properties and complete onboarding without issues.
 
 * Roozbeh Kouchaki (Dev Revenues Host Experience):
 As a host, I want to view my revenue from the last month on my dashboard, so I can track my earnings and make informed decisions for future bookings. 
