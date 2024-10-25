@@ -1,18 +1,19 @@
 Weekly Update:
 
-### Product Backlog:
+### Product Backlog
 This week, progress was made on various key areas of the platform, focusing on both the host and guest experiences:
-- Significant bug fixes were implemented, including resolving issues with updating accommodation data and fixing duplication errors that affected image displays.
-- Enhancements were made to the booking and reservation processes, with updates to the payment confirmation page and booking requirements.
-- The app was successfully prepared for internal testing, and initial designs for the host experience in the app were developed.
-- Work continued on improving chat functionality, specifically related to communication between guests, AI assistants, and support staff.
-- Revenue management received updates, including a comparison overview and optimizations for loading times.
-- Compliance efforts advanced with real-time updates streamlined and verification processes enhanced.
-- Security improvements were addressed, including adjustments to configurations and security monitoring.
-- Testing and responsiveness received attention, with specific components adjusted for a smoother guest booking experience.
+
+- **Significant bug fixes** were implemented, including resolving issues with updating accommodation data and fixing duplication errors that affected image displays.
+- **Enhancements** were made to the booking and reservation processes, with updates to the payment confirmation page and booking requirements.
+- The app was successfully prepared for **internal testing**, and initial designs for the host experience in the app were developed.
+- **Chat functionality** improvements continued, specifically related to communication between guests, AI assistants, and support staff.
+- **Revenue management** received updates, including a comparison overview and optimizations for loading times. Additional work was done on the occupancy rate design and backend functionality, although some API key validation issues were encountered and are being resolved.
+- **Compliance efforts** advanced with real-time updates streamlined and verification processes enhanced. During testing, a loop issue with pending requests was discovered and fixed. This also included beginning work on phone number verification.
+- **Security improvements** were addressed, including adjustments to configurations and monitoring for better detection of potential vulnerabilities.
+- **Testing and responsiveness** were a focus, particularly with specific adjustments for a smoother guest booking experience. Efforts were made to identify breaking points and ensure resilience under different scenarios.
 
 ### Roadmap:
-Moving forward, we will be adding user stories tied to individual milestones/issues in GitHub, this will be improved by the week. You can find the full list of user stories with example mapping and the accept criteria per user story [here](https://docs.google.com/spreadsheets/d/18fRkIULEoQXNUSx_dMdSNBrkuj0Zkl2lNF0_-UvrJLo/edit?gid=1206297013#gid=1206297013). Each team member has a dedicated milestone, and one user story will be added per milestone. Our immediate focus includes:
+Moving forward, we will be adding user stories tied to individual milestones/issues in GitHub, this will be improved by the week. You can find the your user story with example mapping and accept criteria in your (main) issues. Each team member has a dedicated milestone, and one user story will be added per milestone/issue. Our immediate focus includes:
 
 * Chant Balci (SysAdmin and Dev Host Experience):
 As a host, I want to manage my accommodation's availability and set dynamic pricing based on dates, so I can adjust rates for peak and off-peak seasons to maximize my revenue.
