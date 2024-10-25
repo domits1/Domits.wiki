@@ -67,6 +67,7 @@
 * [Security Hub](https://github.com/domits1/Domits/wiki/Security-Hub)
 * [Identity and Access Management IAM](https://github.com/domits1/Domits/wiki/Identity-and-Access-Management-%E2%80%90-IAM)
 * [Detection and Response](https://github.com/domits1/Domits/wiki/Detection-and-response)
+* [Backup](https://github.com/domits1/Domits/wiki/Backup)
 * [Network and Application Protection](https://github.com/domits1/Domits/wiki/Network-and-application-protection)
 * [Data Protection](https://github.com/domits1/Domits/wiki/Data-protection)
 * [Compliance](https://github.com/domits1/Domits/wiki/Compliance)
