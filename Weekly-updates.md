@@ -1,7 +1,7 @@
 ### Below a list of the week updates
 
 * [Weekupdate 1 (14-18 october)](https://github.com/domits1/Domits/wiki/Week-update-1)
-* [Weekupdate 2 (21-25 october)]()
+* [Weekupdate 2 (21-25 october)](https://github.com/domits1/Domits/wiki/Week-update-2)
 * [Weekupdate 3 (28 oct - 1 nov)]()
 * [Weekupdate 4 (4-8 november)]()
 * [Weekupdate 5 (11-15 november)]()
