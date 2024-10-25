@@ -45,5 +45,9 @@ As a platform admin, I want to ensure that the Domits platform is secure by impl
 * Mohamed Dinle (Sysadmin & Dev Regulatory Compliance Host Experience):
 As a host, I want to comply with local regulations by providing my registration number, verifying my identity, and verifying my phone number, so I can legally list my accommodation and build trust with potential guests.
 
+If you have any questions please join the voice channel feedback in Discord.
+
 ### Vision:
 To become the all-in-one travel application, we remain focused on completing the platform’s core functionalities, particularly enhancing the host and guest experience. With user stories now integrated into the roadmap, each milestone will bring us closer to refining both the onboarding process and the overall stability of the platform. By aligning specific goals with each team member’s milestone, we ensure that progress is clear and measurable.
+
+Comment with any emoji if you have read the update & user story comment in your issue and understand it completely.
