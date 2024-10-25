@@ -33,4 +33,27 @@ AWS Step Functions: This service coordinates workflows and integrates multiple A
 Amazon Inspector: Automatically assesses the security vulnerabilities of your AWS resources and provides recommendations for patching or remediation. If vulnerabilities are found, automated responses can be triggered to patch or remediate the affected resources.
 
 
+![image](https://github.com/user-attachments/assets/4eba8dfd-990e-403d-8516-9a1f19e40c84)
+
+### 1:
+![image](https://github.com/user-attachments/assets/ea428b92-1d76-4f82-8d0f-8cb360a42b76)
+
+
+### 2:
+![image](https://github.com/user-attachments/assets/8fda7bc3-f35f-421a-9ba1-cbe1d7866780)
+
+
+### 3:
+![image](https://github.com/user-attachments/assets/96515ccb-791a-464a-a8f3-1e56085735f9)
+
+
+### 4:
+![image](https://github.com/user-attachments/assets/3d2e6db3-2634-4466-b8ac-6e86375739df)
+
+
+### 5:
+![image](https://github.com/user-attachments/assets/55dab25c-72ea-4eec-bc94-4acb6bf78188)
+
+
+
 Main issue: https://github.com/domits1/Domits/issues/1234
