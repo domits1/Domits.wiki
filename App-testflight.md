@@ -15,7 +15,7 @@ Follow the same process in Xcode however select appstoreconnect instead of TestF
 We submitted a request and it got rejected. Make sure that there is no empty features on the app, so remove any unnecessary frontend that has no functionality. Also provide a working test account for the reviewers to be able to log into.
 
 
-#Xcode delegate file not found error
+# Xcode delegate file not found error
 
 
 ## the problem
