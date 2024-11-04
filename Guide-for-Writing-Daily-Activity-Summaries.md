@@ -1,19 +1,19 @@
 ## Short versions:
 
 NL:
-1. Wat heb je vandaag gedaan, hoe ging dat en kan het team daarbij helpen? (incl. visuele en tekst ondersteuning)
+1. Wat heb je vandaag gedaan, hoe ging dat en kan het team daarbij helpen? (incl. visuele/tekst ondersteuning en Github link)
 1. Wat ga je morgen doen? (SMART-doelen)
 1. Wat is 1 idee om de gast/host/dev ervaring 10X te verbeteren? 
 
 EN:
-1. What did you do today, how did that go and can the team help? (incl. visual and textual support)
+1. What did you do today, how did that go and can the team help? (incl. visual/textual support and Github link)
 1. What are you going to do tomorrow? (SMART-goals)
 1. What's 1 idea to 10x the guest/host/dev experience?  
 
 
 ## Long versions:
 
-**What did you do today, how did that go and can the team help? (incl. visual and textual support)**
+**What did you do today, how did that go and can the team help? (incl. visual/textual support and Github link)**
 
 Add 2 parts:
 - visual: 30 sec video, 1-3 images, GIF, or anything else visual
