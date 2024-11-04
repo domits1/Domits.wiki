@@ -33,6 +33,7 @@ There could be a problem that occurs out of nowhere in Xcode that says: delegate
 
 
 # CacheLocality Static assertion failed due to requirement error
+![Screenshot 2024-11-04 at 15 08 44](https://github.com/user-attachments/assets/283251c1-7266-405c-b13a-45212769a9c6)
 
 ## the problem
 You can possible get this error after xml or npm changes,the cause is not clear
