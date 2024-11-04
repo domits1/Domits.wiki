@@ -1,4 +1,4 @@
-### Below a list of the week updates
+### Below a list of the product updates
 
 * [Weekupdate 1 (14-18 october)](https://github.com/domits1/Domits/wiki/Week-update-1)
 * [Weekupdate 2 (21-25 october)](https://github.com/domits1/Domits/wiki/Week-update-2)
