@@ -30,3 +30,13 @@ There could be a problem that occurs out of nowhere in Xcode that says: delegate
 `cd ios` - `pod install`
 - After following these steps, go to Xcode, click on Product and then Clean Build Folder.
 - Then click on Product again and select Build, and that should solve the issue.
+
+
+# CacheLocality Static assertion failed due to requirement error
+
+## the problem
+You can possible get this error after xml or npm changes,the cause is not clear
+
+## How do you solve the problem?
+
+First `cd ios` and run: `rm -rf Podfile.lock` and `rm -rf Pods`. after you have removed both files run: `pod install` also inside the ios folder
