@@ -32,7 +32,7 @@ There could be a problem that occurs out of nowhere in Xcode that says: delegate
 - Then click on Product again and select Build, and that should solve the issue.
 
 
-# CacheLocality Static assertion failed due to requirement error
+# Xcode CacheLocality Static assertion failed due to requirement error
 ![Screenshot 2024-11-04 at 15 08 44](https://github.com/user-attachments/assets/283251c1-7266-405c-b13a-45212769a9c6)
 
 ## the problem
