@@ -9,21 +9,21 @@ Suggestions for following roles.
 
 ---
 
-* Robert Hopman - Dev Advisor
-* Chant Balci - SysAdmin and Dev Host Experience
-* Santosh Kakkar - Dev Guest Experience
-* Tim Hart - Product Owner Guest/Host Experience
-* Justin Chan - Dev Channel Management for Distribution Host Experience
+* Robert - Dev Advisor
+* Chant - SysAdmin and Dev Host Experience
+* Santosh - Dev Guest Experience
+* Tim H. - Product Owner Guest/Host Experience
+* Justin - Dev Channel Management for Distribution Host Experience
 * Nick Ryan - Dev AI Travel Assistant Guest Experience
-* Fejsal Aziz - Dev AI Assistant Host Experience
-* Sam Siu - QA Testing Dev Guest/Host Experience
-* Alessander Anthony - QA Testing Dev Guest/Host Experience
-* Roozbeh Kouchaki - Dev Revenues Host Experience
-* Robin van Dijk - Dev Cyber security
-* Mohamed Dinle - Dev Regulatory Compliance Host Experience
+* Fejsal - Dev AI Assistant Host Experience
+* Sam - QA Testing Dev Guest/Host Experience
+* Alessander - QA Testing Dev Guest/Host Experience
+* Roozbeh - Dev Revenues Host Experience
+* Robin - Dev Cyber security
+* Mohamed D. - Dev Regulatory Compliance Host Experience
 
 Previous Dev Support pool
-Jiaming Yan, Hamza Zaraoui, Muhammed Cetinkaya, Sebastiaan van der Wilt, Chahid Laaouar
+Jiaming, Hamza, Muhammed C., Sebastiaan, Chahid
 
 ---
 
