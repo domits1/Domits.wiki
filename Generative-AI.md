@@ -1,1 +1,1 @@
-Generative AI
+[Generative AI](https://aws.amazon.com/ai/generative-ai/)
