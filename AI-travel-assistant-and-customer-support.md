@@ -121,6 +121,9 @@ Chatgeschiedenis wordt opgeslagen in **AWS DynamoDB** om ervoor te zorgen dat de
 
 De chatbot heeft een **doorverwijssysteem** dat na elke vijf berichten de gebruiker de optie biedt om doorverwezen te worden naar een medewerker. Dit systeem maakt gebruik van **AWS WebSocket** voor real-time communicatie en **AWS Lambda** voor het beheer van de verbindingen en berichten.
 
+Voor de medewerker is het dashboard te bereiken via /employeechat.
+Voor de gebruiker is de livechat te bereiken in de normale chatwidget.
+
 ### WebSocket en Lambda-Integratie
 
 1. **Verbinding opslaan in DynamoDB**: Slaat de WebSocket-verbinding op zodat de gebruiker en medewerker verbonden kunnen worden.
