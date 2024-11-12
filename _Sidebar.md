@@ -35,7 +35,6 @@
 * [App messages](https://github.com/domits1/Domits/wiki/App-chat)
 * [App reviews](https://github.com/domits1/Domits/wiki/App-reviews)
 
-
 ## 💻  **Web**
 * [Web resources](https://github.com/domits1/Domits/wiki/Web-resources)
 * [Web guest experience](https://github.com/domits1/Domits/wiki/Web-guest-experience)
@@ -55,14 +54,15 @@
 * [Web admin panel](https://github.com/domits1/Domits/wiki/Web-admin-panel)
 * [Web 404 Not Found](https://github.com/domits1/Domits/wiki/Web-404-Not-Found)
 
-## 📈  **Testing**
+## 🔍  **Testing**
 * [Testing 101](https://github.com/domits1/Domits/wiki/Testing-101)
 * [Checklist testing](https://github.com/domits1/Domits/wiki/Checklist-Testing)
 * [AWS testing tools](https://github.com/domits1/Domits/wiki/AWS-testing-tools)
 * [Cypress and Jest](https://github.com/domits1/Domits/wiki/Cypress-(e2e)-%E2%80%90-Jest-(Unit))
 * [Automated testing](https://github.com/domits1/Domits/wiki/cypress-automated-testing)
+* [Test‐Driven‐Development (web)](https://github.com/domits1/Domits/wiki/Test%E2%80%90Driven%E2%80%90Development-(WEB))
 
-## 🤖  **Security**
+## 🛡️  **Security**
 * [Cyber Security](https://github.com/domits1/Domits/wiki/Cyber-Security)
 * [Security Hub](https://github.com/domits1/Domits/wiki/Security-Hub)
 * [Identity and Access Management IAM](https://github.com/domits1/Domits/wiki/Identity-and-Access-Management-%E2%80%90-IAM)
@@ -74,8 +74,21 @@
 * [AI Safety](https://github.com/domits1/Domits/wiki/AI-safety)
 * [OWASP Top 10](https://github.com/domits1/Domits/wiki/OWASP-testing)
 
-## 🔍  **Test‐Driven‐Development**
-* [TDD (web)](https://github.com/domits1/Domits/wiki/Test%E2%80%90Driven%E2%80%90Development-(WEB))
+## 🤖  **AI**
+* [Generative AI](https://github.com/domits1/Domits/wiki/Generative-AI)
+* [Machine Learning](https://github.com/domits1/Domits/wiki/Machine-Learning)
+* [AI Infrastructure](https://github.com/domits1/Domits/wiki/AI-Infrastructure)
+* [AI Services](https://github.com/domits1/Domits/wiki/AI-Services)
+* [Data Foundation for AI](https://github.com/domits1/Domits/wiki/Data-foundation-for-AI)
+
+## 💳  **Finance & Fintech**
+* [Finance and fintech](https://github.com/domits1/Domits/wiki/Finance-and-fintech)
+* [Accounting and reporting](https://github.com/domits1/Domits/wiki/Accounting-and-Reporting-Automation)
+* [Payments](https://github.com/domits1/Domits/wiki/Web-payments)
+* [Capital and credittech](https://github.com/domits1/Domits/wiki/Capital-and-Credittech)
+* [Insurance and insurtech](https://github.com/domits1/Domits/wiki/Insurance-and-Insurtech)
+* [Investing and investtech](https://github.com/domits1/Domits/wiki/Investing-and-Investtech)
+* [Tax and taxtech](https://github.com/domits1/Domits/wiki/Tax-and-Taxtech)
 
 ## ℹ️  **Other**
 * [Useful Links](https://github.com/domits1/Domits/wiki/Useful-Links)
