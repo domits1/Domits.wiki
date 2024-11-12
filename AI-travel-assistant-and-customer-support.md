@@ -64,7 +64,7 @@ De backend is ontwikkeld in **Node.js** en is verantwoordelijk voor:
 ### 1. Communicatie met de ChatGPT API
 Wanneer de gebruiker een vraag stelt, stuurt de backend een JSON-object naar de ChatGPT API. Hieronder een voorbeeld van een POST-verzoek naar de API in Node.js:
 
-[CODE]
+
 ![image](https://github.com/user-attachments/assets/3803de4d-f2d6-470a-82fc-90190dea6e80)
 
 
@@ -73,7 +73,7 @@ Wanneer de gebruiker een vraag stelt, stuurt de backend een JSON-object naar de 
 ### 2. Function Calling - Data ophalen uit DynamoDB
 Met **function calling** kan de chatbot interne functies aanroepen om data uit DynamoDB te halen, zoals actuele beschikbaarheid van accommodaties. Een voorbeeld van de `getAccommodations`-functie:
 
-[CODE]
+
 ![image](https://github.com/user-attachments/assets/16b2caaf-b5cd-4d2b-813a-4690e91f4a23)
 
 
@@ -92,7 +92,7 @@ De chatinterface ondersteunt zowel vrije invoer van gebruikers als vooraf gedefi
 
 **Code voor invoerbeheer in React**:
 
-[CODE]
+
 ![image](https://github.com/user-attachments/assets/407cab7c-0b88-41a2-a768-6f5abd5eb2f9)
 
 - **Chatgeschiedenis**: De berichten van de gebruiker en chatbot worden bijgehouden in `chatHistory`, wat zorgt voor een doorlopende conversatie.
@@ -100,7 +100,7 @@ De chatinterface ondersteunt zowel vrije invoer van gebruikers als vooraf gedefi
 ### 2. Visuele Presentatie van Accommodaties
 Wanneer gebruikers om beschikbare accommodaties vragen, worden deze in een tegelvormige lay-out gepresenteerd, inclusief afbeeldingen en beschrijvingen.
 
-[CODE]
+
 ![image](https://github.com/user-attachments/assets/41134020-da28-437d-b3d0-a7f912a004ab)
 
 - **Automatische Aanpassing**: Layout past zich aan het schermformaat aan voor mobiele en desktopgebruikers.
@@ -117,7 +117,7 @@ Chatgeschiedenis wordt opgeslagen in **AWS DynamoDB** om ervoor te zorgen dat de
 
 **Codevoorbeeld van het opslaan van een bericht**:
 
-[CODE]
+
 ![image](https://github.com/user-attachments/assets/293dd3ee-ee5d-48a6-a19d-8f766d6f8682)
 
 - **Gebruik van PK en SK**: Deze structuur maakt het mogelijk om eerdere conversaties snel en efficiënt op te halen voor een doorlopende gebruikerservaring.
@@ -141,7 +141,7 @@ Voor de gebruiker is de livechat te bereiken in de normale chatwidget.
 
 **Codevoorbeeld van het opslaan van een WebSocket-verbinding**:
 
-[CODE]
+
 ![image](https://github.com/user-attachments/assets/79badf9d-7b9a-4bfd-9b7b-3832331ed99b)
 
 ---
