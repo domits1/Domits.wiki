@@ -73,7 +73,7 @@ Successes of company, people, product and customers:
 * Logos Clients
 * “Customers XX+ Clients”
 
-**Way #6: Known for: **
+**Way #6: Known for:**
 * Logo of platforms for [domain]
 * In the media: TV, Radio, Magazines.
 
