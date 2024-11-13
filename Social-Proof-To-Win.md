@@ -13,6 +13,7 @@
 * Talent: <20
 
 **Product**
+* Total hours in product: <10.000h
 * Daily hours in product: 100h
 * App downloads: <100
 * App users: <100
@@ -21,16 +22,16 @@
  
 **Host experience**
 * Daily interactions: <10
-* Reviews
+* Reviews:
 * Quality guarantee: Secure payments, verified hosts, quick phone support
 * Logos of payment methods
 
 **Guest Experience**
 * Daily interactions: <10
-* Reviews
-* Quality guarantee
+* Reviews:
+* Quality guarantee: Secure payments, verified hosts, quick phone support
 
-
+------
 
 **Social proof in general:**
 Successes of company, people, product and customers:
