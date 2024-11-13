@@ -11,6 +11,7 @@
 **People**
 * Engineering talent: <10
 * Growth talent: <10
+* People reviews: 
 
 **Product**
 * Total hours in product: <10.000h
@@ -20,7 +21,8 @@
 * App users: 
 * App Store reviews:
 * Google Play reviews:
- 
+* Other product reviews:
+
 **Host experience**
 * Daily interactions: <10
 * Reviews:
