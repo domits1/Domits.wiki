@@ -12,11 +12,13 @@
 * Talent: <100
 
 **Product**
+* Daily hours in product: 100h
 * App downloads: <100
 * App users: <100
 
 **Guest Experience**
 * Reviews
+* Quality guarantee
 
 **Host experience**
 * Reviews
