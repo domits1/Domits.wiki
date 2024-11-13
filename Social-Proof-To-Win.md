@@ -10,7 +10,8 @@
 * Nights booked: <100
 
 **People**
-* Talent: <20
+* Engineering talent: <10
+* Growth talent: <10
 
 **Product**
 * Total hours in product: <10.000h
@@ -23,13 +24,13 @@
 **Host experience**
 * Daily interactions: <10
 * Reviews:
-* Quality guarantee: Secure payments, verified hosts, quick phone support
+* Quality guarantee: Secure payments, verified guests/hosts, quick phone support
 * Logos of payment methods
 
 **Guest Experience**
 * Daily interactions: <10
 * Reviews:
-* Quality guarantee: Secure payments, verified hosts, quick phone support
+* Quality guarantee: Secure payments, verified guests/hosts, quick phone support
 
 ------
 
