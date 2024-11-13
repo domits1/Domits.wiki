@@ -11,16 +11,18 @@
 * Logos of payment methods
 
 **People**
-# Talent: <100
+* Talent: <100
 
 **Product**
 * App downloads: <100
 * App users: <100
 
 **Guest Experience**
+* Reviews
 
 **Host experience**
-
+* Reviews
+* Quality guarantee
 
 **Social proof in general:**
 Successes of company, people, product and customers:
