@@ -4,7 +4,7 @@
   * [Sprints](https://github.com/domits1/Domits/wiki/Domits-Sprints)
   * [Github projects](https://github.com/domits1/Domits/wiki/Github-projects)
   * [UX/UI design sprints](https://github.com/domits1/Domits/wiki/UX-UI-Design-Sprints)
-  * [Product updates](https://github.com/domits1/Domits/wiki/Product-updates)
+  * [Social proof](https://github.com/domits1/Domits/wiki/Social-Proof-To-Win)
 * **General workflow**
   * [Code conventions](https://github.com/domits1/Domits/wiki/Code-conventions)
   * [CSS Guide](https://github.com/domits1/Domits/wiki/CSS-Guide)
