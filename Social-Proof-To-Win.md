@@ -25,12 +25,16 @@
 
 **Host experience**
 * Daily interactions: <10
+* Hosts: 
+* Total earned by hosts:
+* Earned by typical host:
 * Reviews:
 * Quality guarantee: Secure payments, verified guests/hosts, quick phone support
 * Logos of payment methods
 
 **Guest Experience**
 * Daily interactions: <10
+* Guest arrivals:
 * Reviews:
 * Quality guarantee: Secure payments, verified guests/hosts, quick phone support
 
