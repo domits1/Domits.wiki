@@ -1,5 +1,3 @@
-**Ways to show social proof to win.**
-
 **Social proof Domits**
 **Company**
 * Own reviews:
