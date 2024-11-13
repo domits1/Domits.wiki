@@ -1,4 +1,5 @@
 **Social proof Domits**
+-----
 **Company**
 * Own reviews:
 * [Trustpilot reviews](https://nl.trustpilot.com/review/domits.com)
@@ -6,23 +7,27 @@
 * Social media reviews:
 * Listings: <100
 * Nights booked: <100
-* Logos of payment methods
 
 **People**
-* Talent: <100
+* Talent: <20
 
 **Product**
 * Daily hours in product: 100h
 * App downloads: <100
 * App users: <100
 
+**Host experience**
+* Daily interactions: <10
+* Reviews
+* Quality guarantee: Secure payments, verified hosts, quick phone support
+* Logos of payment methods
+
 **Guest Experience**
+* Daily interactions: <10
 * Reviews
 * Quality guarantee
 
-**Host experience**
-* Reviews
-* Quality guarantee
+
 
 **Social proof in general:**
 Successes of company, people, product and customers:
