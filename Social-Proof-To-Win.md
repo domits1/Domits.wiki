@@ -1,7 +1,7 @@
 **Social proof Domits**
 -----
 **Company**
-* Own reviews:
+* Own reviews guests/hosts:
 * [Trustpilot reviews](https://nl.trustpilot.com/review/domits.com)
 * [Google reviews](https://www.google.com/search?sca_esv=4804c780a61df574&nfpr=1&uds=ADvngMjcH0KdF7qGWtwTBrP0nt7dYI7Qre6U_EGSIivFoPEMXtpbbHAYXq1ARMCNtG3q497I2X2xG4ajYqlFOK0YRQ-NJU061Jk8Bm8Geud5jePn-JMZtopG5IZOaBCOqqi0EongMsIx&si=ACC90nwjPmqJHrCEt6ewASzksVFQDX8zco_7MgBaIawvaF4-7mrtlYT69sH9yfghLT8OP9t4wmxlH0lR6776kfgUjmKDHoYaRVz9joWNwYJyBbozC9fi8WrHUiL0Ay_w6pByDzUZj44m&q=Domits+Reviews&hl=nl-NL&sa=X&ved=2ahUKEwjGw86Nu9mJAxUfm_0HHQltMAIQ_4MLegQIJRAI&biw=1387&bih=880&dpr=1)
 * Social media reviews:
