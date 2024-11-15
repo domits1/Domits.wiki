@@ -20,7 +20,7 @@ We submitted a request and it got rejected. Make sure that there is no empty fea
 ## Xcode delegate file not found error
 
 
-### the problem
+### The problem
 There could be a problem that occurs out of nowhere in Xcode that says: delegate file not found. and as long as this error occurs your not able to build de simulator or publish the app file into testflight.
 
 ### How do you solve the problem?
@@ -37,10 +37,26 @@ There could be a problem that occurs out of nowhere in Xcode that says: delegate
 ## Xcode CacheLocality Static assertion failed due to requirement error
 ![Screenshot 2024-11-04 at 15 08 44](https://github.com/user-attachments/assets/283251c1-7266-405c-b13a-45212769a9c6)
 
-### the problem
+### The problem
 You can possible get this error after xml or npm changes,the cause is not clear
 
 ### How do you solve the problem?
 
 First `cd ios` and run: `rm -rf Podfile.lock` and `rm -rf Pods`. after you have removed both files run: `pod install` also inside the ios folder
 
+
+## AnimatedSensorModule error
+<img width="801" alt="image" src="https://github.com/user-attachments/assets/b8401a8c-b997-4278-b2e0-eb79b83067f1">
+
+### The problem
+After changing some aws-amplify packages in package.json, this error could pop up when trying to start up Xcdoe.
+
+### How do you solve the problem?
+First of all revert all the changes back though your code editor. After you have reverted the changed back (package.json) you go to the `ios` folder and run `pod install --repo-update` in the terminal. 
+
+After you run the line in the terminal most there might be chance that this error pops up (after you try to start Xcode again):
+<img width="811" alt="image" src="https://github.com/user-attachments/assets/feecd718-fb13-43d6-901c-386da4f425a6">
+but this error basicaly means that you have to clear the build and rebuild in xcode.
+
+as a last step it might complain about flipper again but for this issue you just run (cd .. out of ios folder) `export NO_FLIPPER=1` then you `cd ios` and finally run `pod install`
+ 
