@@ -15,13 +15,15 @@ Follow the same process in Xcode however select appstoreconnect instead of TestF
 We submitted a request and it got rejected. Make sure that there is no empty features on the app, so remove any unnecessary frontend that has no functionality. Also provide a working test account for the reviewers to be able to log into.
 
 
-# Xcode delegate file not found error
+#Xcode errors
+
+## Xcode delegate file not found error
 
 
-## the problem
+### the problem
 There could be a problem that occurs out of nowhere in Xcode that says: delegate file not found. and as long as this error occurs your not able to build de simulator or publish the app file into testflight.
 
-## How do you solve the problem?
+### How do you solve the problem?
 
 - Reïnstall Xcode and the pods
 - Eventually deinstalled gem and ruby and redownloaded all of it and also give full disc premission in the terminal
@@ -32,12 +34,13 @@ There could be a problem that occurs out of nowhere in Xcode that says: delegate
 - Then click on Product again and select Build, and that should solve the issue.
 
 
-# Xcode CacheLocality Static assertion failed due to requirement error
+## Xcode CacheLocality Static assertion failed due to requirement error
 ![Screenshot 2024-11-04 at 15 08 44](https://github.com/user-attachments/assets/283251c1-7266-405c-b13a-45212769a9c6)
 
-## the problem
+### the problem
 You can possible get this error after xml or npm changes,the cause is not clear
 
-## How do you solve the problem?
+### How do you solve the problem?
 
 First `cd ios` and run: `rm -rf Podfile.lock` and `rm -rf Pods`. after you have removed both files run: `pod install` also inside the ios folder
+
