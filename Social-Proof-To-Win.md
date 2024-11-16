@@ -11,6 +11,8 @@
 **People**
 * Engineering talent: <10
 * Growth talent: <10
+* Talent pools dev/data/sec: <100
+* Talent pools growth/rev/ops: <100
 * People reviews: 
 
 **Product**
