@@ -83,12 +83,12 @@ Cyber Security
      - Enable AWS Config: Use AWS Config rules to monitor and remediate insecure configurations, such as public S3 buckets or weak IAM policies.
 
 ### 2. Authentication and Authorization Flaws
-- Risk: Inadequate user authentication and authorization can allow unauthorized users to access or modify data. For example, allowing a user to modify or delete another user’s accommodation listing.
-   - Mitigation:
-     - Use Amazon Cognito for user authentication and authorization. Cognito provides secure user management, multifactor authentication (MFA), and integration with external identity providers (e.g., Google, Facebook).
-     - Implement fine-grained access controls: Use resource-based policies to control who can access or edit specific accommodations based on user roles (owner, guest, admin).
-     - Role-based access control (RBAC): Define roles and permissions in Cognito and use Lambda Authorizers to enforce access rules at the API Gateway level.
-     - Use IAM and API Gateway Authorizers: Implement Cognito authorizers or custom Lambda authorizers to enforce access control on API Gateway endpoints.
+  - Risk: Inadequate user authentication and authorization can allow unauthorized users to access or modify data. For example, allowing a user to modify or delete another user’s accommodation listing.
+  - Mitigation:
+    - Use Amazon Cognito for user authentication and authorization. Cognito provides secure user management, multifactor authentication (MFA), and integration with external identity providers (e.g., Google, Facebook).
+    - Implement fine-grained access controls: Use resource-based policies to control who can access or edit specific accommodations based on user roles (owner, guest, admin).
+    - Role-based access control (RBAC): Define roles and permissions in Cognito and use Lambda Authorizers to enforce access rules at the API Gateway level.
+    - Use IAM and API Gateway Authorizers: Implement Cognito authorizers or custom Lambda authorizers to enforce access control on API Gateway endpoints.
 
 ### 3. Insecure Serverless Function Permissions and Misconfigurations
    - Risk: Lambda functions often have permissions to access DynamoDB, S3, or other AWS services. If Lambda has overly permissive IAM roles, it can lead to privilege escalation or unauthorized data access.
