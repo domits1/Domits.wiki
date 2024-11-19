@@ -18,6 +18,7 @@
 **Product**
 * Total hours in product: <10.000h
 * Daily hours in product: 100h
+* Daily hours in product marketing: 20h
 * Daily web visitors: <100
 * App downloads: 
 * App users: 
