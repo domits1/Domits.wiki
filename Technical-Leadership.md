@@ -9,6 +9,7 @@ Suggestions for following roles.
 
 ---
 
+* Stefan - CEO 
 * Robert - Dev Advisor
 * Chant - SysAdmin and Dev Host Experience
 * Santosh - Dev Guest Experience
