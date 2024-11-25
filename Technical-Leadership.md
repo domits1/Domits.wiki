@@ -9,8 +9,20 @@ Suggestions for following roles.
 
 ---
 
-* Stefan - Head of Product
+* Stefan - CEO/Head of Product
 * Robert - Dev Advisor
+* - CTO (Technical vision, Cross-functional Alignment, Leadership Development)
+* - SysOps Admin
+* - Product Owner/Manager
+* - Dev Engineer (Fullstack Javascript Web/App, AWS)
+* - Data Engineer
+* - Sec Engineer
+* - Cloud Engineer
+* - AI/ML Engineer
+* - QA Testing Engineer
+
+---
+Dev talent pool
 * Chant - SysAdmin and Dev Host Experience
 * Santosh - Dev Guest Experience
 * Tim H. - Product Owner Guest/Host Experience
