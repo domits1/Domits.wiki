@@ -19,6 +19,7 @@ Suggestions for following roles.
 * - Sec Engineer
 * - Cloud Engineer
 * - AI/ML Engineer
+* - DevOps Engineer
 * - QA Testing Engineer
 
 ---
