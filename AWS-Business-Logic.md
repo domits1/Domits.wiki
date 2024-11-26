@@ -14,7 +14,7 @@ Infrastructure describes the actual set of components that make up a system, whi
 * Object Storage ([AWS S3](https://aws.amazon.com/s3/))
 * Web Application Firewall ([AWS WAF](https://aws.amazon.com/waf/))
 * Infrastructure as Code (IaC) ([AWS Cloudformation](https://aws.amazon.com/cloudformation/))
-* AWS API Gateway: https://aws.amazon.com/api-gateway/
+* API ([AWS API Gateway](https://aws.amazon.com/api-gateway/)) 
 * Serverless ([AWS Lambda](https://aws.amazon.com/lambda/))
 * Containers ([AWS ECS](https://aws.amazon.com/ecs/)), ([AWS ECS Fargate](https://aws.amazon.com/fargate/))
 * Kubernetes ([AWS EKS](https://aws.amazon.com/eks/))
