@@ -7,7 +7,6 @@ Infrastructure describes the actual set of components that make up a system, whi
 * User mgmt ([AWS Cognito](https://aws.amazon.com/cognito/))
 * Secrets mgmt ([AWS Secrets Manager](https://aws.amazon.com/secrets-manager/))
 * Observability/ Monitoring ([AWS Cloudwatch](https://aws.amazon.com/cloudwatch/))
-* Site Reliability Engineering (SRE) ([AWS Management & Governance](https://aws.amazon.com/products/management-and-governance/)), ([AWS Service Catalog](https://aws.amazon.com/servicecatalog/)), ([AWS Systems Manager](https://aws.amazon.com/systems-manager/)), ([AWS Proton](https://aws.amazon.com/proton/))
 * Cache cluster ([AWS Elasticache](https://aws.amazon.com/elasticache/))
 * Messaging system ([AWS messaging](https://aws.amazon.com/messaging/), [SQS](https://aws.amazon.com/sqs/), [SNS](https://aws.amazon.com/sns/), [SES](https://aws.amazon.com/ses/))
 * Content delivery network ([AWS CloudFront](https://aws.amazon.com/cloudfront/))
@@ -19,6 +18,7 @@ Infrastructure describes the actual set of components that make up a system, whi
 * Serverless ([AWS Lambda](https://aws.amazon.com/lambda/))
 * Containers ([AWS ECS](https://aws.amazon.com/ecs/)), ([AWS ECS Fargate](https://aws.amazon.com/fargate/))
 * Kubernetes ([AWS EKS](https://aws.amazon.com/eks/))
+* Site Reliability Engineering (SRE) ([AWS Management & Governance](https://aws.amazon.com/products/management-and-governance/)), ([AWS Service Catalog](https://aws.amazon.com/servicecatalog/)), ([AWS Systems Manager](https://aws.amazon.com/systems-manager/)), ([AWS Proton](https://aws.amazon.com/proton/))
 
 **AWS Architecture for Domits V2:**
 
