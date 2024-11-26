@@ -15,11 +15,11 @@ Other subjects to understand:
 * [AWS Cloud Infrastructure & Architecture Design](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
 * Tech: React (Native), Node,js, Python iOS, Android, Web, [DynamoDB](https://github.com/domits1/Domits/wiki/Database-schema-design)
 * CI/CD Pipeline: Github
-* [Cyber Security Testing Red, Blue & Purple Team](https://docs.google.com/presentation/d/1L4n7fHJpXdMcJsxf9FtLNAone812w9VqZs2kmdwLHvI/), [OWASP Top 10](https://docs.google.com/presentation/d/1FcgQUWDacnWi4tbAO9uyBI3cVZTX-YVvZ62d1jWcnXE/)
+* [Cyber Security Testing Red, Blue & Purple Team](https://github.com/domits1/Domits/wiki/Cyber-Security)
 * [Quality Assurance, Automated Testing](https://github.com/domits1/Domits/wiki/Testing-101)
 * DevOps, Cloud management, Infrastructure Automation
 * ML, AI, Python, BI
-* [Sprints](https://github.com/domits1/Domits/wiki/Domits-Sprints), [Backlog](https://github.com/domits1/Domits/wiki/Github-projects), [Test Driven Development](https://docs.google.com/presentation/d/1TEtSnxW7MQ-IHensN8AE_cWoyQujoLa0m3h6tSWQLh4/), [Prompt Engineering](https://docs.google.com/presentation/d/1Ms0_FA-Q1vVSAWIoxPAaQUzf6Hj5MTJMBqECK_cUFqM/) 
+* [Sprints](https://github.com/domits1/Domits/wiki/Domits-Sprints), [Backlog](https://github.com/domits1/Domits/wiki/Github-projects), [Test Driven Development](https://github.com/domits1/Domits/wiki/Test%E2%80%90Driven%E2%80%90Development-(WEB))], [Prompt Engineering](https://docs.google.com/presentation/d/1Ms0_FA-Q1vVSAWIoxPAaQUzf6Hj5MTJMBqECK_cUFqM/) 
 * [Product](https://docs.google.com/spreadsheets/d/1-iQWSr2ebHOBEHUywoVlzVZKzWRqgsXeO_jMODXzKcM/): [Search](https://docs.google.com/presentation/d/19fJ6DWoYf4H3wBnC2eg077zcRIwVtojIajsVnFv76Hk/), [Guest Experience](https://docs.google.com/presentation/d/1gUuk6scZyZ0gudSsIvInRL3WKNuFK3Ju6uEg2Rv0CIw/), [Host Experience](https://docs.google.com/presentation/d/1NIZQ7X8giOzk5wkWEvBG1_sGyK3YzuYSIi7yqPX7v-M/), [Messaging](https://docs.google.com/presentation/d/1sK-o0pB0bkBA0qR2RcO6sPkPUsW7pdcKT-_FwWyqgX0/), [Payments](https://docs.google.com/presentation/d/1IaFLAoEEgV9Grk2XiXnovc79oVtgIQq0ZlQztj68qeY/)
 
 **Sprint duration:**
