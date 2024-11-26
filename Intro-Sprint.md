@@ -12,10 +12,9 @@
 
 Other subjects to understand:
 * [Domain Driven Design (DDD)](https://en.wikipedia.org/wiki/Domain-driven_design)
-* [Architecture](https://docs.google.com/presentation/d/1aACfbPCSo_Qn-gHBxr6kvS1aOTCQDTJH5D223Hk0AAk/)
-* [AWS Cloud Infrastructure](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
-* Tech: React (Native), Node,js, iOS, Android, Web, [DynamoDB](https://github.com/domits1/Domits/wiki/Database-schema-design), Cloudwatch, Github
-* CI/CD Pipeline
+* [AWS Cloud Infrastructure & Architecture Design](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
+* Tech: React (Native), Node,js, Python iOS, Android, Web, [DynamoDB](https://github.com/domits1/Domits/wiki/Database-schema-design)
+* CI/CD Pipeline: Github
 * [Cyber Security Testing Red, Blue & Purple Team](https://docs.google.com/presentation/d/1L4n7fHJpXdMcJsxf9FtLNAone812w9VqZs2kmdwLHvI/), [OWASP Top 10](https://docs.google.com/presentation/d/1FcgQUWDacnWi4tbAO9uyBI3cVZTX-YVvZ62d1jWcnXE/)
 * [Quality Assurance, Automated Testing](https://github.com/domits1/Domits/wiki/Testing-101)
 * DevOps, Cloud management, Infrastructure Automation
