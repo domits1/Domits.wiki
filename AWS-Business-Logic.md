@@ -6,12 +6,18 @@ Infrastructure describes the actual set of components that make up a system, whi
 * Build/test/deploy ([AWS Amplify](https://aws.amazon.com/amplify/))  
 * User mgmt ([AWS Cognito](https://aws.amazon.com/cognito/))
 * Secrets mgmt ([AWS Secrets Manager](https://aws.amazon.com/secrets-manager/))
-* Monitoring/ Alerting ([AWS Cloudwatch](https://aws.amazon.com/cloudwatch/))
+* Observability/ Monitoring ([AWS Cloudwatch](https://aws.amazon.com/cloudwatch/))
 * Cache cluster ([AWS Elasticache](https://aws.amazon.com/elasticache/))
 * Messaging system ([AWS messaging](https://aws.amazon.com/messaging/), [SQS](https://aws.amazon.com/sqs/), [SNS](https://aws.amazon.com/sns/), [SES](https://aws.amazon.com/ses/))
 * Content delivery network ([AWS CloudFront](https://aws.amazon.com/cloudfront/))
 * Load balancer ([AWS ELB](https://aws.amazon.com/elasticloadbalancing/))
 * Object Storage ([AWS S3](https://aws.amazon.com/s3/))
+* Web Application Firewall ([AWS WAF](https://aws.amazon.com/waf/))
+* Infrastructure as Code (IaC) ([AWS Cloudformation](https://aws.amazon.com/cloudformation/))
+* AWS API Gateway: https://aws.amazon.com/api-gateway/
+* Serverless ([AWS Lambda](https://aws.amazon.com/lambda/))
+* Containers ([AWS ECS](https://aws.amazon.com/ecs/)), ([AWS ECS Fargate](https://aws.amazon.com/fargate/))
+* Kubernetes ([AWS EKS](https://aws.amazon.com/eks/))
 
 **AWS Architecture for Domits V2:**
 
