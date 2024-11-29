@@ -7,7 +7,7 @@ effectively.
 
 ## Most Used observation tools In Domits project:
 
-Amazon CloudWatch:
+### Amazon CloudWatch:
 A monitoring and management service that provides data and actionable
 insights for AWS, on-premises, hybrid, and other cloud applications and
 infrastructure resources. It collects and tracks metrics, collects and monitors log
@@ -16,7 +16,7 @@ files, and sets alarms. CloudWatch enables you to monitor your complete stack
 events data to take automated actions and reduce mean time to resolution
 (MTTR).
 
-AWS CloudTrail:
+### AWS CloudTrail:
 A service that helps you enable operational and risk auditing, governance, and
 compliance of your AWS account. Actions taken by a user, role, or an AWS
 service are recorded as events in CloudTrail. Events include actions taken in the
