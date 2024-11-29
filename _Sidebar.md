@@ -37,7 +37,6 @@
 * [App Reviews](https://github.com/domits1/Domits/wiki/App-reviews)
 
 ## 💻  **Web**
-* [Web Resources](https://github.com/domits1/Domits/wiki/Web-resources)
 * [Web Guest experience](https://github.com/domits1/Domits/wiki/Web-guest-experience)
 * [Web Guest AI Assistant](https://github.com/domits1/Domits/wiki/AI-travel-assistant-and-customer-support)
 * [Web Host experience](https://github.com/domits1/Domits/wiki/Web-host-experience)
