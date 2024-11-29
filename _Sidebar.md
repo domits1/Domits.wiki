@@ -6,6 +6,7 @@
   * [Design sprints](https://github.com/domits1/Domits/wiki/UX-UI-Design-Sprints)
   * [Social proof](https://github.com/domits1/Domits/wiki/Social-Proof-To-Win)
 * **General workflow**
+  * [AWS Cloud Engineering](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
   * [Code conventions](https://github.com/domits1/Domits/wiki/Code-conventions)
   * [CSS Guide](https://github.com/domits1/Domits/wiki/CSS-Guide)
   * [Github basics](https://github.com/domits1/Domits/wiki/Github-basics)
@@ -16,7 +17,6 @@
   * [Daily summaries](https://github.com/domits1/Domits/wiki/Guide-for-Writing-Daily-Activity-Summaries)
   * [Technical leadership](https://github.com/domits1/Domits/wiki/Technical-Leadership)
 * **Tools**
-  * [AWS Cloud Infrastructure](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
   * [Apis](https://github.com/domits1/Domits/wiki/APIs)
   * [FAQ](https://github.com/domits1/Domits/wiki/Frequently-Asked-Questions-(FAQ))
   * [Debugging](https://github.com/domits1/Domits/wiki/Debugging)
