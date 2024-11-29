@@ -39,8 +39,9 @@
 ## 💻  **Web**
 * [Web Resources](https://github.com/domits1/Domits/wiki/Web-resources)
 * [Web Guest experience](https://github.com/domits1/Domits/wiki/Web-guest-experience)
-* [Web AI Assistant for guests](https://github.com/domits1/Domits/wiki/AI-travel-assistant-and-customer-support)
+* [Web Guest AI Assistant](https://github.com/domits1/Domits/wiki/AI-travel-assistant-and-customer-support)
 * [Web Host experience](https://github.com/domits1/Domits/wiki/Web-host-experience)
+* [Web Host AI Assistant](https://github.com/domits1/Domits/wiki/AI-Assistant-for-property-managers)
 * [Web Customer IAM (CIAM)](https://github.com/domits1/Domits/wiki/Web-user-profile-management)
 * [Web Search](https://github.com/domits1/Domits/wiki/Web-Search)
 * [Web Payments](https://github.com/domits1/Domits/wiki/Web-payments)
@@ -51,7 +52,6 @@
 * [Web Reviews](https://github.com/domits1/Domits/wiki/Web-reviews)
 * [Web Channel management](https://github.com/domits1/Domits/wiki/Research-Document-for-channel-management)
 * [Web Help](https://github.com/domits1/Domits/wiki/Web-help)
-* [Web AI Assistant for property managers](https://github.com/domits1/Domits/wiki/AI-Assistant-for-property-managers)
 * [Web Admin panel](https://github.com/domits1/Domits/wiki/Web-admin-panel)
 * [HTTPS Status Codes](https://github.com/domits1/Domits/wiki/Web-404-Not-Found)
 
