@@ -2,7 +2,7 @@
 * * [Intro sprint](https://github.com/domits1/Domits/wiki/intro-sprint)
 * **Commercial**
   * [Sprints](https://github.com/domits1/Domits/wiki/Domits-Sprints)
-  * [Github projects](https://github.com/domits1/Domits/wiki/Github-projects)
+  * [Product backlog, roadmap & vision](https://github.com/domits1/Domits/wiki/Product-Backlog,-Roadmap-and-Vision)
   * [UX/UI design sprints](https://github.com/domits1/Domits/wiki/UX-UI-Design-Sprints)
   * [Social proof](https://github.com/domits1/Domits/wiki/Social-Proof-To-Win)
 * **General workflow**
@@ -91,4 +91,4 @@
 * [Tax and taxtech](https://github.com/domits1/Domits/wiki/Tax-and-Taxtech)
 
 ## ℹ️  **Other**
-* [Useful Links](https://github.com/domits1/Domits/wiki/Useful-Links)
+* ...
