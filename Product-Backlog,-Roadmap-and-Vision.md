@@ -3,7 +3,8 @@
 * Epics, user stories
 * Workflow diagrams
 * Sketches, mock-ups
-* NFRs
+* Non-functional requirements (NFRs)
+* https://github.com/domits1/Domits/wiki/Github-projects
 
 **Product Roadmap**
 * How will you implement the strategy over the coming 12 months? 
@@ -11,11 +12,13 @@
 * Dates or timeframes
 * Selected coarse-grained features
 * Metrics
+* https://github.com/domits1/Domits/milestones?direction=asc&sort=title&state=open
+* What is the strategic approach to realize the vision and make the product successful? 
+* Needs
+* Market
+* Stand-out features
+* Business goals
 
 **Product Vision**
 * What's the product's purpose, the positive change it should bring about? 
-* What is the approach to realise the vision and make the product succesful? 
-* Needs
-* market
-* Stand-out features
-* Business goals
+* All-in-1 travel app
