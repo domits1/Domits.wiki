@@ -11,7 +11,6 @@
 * Dates or timeframes
 * Selected coarse-grained features
 * Metrics
-
 * _What is the strategic approach to realize the vision and make the product successful?_
 * Needs
 * Market
