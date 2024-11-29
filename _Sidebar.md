@@ -7,11 +7,9 @@
   * [Social proof](https://github.com/domits1/Domits/wiki/Social-Proof-To-Win)
 * **General workflow**
   * [AWS Cloud Engineering](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
+  * [CI/CD Pipeline Github](https://github.com/domits1/Domits/wiki/CI-CD-Pipeline-Github)
   * [Code conventions](https://github.com/domits1/Domits/wiki/Code-conventions)
   * [CSS Guide](https://github.com/domits1/Domits/wiki/CSS-Guide)
-  * [Github basics](https://github.com/domits1/Domits/wiki/Github-basics)
-  * [Github workflow](https://github.com/domits1/Domits/wiki/Github:-workflow)
-  * [Github pull requests & AWS Amplify build](https://github.com/domits1/Domits/wiki/Handling-Pull-Requests-&-Checking-the-Website-Build-at-AWS-Amplify)
   * [Quick/Medium fixes](https://github.com/domits1/Domits/wiki/Quick-Medium-fixes-(issues))
   * [Database schema design](https://github.com/domits1/Domits/wiki/Database-schema-design)
   * [Daily summaries](https://github.com/domits1/Domits/wiki/Guide-for-Writing-Daily-Activity-Summaries)
