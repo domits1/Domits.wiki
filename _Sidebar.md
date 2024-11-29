@@ -7,15 +7,12 @@
   * [Social proof](https://github.com/domits1/Domits/wiki/Social-Proof-To-Win)
 * **General workflow**
   * [AWS Cloud Engineering](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
-  * [CI/CD Pipeline Github](https://github.com/domits1/Domits/wiki/CI-CD-Pipeline-Github)
-  * Observability
-  * Site Reliability Engineering (SRE)
-  * Programming
-  * Scripting
-  * Developer Experience (DX)
-  * [Code conventions](https://github.com/domits1/Domits/wiki/Code-conventions)
-  * [CSS Guide](https://github.com/domits1/Domits/wiki/CSS-Guide)
-  * [Quick/Medium fixes](https://github.com/domits1/Domits/wiki/Quick-Medium-fixes-(issues))
+  * [DevOps](https://github.com/domits1/Domits/wiki/DevOps)
+  * [Observability](https://github.com/domits1/Domits/wiki/Observability)
+  * [Site Reliability Engineering (SRE)](https://github.com/domits1/Domits/wiki/Site-Reliability-Engineering-(SRE))
+  * [Programming](https://github.com/domits1/Domits/wiki/Programming)
+  * [Scripting](https://github.com/domits1/Domits/wiki/Scripting)
+  * [Developer Experience (DX)](https://github.com/domits1/Domits/wiki/Developer-Experience-(DX))
   * [Database schema design](https://github.com/domits1/Domits/wiki/Database-schema-design)
   * [Daily summaries](https://github.com/domits1/Domits/wiki/Guide-for-Writing-Daily-Activity-Summaries)
   * [Technical leadership](https://github.com/domits1/Domits/wiki/Technical-Leadership)
