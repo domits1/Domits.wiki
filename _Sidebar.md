@@ -1,8 +1,8 @@
 ## 📝  **General**
 * * [Intro sprint](https://github.com/domits1/Domits/wiki/intro-sprint)
 * **Commercial**
-  * [Sprints](https://github.com/domits1/Domits/wiki/Domits-Sprints)
   * [Product backlog, roadmap & vision](https://github.com/domits1/Domits/wiki/Product-Backlog,-Roadmap-and-Vision)
+  * [Sprints](https://github.com/domits1/Domits/wiki/Domits-Sprints)
   * [UX/UI design sprints](https://github.com/domits1/Domits/wiki/UX-UI-Design-Sprints)
   * [Social proof](https://github.com/domits1/Domits/wiki/Social-Proof-To-Win)
 * **General workflow**
