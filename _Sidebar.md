@@ -8,6 +8,11 @@
 * **General workflow**
   * [AWS Cloud Engineering](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
   * [CI/CD Pipeline Github](https://github.com/domits1/Domits/wiki/CI-CD-Pipeline-Github)
+  * Observability
+  * Site Reliability Engineering (SRE)
+  * Programming
+  * Scripting
+  * Developer Experience (DX)
   * [Code conventions](https://github.com/domits1/Domits/wiki/Code-conventions)
   * [CSS Guide](https://github.com/domits1/Domits/wiki/CSS-Guide)
   * [Quick/Medium fixes](https://github.com/domits1/Domits/wiki/Quick-Medium-fixes-(issues))
