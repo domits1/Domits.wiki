@@ -13,10 +13,11 @@
   * [Programming](https://github.com/domits1/Domits/wiki/Programming)
   * [Scripting](https://github.com/domits1/Domits/wiki/Scripting)
   * [Developer Experience (DX)](https://github.com/domits1/Domits/wiki/Developer-Experience-(DX))
+ 
+* **Tools**
   * [Database schema design](https://github.com/domits1/Domits/wiki/Database-schema-design)
   * [Daily summaries](https://github.com/domits1/Domits/wiki/Guide-for-Writing-Daily-Activity-Summaries)
   * [Technical leadership](https://github.com/domits1/Domits/wiki/Technical-Leadership)
-* **Tools**
   * [Apis](https://github.com/domits1/Domits/wiki/APIs)
   * [FAQ](https://github.com/domits1/Domits/wiki/Frequently-Asked-Questions-(FAQ))
   * [Debugging](https://github.com/domits1/Domits/wiki/Debugging)
