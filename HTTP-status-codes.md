@@ -1,3 +1,7 @@
+[Overview all HTTP Status codes](https://github.com/domits1/Domits/issues/834)
+
+# Example 404
+
 # Purpose
 When a user tries to visit a certain page that either does not exist or has been deleted recently, the browser tends to only load the navbar and the footer. This could cause confusion to the user and perhaps worsening their user experience.
 
