@@ -42,4 +42,5 @@ Provides a detailed view of the configurations of your AWS
 resources, helping with compliance auditing and security analysis.
 
 ## API individual testing
-_____For the testing of API’s you can also use Insomnia or Postman_____
+
+For the testing of API’s you can also use Insomnia or Postman
