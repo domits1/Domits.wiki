@@ -1,11 +1,11 @@
 Observability and Application Performance Monitoring ([AWS Cloudwatch](https://aws.amazon.com/cloudwatch/))
 
-Observations Domits
+# Observations Domits
 
 In this section, we’ll explore how to monitor and debug your AWS functions
 effectively.
 
-Most Used observation tools In Domits project:
+## Most Used observation tools In Domits project:
 
 Amazon CloudWatch:
 A monitoring and management service that provides data and actionable
@@ -23,7 +23,7 @@ service are recorded as events in CloudTrail. Events include actions taken in th
 AWS Management Console, AWS Command Line Interface, and AWS SDKs
 and APIs.
 
-What we can use for more detailed info :
+## What we can use for more detailed info :
 
 Amazon OpenSearch Service: Enables real-time search, analysis, and
 visualization of log data.
