@@ -75,11 +75,11 @@
 * [OWASP Top 10](https://github.com/domits1/Domits/wiki/OWASP-testing)
 
 ## 🤖  **AI**
+* [Data Foundation for AI](https://github.com/domits1/Domits/wiki/Data-foundation-for-AI)
 * [Generative AI](https://github.com/domits1/Domits/wiki/Generative-AI)
 * [Machine Learning](https://github.com/domits1/Domits/wiki/Machine-Learning)
 * [AI Infrastructure](https://github.com/domits1/Domits/wiki/AI-Infrastructure)
 * [AI Services](https://github.com/domits1/Domits/wiki/AI-Services)
-* [Data Foundation for AI](https://github.com/domits1/Domits/wiki/Data-foundation-for-AI)
 
 ## 💳  **Finance & Fintech**
 * [Finance and fintech](https://github.com/domits1/Domits/wiki/Finance-and-fintech)
