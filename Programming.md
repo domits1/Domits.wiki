@@ -1,1 +1,1 @@
-Programming
+Programming languages JS/Typescript, NodeJs, Python, React (Native), iOS, Android. 
