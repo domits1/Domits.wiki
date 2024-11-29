@@ -3,7 +3,7 @@
 * **Commercial**
   * [Product backlog, roadmap & vision](https://github.com/domits1/Domits/wiki/Product-Backlog,-Roadmap-and-Vision)
   * [Sprints](https://github.com/domits1/Domits/wiki/Domits-Sprints)
-  * [UX/UI design sprints](https://github.com/domits1/Domits/wiki/UX-UI-Design-Sprints)
+  * [Design sprints](https://github.com/domits1/Domits/wiki/UX-UI-Design-Sprints)
   * [Social proof](https://github.com/domits1/Domits/wiki/Social-Proof-To-Win)
 * **General workflow**
   * [Code conventions](https://github.com/domits1/Domits/wiki/Code-conventions)
