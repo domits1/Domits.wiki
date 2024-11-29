@@ -25,16 +25,20 @@ and APIs.
 
 ## What we can use for more detailed info :
 
-Amazon OpenSearch Service: Enables real-time search, analysis, and
+### Amazon OpenSearch Service
+Enables real-time search, analysis, and
 visualization of log data.
 
-Amazon CloudWatch Synthetics: Allows you to create canaries to monitor
+### Amazon CloudWatch Synthetics
+Allows you to create canaries to monitor
 your endpoints and APIs, ensuring they function correctly.
 
-Amazon CloudWatch ServiceLens: Offers a unified view of your services’
+### Amazon CloudWatch ServiceLens
+Offers a unified view of your services’
 health, combining metrics, logs, and traces.
 
-AWS Config: Provides a detailed view of the configurations of your AWS
+### AWS Config
+Provides a detailed view of the configurations of your AWS
 resources, helping with compliance auditing and security analysis.
 
 _For the testing of API’s you can also use Insomnia or Postman_
