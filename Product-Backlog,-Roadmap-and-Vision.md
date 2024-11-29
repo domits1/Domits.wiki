@@ -1,18 +1,17 @@
-**Product Backlog**
+**[Product Backlog](https://github.com/domits1/Domits/wiki/Github-projects)**
 * _Which UX/UI design and features are required to achieve the next product goal?_
 * Epics, user stories
 * Workflow diagrams
 * Sketches, mock-ups
 * Non-functional requirements (NFRs)
-* https://github.com/domits1/Domits/wiki/Github-projects
 
-**Product Roadmap**
+**[Product Roadmap](https://github.com/domits1/Domits/milestones?direction=asc&sort=title&state=open)**
 * _How will you implement the strategy over the coming 12 months?_
 * Product goals
 * Dates or timeframes
 * Selected coarse-grained features
 * Metrics
-* https://github.com/domits1/Domits/milestones?direction=asc&sort=title&state=open
+
 * _What is the strategic approach to realize the vision and make the product successful?_
 * Needs
 * Market
