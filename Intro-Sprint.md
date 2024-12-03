@@ -2,7 +2,7 @@
 
 **Sprint goal:**
 * Read through [Handbook](https://docs.google.com/document/d/1VxkKQtqS_B9NvDvtcBZ7BUZCSGPUG-PHEkayGi3D6mU/)
-* Understand the [Wiki](https://github.com/domits1/Domits/wiki/) for web/app
+* Understand the [Wiki](https://github.com/domits1/Domits/wiki/) for web/app setup
 * Understand [product backlog, roadmap and vision](https://github.com/domits1/Domits/wiki/Product-Backlog,-Roadmap-and-Vision)
 * Understand the [sprints](https://github.com/domits1/Domits/wiki/Domits-Sprints),  [milestones](https://github.com/domits1/Domits/milestones?direction=asc&sort=title&state=open) and [issues](https://github.com/domits1/Domits/issues)
 * Follow intro courses AWS. [AWS Cloud Practitioner Essentials (4 hours)](https://explore.skillbuilder.aws/learn/course/external/view/elearning/134/aws-cloud-practitioner-essentials)and [AWS Technical Essentials (4 hours)](https://explore.skillbuilder.aws/learn/course/external/view/elearning/1851/aws-technical-essentials?saa=sec&sec=prep)
