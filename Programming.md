@@ -20,12 +20,13 @@ Tech Stack
 9. Tools: Discord, Slack, Asana, Stripe, 
 
 Engineering Departments
-Infrastructure department
-Development department
-UX department
-Security department
-Quality department
-Customer support department
-Incubation engineering department
+* Infrastructure department
+* Development department
+* UX department
+* Security department
+* Quality department
+* Customer support department
+* Incubation engineering department
+
 Information Security and Best Practices
-General idea: Handle company data as if it was your financial information. You shouldn't share it with everyone and, if you share it, you should know why they need it and what they will do with it. 
+* General idea: Handle company data as if it was your financial information. You shouldn't share it with everyone and, if you share it, you should know why they need it and what they will do with it. 
