@@ -4,10 +4,10 @@
 * Read through [Handbook](https://docs.google.com/document/d/1VxkKQtqS_B9NvDvtcBZ7BUZCSGPUG-PHEkayGi3D6mU/)
 * Understand the [Wiki](https://github.com/domits1/Domits/wiki/)
 * Understand [product backlog, roadmap and vision](https://github.com/domits1/Domits/wiki/Product-Backlog,-Roadmap-and-Vision)
-* Understand the [milestones](https://github.com/domits1/Domits/milestones?direction=asc&sort=title&state=open) and [issues](https://github.com/domits1/Domits/issues)
+* Understand the [sprints](https://github.com/domits1/Domits/wiki/Domits-Sprints),  [milestones](https://github.com/domits1/Domits/milestones?direction=asc&sort=title&state=open) and [issues](https://github.com/domits1/Domits/issues)
 * Follow intro courses AWS. [AWS Cloud Practitioner Essentials (4 hours)](https://explore.skillbuilder.aws/learn/course/external/view/elearning/134/aws-cloud-practitioner-essentials)and [AWS Technical Essentials (4 hours)](https://explore.skillbuilder.aws/learn/course/external/view/elearning/1851/aws-technical-essentials?saa=sec&sec=prep)
 * Understand www.domits.com
-* Get access to tooling (AWS, Github, Slack, Figma, ...)
+* Get access to tooling (AWS, Github, Slack, Discord, Figma, ...)
 * Get the code locally
 * Understand the code pipeline
 
@@ -15,27 +15,29 @@ Other subjects to understand:
 * [Domain Driven Design (DDD)](https://en.wikipedia.org/wiki/Domain-driven_design)
 * [AWS Cloud Infrastructure & Architecture Design](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
 * Tech: React (Native), Node,js, Python iOS, Android, Web, [DynamoDB](https://github.com/domits1/Domits/wiki/Database-schema-design)
-* CI/CD Pipeline: Github
+* [DevOps](https://github.com/domits1/Domits/wiki/DevOps)
 * [Cyber Security Testing Red, Blue & Purple Team](https://github.com/domits1/Domits/wiki/Cyber-Security)
 * [Quality Assurance, Automated Testing](https://github.com/domits1/Domits/wiki/Testing-101)
 * DevOps, Cloud management, Infrastructure Automation
 * ML, AI, Python, BI
-* [Sprints](https://github.com/domits1/Domits/wiki/Domits-Sprints), [Backlog](https://github.com/domits1/Domits/wiki/Github-projects), [Test Driven Development](https://github.com/domits1/Domits/wiki/Test%E2%80%90Driven%E2%80%90Development-(WEB))], [Prompt Engineering](https://docs.google.com/presentation/d/1Ms0_FA-Q1vVSAWIoxPAaQUzf6Hj5MTJMBqECK_cUFqM/) 
-* [Product](https://docs.google.com/spreadsheets/d/1-iQWSr2ebHOBEHUywoVlzVZKzWRqgsXeO_jMODXzKcM/): [Search](https://docs.google.com/presentation/d/19fJ6DWoYf4H3wBnC2eg077zcRIwVtojIajsVnFv76Hk/), [Guest Experience](https://docs.google.com/presentation/d/1gUuk6scZyZ0gudSsIvInRL3WKNuFK3Ju6uEg2Rv0CIw/), [Host Experience](https://docs.google.com/presentation/d/1NIZQ7X8giOzk5wkWEvBG1_sGyK3YzuYSIi7yqPX7v-M/), [Messaging](https://docs.google.com/presentation/d/1sK-o0pB0bkBA0qR2RcO6sPkPUsW7pdcKT-_FwWyqgX0/), [Payments](https://docs.google.com/presentation/d/1IaFLAoEEgV9Grk2XiXnovc79oVtgIQq0ZlQztj68qeY/)
+* [Prompt Engineering](https://docs.google.com/presentation/d/1Ms0_FA-Q1vVSAWIoxPAaQUzf6Hj5MTJMBqECK_cUFqM/) 
+* [Product presentations](https://docs.google.com/spreadsheets/d/1-iQWSr2ebHOBEHUywoVlzVZKzWRqgsXeO_jMODXzKcM/): [Search](https://docs.google.com/presentation/d/19fJ6DWoYf4H3wBnC2eg077zcRIwVtojIajsVnFv76Hk/), [Guest Experience](https://docs.google.com/presentation/d/1gUuk6scZyZ0gudSsIvInRL3WKNuFK3Ju6uEg2Rv0CIw/), [Host Experience](https://docs.google.com/presentation/d/1NIZQ7X8giOzk5wkWEvBG1_sGyK3YzuYSIi7yqPX7v-M/), [Messaging](https://docs.google.com/presentation/d/1sK-o0pB0bkBA0qR2RcO6sPkPUsW7pdcKT-_FwWyqgX0/), [Payments](https://docs.google.com/presentation/d/1IaFLAoEEgV9Grk2XiXnovc79oVtgIQq0ZlQztj68qeY/)
 
 **Sprint duration:**
 * 1 week 
 
 **Sprint planning meeting & goal:**
 * First day of the week
-* Introduce sprint goal
-* Determine together which backlog items are included (issues)
+* Introduce sprint goal 
+* Setup web/app. Have right passwords. Clone Repository. Install locally.  (Within 4 hours)
+* First feature (git commit) on acceptance (Within 72 hours)
+* Determine together which backlog items are included in your responsibility (issues)
 * Division of tasks based on issues (Github Projects)
 * Define definition of done
 
 **Sprint review:**
 * Last day of the week
-* Duration review = 60 to 120 minutes
+* Duration review = 30 to 120 minutes
 * All stakeholders present
 * ++ Here we demonstrate what's done, what's not, why and determine future adaptations++
 * ...
@@ -64,8 +66,3 @@ Example: Overview https://github.com/domits1/Domits/milestones?direction=asc&sor
 * SysOps Administrator
 * Fullstack Engineer
 * QA Testing Engineer
-
-
-**Sprint issues backlog**
-* [Web Github projects](https://github.com/orgs/domits1/projects/4)
-* [App Github projects](https://github.com/orgs/domits1/projects/5)
