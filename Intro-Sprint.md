@@ -32,8 +32,8 @@ Other subjects to understand:
 **Sprint planning meeting & goal:**
 * First day of the week
 * Introduce sprint goal 
-* Setup web/app. Have right passwords. Clone Repository. Install locally.  (Within 4 hours)
-* First feature (git commit) on acceptance (Within 72 hours)
+* Setup web/app. Have right passwords. Clone Repository. Install locally.  (Aim within 4 hours)
+* First feature (git commit) on acceptance (AimwWithin 72 hours)
 * Determine together which backlog items are included in your responsibility (issues)
 * Division of tasks based on issues (Github Projects)
 * Define definition of done
