@@ -42,7 +42,7 @@ You can possible get this error after xml or npm changes,the cause is not clear
 
 ### How do you solve the problem?
 
-First `cd ios` and run: `rm -rf Podfile.lock` and `rm -rf Pods`. after you have removed both files run: `pod install` also inside the ios folder
+First execute `export NO_FLIPPER=1` in the domits/app/domits folder the `cd ios` and run: `rm -rf Podfile.lock` and `rm -rf Pods`. after you have removed both files run: `pod install` also inside the ios folder
 
 
 ## AnimatedSensorModule error
