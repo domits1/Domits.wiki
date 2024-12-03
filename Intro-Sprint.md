@@ -20,8 +20,7 @@ Other subjects to understand:
 * [Site Reliability Engineering (SRE)](https://github.com/domits1/Domits/wiki/Site-Reliability-Engineering-(SRE))
 * [Cyber Security Testing Red, Blue & Purple Team](https://github.com/domits1/Domits/wiki/Cyber-Security)
 * [Quality Assurance, Automated Testing](https://github.com/domits1/Domits/wiki/Testing-101)
-* DevOps, Cloud management, Infrastructure Automation
-* ML, AI, Python, BI
+* [Data foundation for AI](https://github.com/domits1/Domits/wiki/Data-foundation-for-AI), [Gen AI](https://github.com/domits1/Domits/wiki/Generative-AI), [ML](https://github.com/domits1/Domits/wiki/Machine-Learning), [AI Infrastructure](https://github.com/domits1/Domits/wiki/AI-Infrastructure), [AI Services](https://github.com/domits1/Domits/wiki/AI-Services)
 * [Prompt Engineering](https://docs.google.com/presentation/d/1Ms0_FA-Q1vVSAWIoxPAaQUzf6Hj5MTJMBqECK_cUFqM/) 
 * [Product presentations](https://docs.google.com/spreadsheets/d/1-iQWSr2ebHOBEHUywoVlzVZKzWRqgsXeO_jMODXzKcM/): [Search](https://docs.google.com/presentation/d/19fJ6DWoYf4H3wBnC2eg077zcRIwVtojIajsVnFv76Hk/), [Guest Experience](https://docs.google.com/presentation/d/1gUuk6scZyZ0gudSsIvInRL3WKNuFK3Ju6uEg2Rv0CIw/), [Host Experience](https://docs.google.com/presentation/d/1NIZQ7X8giOzk5wkWEvBG1_sGyK3YzuYSIi7yqPX7v-M/), [Messaging](https://docs.google.com/presentation/d/1sK-o0pB0bkBA0qR2RcO6sPkPUsW7pdcKT-_FwWyqgX0/), [Payments](https://docs.google.com/presentation/d/1IaFLAoEEgV9Grk2XiXnovc79oVtgIQq0ZlQztj68qeY/)
 
