@@ -4,7 +4,7 @@
 * Fail fast → Learn fast → Improve fast. Failure recovery > Failure avoidance. Fail wall. Who’s fault was it? What did we learn? What will we change?
 
 **Trust > Control**
-* Agile at scale requires trust at scale. That means no politics. It also means No Fear. Fear doesn’t just kill trust, it kills innovation. Because if failure gets punished people won’t dare try new things.vFocus on motivation, community and trust. Rather than structure and control.
+* Agile at scale requires trust at scale. That means no politics. It also means No Fear. Fear doesn’t just kill trust, it kills innovation. Because if failure gets punished people won’t dare try new things. Focus on motivation, community and trust. Rather than structure and control.
 
 **Autonomous team**
 * Autonomy basically means that the teams decides what to build, how to build it, and how to work together while doing it. 
