@@ -13,6 +13,7 @@
 
 Other subjects to understand:
 * [Domain Driven Design (DDD)](https://en.wikipedia.org/wiki/Domain-driven_design)
+* [Agile Scrum](https://github.com/domits1/Domits/wiki/Agile-Scrum)
 * [AWS Cloud Infrastructure & Architecture Design](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
 * [Programming tech stack](https://github.com/domits1/Domits/wiki/Programming)
 * [DevOps](https://github.com/domits1/Domits/wiki/DevOps)
