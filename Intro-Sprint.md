@@ -14,8 +14,10 @@
 Other subjects to understand:
 * [Domain Driven Design (DDD)](https://en.wikipedia.org/wiki/Domain-driven_design)
 * [AWS Cloud Infrastructure & Architecture Design](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
-* Tech: React (Native), Node,js, Python iOS, Android, Web, [DynamoDB](https://github.com/domits1/Domits/wiki/Database-schema-design)
+* [Programming tech stack](https://github.com/domits1/Domits/wiki/Programming)
 * [DevOps](https://github.com/domits1/Domits/wiki/DevOps)
+* [Observability](https://github.com/domits1/Domits/wiki/Observability)
+* [Site Reliability Engineering (SRE)](https://github.com/domits1/Domits/wiki/Site-Reliability-Engineering-(SRE))
 * [Cyber Security Testing Red, Blue & Purple Team](https://github.com/domits1/Domits/wiki/Cyber-Security)
 * [Quality Assurance, Automated Testing](https://github.com/domits1/Domits/wiki/Testing-101)
 * DevOps, Cloud management, Infrastructure Automation
