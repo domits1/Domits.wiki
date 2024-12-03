@@ -19,4 +19,4 @@
 
 **Product Vision**
 * _What's the product's purpose, the positive change it should bring about?_
-* All-in-1 travel app
+* All-in-1 travel app to simplify travel
