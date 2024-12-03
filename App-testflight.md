@@ -60,3 +60,14 @@ but this error basicaly means that you have to clear the build and rebuild in xc
 
 as a last step it might complain about flipper again but for this issue you just run (cd .. out of ios folder) `export NO_FLIPPER=1` then you `cd ios` and finally run `pod install`
  
+
+## React-RCTFabric Problem
+<img width="705" alt="Screenshot 2024-12-03 at 14 42 39" src="https://github.com/user-attachments/assets/7c0c07b7-e0d0-412e-8c56-5e675fed4a19">
+
+### How do you solve the problem?
+First go into the Domits/app/Domits folder and delete the `node_modules` folder. After you have deleted the node_modules run `npm install`, right after run `cd iOS` and run `pod install`. After all the runs go to Xcode and press `product` and clear the build, after the build is cleared you build it again. 
+
+There might be a chance you get the cache loyalty problem but then you can check that also in here (above this problem there should be a cache loyalty problem (See problem above)
+
+as a last step it might complain about flipper again but for this issue you just run (cd .. out of ios folder) `export NO_FLIPPER=1` then you `cd ios` and finally run `pod install`
+ 
