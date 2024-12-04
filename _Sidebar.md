@@ -6,11 +6,11 @@
   * [Design sprints](https://github.com/domits1/Domits/wiki/UX-UI-Design-Sprints)
   * [Social proof](https://github.com/domits1/Domits/wiki/Social-Proof-To-Win)
 * **General workflow**
+  * [Programming](https://github.com/domits1/Domits/wiki/Programming)
   * [AWS Cloud Engineering](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
   * [DevOps](https://github.com/domits1/Domits/wiki/DevOps)
   * [Observability](https://github.com/domits1/Domits/wiki/Observability)
   * [Site Reliability Engineering (SRE)](https://github.com/domits1/Domits/wiki/Site-Reliability-Engineering-(SRE))
-  * [Programming](https://github.com/domits1/Domits/wiki/Programming)
   * [Scripting](https://github.com/domits1/Domits/wiki/Scripting)
   * [Agile Scrum](https://github.com/domits1/Domits/wiki/Agile-Scrum)
   * [Developer Experience (DX)](https://github.com/domits1/Domits/wiki/Developer-Experience-(DX))
