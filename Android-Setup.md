@@ -11,7 +11,7 @@
 
 ### Step 2: Download and Install Android Studio
 1. Download Android Studio from the official website:  
-   [[Download Android Studio Emulator](https://developer.android.com/studio)
+   [Download Android Studio Emulator](https://developer.android.com/studio)
 2. Install Android Studio by following the setup wizard.
 
 
