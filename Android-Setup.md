@@ -118,6 +118,8 @@ Here’s a refined version of **Step 6** with added clarity and structure:
   npx react-native run-android
   ```
 
+---
+
 ### Troubleshooting Common Build Problems
 
 #### 1. **Gradle Issues**
