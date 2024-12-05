@@ -73,6 +73,53 @@
 
 
 
+Here’s a refined version of **Step 6** with added clarity and structure:
+
+---
+
+### Step 6: Open Android Emulator and Run Your App
+
+#### 1. Navigate to the Android Directory
+- Locate and open the folder where your Android project resides:
+
+  ```
+  Domits\App\Domits\Android
+  ```
+
+#### 2. Add a New Virtual Device
+- Open **Android Studio**.
+- Navigate to the **AVD Manager** (Android Virtual Device Manager).
+- Create a new virtual device:
+  - Select a device, such as **Pixel 8 Pro**.
+  - Configure it with your preferred settings.
+  - Finish setup and start the emulator.
+
+#### 3. Start the Metro Bundler
+- Open your terminal.
+- Run the following command to start the Metro Bundler:
+
+  ```bash
+  npx react-native start
+  ```
+
+#### 4. Connect a Physical Android Device (Optional)
+- If you want to use a physical Android device instead of the emulator:
+  1. **Enable Android Debugging** on your phone:
+     - Go to **Settings > Developer Options**.
+     - Toggle on **USB Debugging** (for wired) or **Wireless Debugging** (for wireless).
+  2. **Connect the Device**:
+     - **Wired:** Use a USB cable to connect the device to your computer.
+     - **Wireless:** Follow the steps to pair your device via wireless debugging in Android Studio or your terminal.
+
+#### 5. Run Your React Native App
+- Once your emulator or physical device is ready, run the app with:
+
+  ```bash
+  npx react-native run-android
+  ```
+
+
+
 ### [React Native Setup](https://reactnative.dev/docs/environment-setup)
 This is the official React Native environment setup guide:  
 [React Native Setup](https://reactnative.dev/docs/environment-setup)
