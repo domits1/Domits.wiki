@@ -92,7 +92,7 @@
   - Finish setup and start the emulator.
 
 #### 3. Start the Metro Bundler
-- Open your terminal.
+- Open your terminal in Android Studio.
 - Run the following command to start the Metro Bundler:
 
   ```bash
@@ -121,6 +121,12 @@
 
 #### 1. **Gradle Issues**
 - If you encounter a Gradle error (e.g., `Could not resolve dependency`):
+ First go to:
+
+  ```
+  Domits\App\Domits\
+  ```
+
   - Delete the `node_modules` folder and reinstall:
     ```bash
     rm -rf node_modules
