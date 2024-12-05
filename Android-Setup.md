@@ -72,7 +72,7 @@
 
 
 ### [React Native Setup](https://reactnative.dev/docs/environment-setup)
-Follow the official React Native environment setup guide:  
+This is the official React Native environment setup guide:  
 [React Native Setup](https://reactnative.dev/docs/environment-setup)
 
 
