@@ -77,7 +77,7 @@ Here’s a refined version of **Step 6** with added clarity and structure:
 
 ---
 
-### Step 6: Open Android Emulator and Run Your App
+### Step 7: Open Android Emulator and Run Your App
 
 #### 1. Navigate to the Android Directory
 - Locate and open the folder where your Android project resides:
@@ -118,11 +118,65 @@ Here’s a refined version of **Step 6** with added clarity and structure:
   npx react-native run-android
   ```
 
+### Troubleshooting Common Build Problems
 
+#### 1. **Gradle Issues**
+- If you encounter a Gradle error (e.g., `Could not resolve dependency`):
+  - Delete the `node_modules` folder and reinstall:
+    ```bash
+    rm -rf node_modules
+    npm install
+    ```
+  - Sync Gradle in Android Studio:
+    - Open the **Android** folder in Android Studio.
+    - Go to **File > Sync Project with Gradle Files**.
 
-### [React Native Setup](https://reactnative.dev/docs/environment-setup)
-This is the official React Native environment setup guide:  
+#### 2. **SDK Version Mismatch**
+- Ensure the installed SDK versions match your project requirements:
+  - Check the `build.gradle` file for the `compileSdkVersion` and `targetSdkVersion`.
+  - Ensure those SDK versions are installed in the SDK Manager.
+
+#### 3. **Java Version Issues**
+- If you encounter errors related to Java versions:
+  - Ensure you're using the correct version of Java (OpenJDK 17, as per your tutorial).
+
+#### 4. **ADB Not Found**
+- If ADB (Android Debug Bridge) is missing or not found:
+  - Ensure the **platform-tools** directory is correctly added to your `PATH` environment variable.
+
+#### 5. **Metro Bundler Stuck**
+- If the Metro Bundler freezes or crashes:
+  - Stop the Metro Bundler and clear the cache:
+    ```bash
+    npx react-native start --reset-cache
+    ```
+
+#### 6. **Device Connection Issues**
+- If your device doesn't appear in `adb devices`:
+  - Restart the ADB server:
+    ```bash
+    adb kill-server
+    adb start-server
+    adb devices
+    ```
+
+#### 7. **App Build Fails**
+- Run a clean build:
+  ```bash
+  cd android
+  ./gradlew clean
+  cd ..
+  npx react-native run-android
+  ```
+
+---
+
+### [React Native Setup](https://reactnative.dev/docs/environment-setup) Guide
+Follow the official React Native environment setup guide for more details:  
 [React Native Setup](https://reactnative.dev/docs/environment-setup)
+
+---
+
 
 
 
