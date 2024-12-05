@@ -72,9 +72,6 @@
 3. Verify that `ANDROID_HOME` is listed.
 
 
-
-Here’s a refined version of **Step 6** with added clarity and structure:
-
 ---
 
 ### Step 7: Open Android Emulator and Run Your App
