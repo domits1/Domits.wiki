@@ -4,6 +4,7 @@
 ### Step 1: Install choco
 1. Open **Command Prompt** as an administrator.
 2. Run the following command:
+
    ```cmd
    choco install -y nodejs-lts microsoft-openjdk17
    ```
@@ -55,6 +56,7 @@
    **User Accounts > User Accounts > Change my environment variables**.
 3. Select the **Path** variable and click **Edit**.
 4. Click **New** and add the following path:
+
    ```
    %LOCALAPPDATA%\Android\Sdk\platform-tools
    ```
@@ -64,6 +66,7 @@
 ### Step 6: Verify Environment Variables
 1. Open a new **Command Prompt** window.
 2. Open **PowerShell** and run:
+
    ```powershell
    Get-ChildItem -Path Env:\
    ```
