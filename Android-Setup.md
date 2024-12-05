@@ -67,7 +67,7 @@
    ```powershell
    Get-ChildItem -Path Env:\
    ```
-3. Verify that `ANDROID_HOME` and `platform-tools` are listed.
+3. Verify that `ANDROID_HOME` is listed.
 
 
 
