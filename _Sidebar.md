@@ -36,7 +36,7 @@
 * [App Calendar & prices](https://github.com/domits1/Domits/wiki/App-booking-&-availability)
 * [App Messaging](https://github.com/domits1/Domits/wiki/App-chat)
 * [App Reviews](https://github.com/domits1/Domits/wiki/App-reviews)
-* [App Android Setup](https://github.com/domits1/Domits/wiki/App-reviews)
+* [App Android Setup](https://github.com/domits1/Domits/wiki/Android-Setup)
 
 ## 💻  **Web**
 * [Web Guest experience](https://github.com/domits1/Domits/wiki/Web-guest-experience)
