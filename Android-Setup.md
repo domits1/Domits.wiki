@@ -124,7 +124,7 @@
  First go to:
 
   ```
-  Domits\App\Domits\
+  Domits\App\Domits
   ```
 
   - Delete the `node_modules` folder and reinstall:
@@ -168,9 +168,7 @@
 #### 7. **App Build Fails**
 - Run a clean build:
   ```bash
-  cd android
   ./gradlew clean
-  cd ..
   npx react-native run-android
   ```
 
