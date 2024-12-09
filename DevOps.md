@@ -1,6 +1,6 @@
 DevOps (a portmanteau of "Development" and "Operations") is a collaborative approach that integrates software development (Dev) and IT operations (Ops) to shorten the software development lifecycle while delivering high-quality software continuously. The core idea is to improve collaboration between teams, automate workflows, and enhance efficiency through iterative development, testing, deployment, and monitoring.
 
-[DevOps extensive visual roadmap](https://roadmap.sh/devops).
+[Visual onboarding roadmap DevOps](https://roadmap.sh/devops).
 
 Here are the key aspects of DevOps:
 
