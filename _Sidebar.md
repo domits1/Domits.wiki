@@ -37,6 +37,7 @@
 * [App Reviews](https://github.com/domits1/Domits/wiki/App-reviews)
 * [App Android Setup](https://github.com/domits1/Domits/wiki/Android-Setup)
 * [App iOS/MacOS Setup](https://github.com/domits1/Domits/wiki/iOS-MacOS-Setup)
+* [App iOS xCode issues/Errors](https://github.com/domits1/Domits/wiki/iOS-xCode-Errors)
 
 ## 💻  **Web**
 * [Web Guest experience](https://github.com/domits1/Domits/wiki/Web-guest-experience)
