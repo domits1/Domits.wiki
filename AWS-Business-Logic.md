@@ -1,4 +1,5 @@
 [AWS Cloud Engineering](https://aws.amazon.com/). 
+[Visual roadmap onboarding AWS engineer](https://roadmap.sh/aws).
 * AWS Cloud Infrastructure describes the actual set of components that make up a system, while architecture describes the design of the components and their relationships. In a nutshell, a system is built on an infrastructure that has a particular architecture.
 
 **Most used AWS Cloud Infrastructure products:**
