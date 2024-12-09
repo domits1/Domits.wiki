@@ -1,3 +1,7 @@
+* [Visual roadmap React Native](https://roadmap.sh/react-native)
+* [Visual roadmap iOS](https://roadmap.sh/ios)
+* [Visual roadmap Android](https://roadmap.sh/android)
+
 To get started on the app follow this guide first. We use React Native and not expo!
 
 https://reactnative.dev/docs/set-up-your-environment
