@@ -25,7 +25,6 @@
   * [Disaster recovery](https://github.com/domits1/Domits/wiki/Disaster-Recovery)
 
 ## 📱  **App**
-* [App Resources](https://github.com/domits1/Domits/wiki/App-resources)
 * [App Dev onboarding](https://github.com/domits1/Domits/wiki/App-Dev-Onboarding)
 * [App TestFlight](https://github.com/domits1/Domits/wiki/App-testflight)
 * [App Guest experience](https://github.com/domits1/Domits/wiki/App-guest-experience)
