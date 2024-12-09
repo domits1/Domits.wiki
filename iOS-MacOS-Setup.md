@@ -79,5 +79,6 @@ npx react-native start
 
 ## Step 9: Possible build error
 
-Xcode is quite a fragile environment and contains a lot of issues, most of the issues is documented in the test flight wiki. 
+Xcode is quite a fragile environment and contains a lot of issues/errors, most of the errors are documented in the [xCode error wiki](https://github.com/domits1/Domits/wiki/iOS-xCode-Errors). 
 
+## React native setup: Extra information can be found in the [react-native onboarding](https://reactnative.dev/docs/set-up-your-environment)
