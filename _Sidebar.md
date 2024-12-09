@@ -56,7 +56,7 @@
 * [HTTPS Status Codes](https://github.com/domits1/Domits/wiki/Web-404-Not-Found)
 
 ## 🔍  **Testing**
-* [Testing 101](https://github.com/domits1/Domits/wiki/Testing-101)
+* [Quality Assurance (QA)](https://github.com/domits1/Domits/wiki/Testing-101)
 * [Checklist testing](https://github.com/domits1/Domits/wiki/Checklist-Testing)
 * [AWS testing tools](https://github.com/domits1/Domits/wiki/AWS-testing-tools)
 * [Cypress and Jest](https://github.com/domits1/Domits/wiki/Cypress-(e2e)-%E2%80%90-Jest-(Unit))
