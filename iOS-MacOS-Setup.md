@@ -1,4 +1,4 @@
-# How to Set Up Android Studio and Configure for React Native Development
+# How to Set Up xCode and Configure for React Native Development
 
 ## Step 1: Install Homebrew
 1. Make sure you have Homebrew downloaded on your Mac.
