@@ -121,6 +121,6 @@ npx react-native start
 6. Boot up the device you chose from virtual device.
 
 
-## React native setup: Extra information can be found in the [[react-native onboarding](https://reactnative.dev/docs/set-up-your-environment](https://reactnative.dev/docs/set-up-your-environment?platform=android))
+## React native setup: Extra information can be found in the [react-native onboarding](https://reactnative.dev/docs/set-up-your-environment](https://reactnative.dev/docs/set-up-your-environment?platform=android))
 
 
