@@ -4,17 +4,17 @@
 * [Short Term Rental (STR) Data](https://github.com/domits1/Domits/milestone/52)
 
 **Sprint duration:**
-* 4 November 2024 until 18 November 2024 (2 weeks)
+* x-month-2024 until x-month-2024 (2 weeks)
 
 **Sprint planning meeting & goal:**
-* Monday 4 November
+* Monday x-month-2024
 * Introduce sprint goal
 * Determine together which backlog items are included (issues)
 * Division of tasks based on issues (Github Projects)
 * Define definition of done
 
 **Sprint review:**
-* 18 November 2024
+* x-month-2024
 * Duration review = 60 to 120 minutes
 * All stakeholders present
 * ++ Here we demonstrate what's done, what's not, why and determine future adaptations++
