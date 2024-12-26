@@ -1,7 +1,12 @@
 * [Visual roadmap React Native](https://roadmap.sh/react-native)
 * [Visual roadmap iOS](https://roadmap.sh/ios)
 * [Visual roadmap Android](https://roadmap.sh/android)
-
+-
+* [App Android Setup](https://github.com/domits1/Domits/wiki/Android-Setup)
+* [App iOS/MacOS Setup](https://github.com/domits1/Domits/wiki/iOS-MacOS-Setup)
+* [App Android/MacOS Setup](https://github.com/domits1/Domits/wiki/Android-MacOS-Setup)
+* [App iOS xCode issues/Errors](https://github.com/domits1/Domits/wiki/iOS-xCode-Errors)
+-
 To get started on the app follow this guide first. We use React Native and not expo!
 
 https://reactnative.dev/docs/set-up-your-environment
