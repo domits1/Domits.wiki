@@ -6,17 +6,17 @@
 * [Open API](https://github.com/domits1/Domits/milestone/36)
 
 **Sprint duration:**
-* 7 October 2024 until 21 October 2024 (2 weeks)
+* x-month-2024 until x-month-2024 (2 weeks)
 
 **Sprint planning meeting & goal:**
-* Monday 7 October
+* Monday x-month-2024
 * Introduce sprint goal
 * Determine together which backlog items are included (issues)
 * Division of tasks based on issues (Github Projects)
 * Define definition of done
 
 **Sprint review:**
-* 21 October 2024
+* x-month-2024
 * Duration review = 60 to 120 minutes
 * All stakeholders present
 * ++ Here we demonstrate what's done, what's not, why and determine future adaptations++
