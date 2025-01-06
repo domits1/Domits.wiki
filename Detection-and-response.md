@@ -55,5 +55,45 @@ Amazon Inspector: Automatically assesses the security vulnerabilities of your AW
 ![image](https://github.com/user-attachments/assets/55dab25c-72ea-4eec-bc94-4acb6bf78188)
 
 
+### Domits Website Monitoring System
+The monitoring system for the Domits website is implemented using AWS services to ensure timely detection and notification of any downtime or service interruptions. This system integrates Route 53, CloudWatch, and SNS to provide a automated alert mechanism.
+
+#### How It Works
+Route 53 Health Check:
+Monitors the availability of the website (www.domits.com) by performing periodic HTTP or HTTPS checks.\
+The health check evaluates the website’s status from multiple global regions, ensuring comprehensive coverage and reliability.\
+If the website becomes unreachable (e.g., network issues, server failures), the health check status changes to Unhealthy.
+
+CloudWatch Alarm:\
+Tracks the HealthCheckStatus metric from Route 53.\
+When the status indicates downtime (value = 0), the alarm is triggered.
+
+Amazon SNS (Simple Notification Service):\
+Sends real-time notifications to designated recipients when the CloudWatch alarm is triggered.\
+Notifications are delivered via email and SMS to ensure critical alerts reach the team promptly.\
+
+#### Key Features
+
+Automated Downtime Detection:\
+The system continuously monitors the website without manual intervention.
+
+Immediate Alerts:\
+SNS ensures alerts are promptly delivered to administrators, minimizing response time to resolve issues.
+
+Scalable Design:\
+The solution is built to handle additional endpoints or services if needed in the future.
+
+#### AWS Services Used
+Route 53:\
+Provides health checks to monitor the availability of the website.
+
+CloudWatch:\
+Hosts the alarms that respond to health check metrics, offering detailed monitoring and logging capabilities.
+
+SNS (Simple Notification Service):\
+Sends notifications triggered by CloudWatch alarms to designated recipients.
+
+
+
 
 Main issue: https://github.com/domits1/Domits/issues/1234
