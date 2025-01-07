@@ -7,6 +7,8 @@
 * Social media reviews:
 * Listings: <100
 * Nights booked: <100
+* Assets Under Management (AUM):
+* Revenue Under Management (RUM): 
 
 **People**
 * Engineering talent: <10
