@@ -104,3 +104,58 @@ To prepare:
 
 
 ## ISO 27001
+
+ISO 27001 is an internationally recognized standard for Information Security Management Systems (ISMS). It provides a framework to protect sensitive data systematically and effectively, addressing people, processes, and technology. Achieving ISO 27001 certification demonstrates your organization’s commitment to managing information security risks and complying with legal, regulatory, and contractual requirements.
+
+### ISO 27001 Framework
+ISO 27001 revolves around establishing, implementing, maintaining, and continually improving an Information Security Management System (ISMS). This system consists of policies, procedures, and controls to mitigate risks and safeguard information. The key focus areas include:
+- Confidentiality: Ensuring data is accessible only to authorized individuals.
+- Integrity: Maintaining the accuracy and completeness of data.
+- Availability: Ensuring authorized users can access data when needed.
+- The standard also emphasizes a risk-based approach, requiring organizations to identify and address information security risks.
+
+### the Scope of ISMS
+Identify which parts of your organization will be covered under the ISMS. This can include:
+
+- Business functions: Specific departments or processes.
+- Locations: Physical sites where information is handled.
+- Assets: Systems, databases, or applications involved in data storage and processing.
+- Clearly defining the scope ensures that your security measures are focused on critical areas without unnecessary overhead.
+
+### Risk Assessment
+A risk assessment is central to ISO 27001 compliance. Follow these steps:
+
+- Identify risks: Determine potential threats and vulnerabilities to your information assets (e.g., cyberattacks, insider threats, physical theft).
+- Assess likelihood and impact: Evaluate how likely each risk is to occur and the potential impact.
+- Prioritize risks: Focus on high-priority risks that pose significant threats.
+
+Use the results of the risk assessment to develop a Risk Treatment Plan, detailing how you will mitigate, transfer, avoid, or accept each risk.
+
+### Security Controls -> based on risk assessment
+Annex A of ISO 27001 provides a list of 114 controls that address various aspects of information security, such as:
+
+- Access control: Limiting access to authorized users only.
+- Cryptography: Protecting sensitive data with encryption.
+- Physical security: Securing office spaces, servers, and hardware.
+- Incident management: Developing a plan to respond to security incidents.
+- Supplier relationships: Ensuring third-party vendors follow security practices.
+
+Select and implement controls based on your risk assessment, tailoring them to your organization’s specific needs.
+
+### Training and Awareness
+People are often the weakest link in information security. Conduct regular training and awareness programs to educate employees on:
+
+- Recognizing phishing and other cyber threats.
+- Following secure password practices.
+- Handling sensitive data responsibly.
+- Reporting potential security incidents.
+
+Awareness training helps create a security-conscious culture across your organization.
+
+### Monitor, Measure, and Audit
+ISO 27001 requires ongoing monitoring and measurement to ensure the ISMS is effective. Implement processes to:
+
+- Regularly review and update security controls.
+- Monitor system logs, access controls, and incident reports.
+- Conduct internal audits to identify gaps and ensure compliance with the standard.
+Schedule an external audit by a certification body to achieve official ISO 27001 certification.
