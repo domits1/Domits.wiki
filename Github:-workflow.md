@@ -1,3 +1,5 @@
+![CI_CD](https://github.com/mostpros1/repository/assets/70891159/d03c3891-eb8d-4ed6-9e29-d4c1ead5d627)
+
 ## Git 
 For version control we use git. Here's the 'official' tutorial: https://git-scm.com/docs/gittutorial
 
