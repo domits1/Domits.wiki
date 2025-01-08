@@ -112,7 +112,8 @@ ISO 27001 revolves around establishing, implementing, maintaining, and continual
 - Confidentiality: Ensuring data is accessible only to authorized individuals.
 - Integrity: Maintaining the accuracy and completeness of data.
 - Availability: Ensuring authorized users can access data when needed.
-- The standard also emphasizes a risk-based approach, requiring organizations to identify and address information security risks.
+
+The standard also emphasizes a risk-based approach, requiring organizations to identify and address information security risks.
 
 ### the Scope of ISMS
 Identify which parts of your organization will be covered under the ISMS. This can include:
@@ -120,7 +121,8 @@ Identify which parts of your organization will be covered under the ISMS. This c
 - Business functions: Specific departments or processes.
 - Locations: Physical sites where information is handled.
 - Assets: Systems, databases, or applications involved in data storage and processing.
-- Clearly defining the scope ensures that your security measures are focused on critical areas without unnecessary overhead.
+
+Clearly defining the scope ensures that your security measures are focused on critical areas without unnecessary overhead.
 
 ### Risk Assessment
 A risk assessment is central to ISO 27001 compliance. Follow these steps:
@@ -158,4 +160,8 @@ ISO 27001 requires ongoing monitoring and measurement to ensure the ISMS is effe
 - Regularly review and update security controls.
 - Monitor system logs, access controls, and incident reports.
 - Conduct internal audits to identify gaps and ensure compliance with the standard.
+
 Schedule an external audit by a certification body to achieve official ISO 27001 certification.
+
+###  Continual Improvement
+ISO 27001 emphasizes continuous improvement. Use feedback from audits, risk assessments, and incidents to refine your ISMS. Establish a cycle of regular reviews to adapt to changes in technology, regulations, or your business environment.
