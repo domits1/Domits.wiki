@@ -171,3 +171,86 @@ ISO 27001 emphasizes continuous improvement. Use feedback from audits, risk asse
 The Payment Card Industry Data Security Standard (PCI DSS) is a global standard designed to protect payment card information and ensure secure transactions. If your business processes, stores, or transmits cardholder data, PCI DSS compliance is mandatory. Compliance involves meeting a set of security requirements that safeguard sensitive payment data and build trust with your customers.
 
 ### PCI DSS Framework
+PCI DSS has 12 core requirements that organizations must meet to achieve compliance. These requirements are grouped into six goals, covering all aspects of payment card data security:
+
+- Build and Maintain a Secure Network and Systems\
+1 Install and maintain a firewall configuration: Protect cardholder data by setting up and maintaining firewalls to prevent unauthorized access.\
+2 Do not use vendor-supplied defaults for system passwords and other security parameters: Ensure all devices and software use secure, unique configurations.
+- Protect Cardholder Data\
+3 Protect stored cardholder data: Encrypt or tokenize sensitive data and minimize storage of payment card information.\
+4 Encrypt transmission of cardholder data across open, public networks: Use strong encryption (e.g., TLS 1.2 or higher) to secure data in transit.
+- Maintain a Vulnerability Management Program\
+5 Protect all systems against malware and regularly update antivirus software or programs: Implement antivirus software and keep it updated.\
+6 Develop and maintain secure systems and applications: Regularly patch and update systems to address known vulnerabilities.
+- Implement Strong Access Control Measures\
+7 Restrict access to cardholder data on a need-to-know basis: Only grant access to individuals who require it for their job roles.
+8 Identify and authenticate access to system components: Use strong authentication measures, such as multi-factor authentication (MFA).\
+9 Restrict physical access to cardholder data: Secure areas where sensitive data is stored or processed to prevent unauthorized physical access.
+- Regularly Monitor and Test Networks\
+10 Track and monitor all access to network resources and cardholder data: Implement logging and monitoring to ensure all access is recorded and reviewed.\
+11 Regularly test security systems and processes: Conduct regular vulnerability scans and penetration tests to identify weaknesses.
+- Maintain an Information Security Policy\
+12 Maintain a policy that addresses information security for all personnel: Develop, document, and enforce an information security policy that covers all aspects of your organization.
+
+### PCI DSS Compliance Level
+PCI DSS compliance levels depend on your annual transaction volume:
+
+- Level 1: Over 6 million transactions annually.
+- Level 2: 1–6 million transactions annually.
+- Level 3: 20,000–1 million transactions annually.
+- Level 4: Fewer than 20,000 transactions annually.
+
+Each level has different compliance validation requirements, such as Self-Assessment Questionnaires (SAQs) or on-site audits conducted by Qualified Security Assessors (QSAs). Determine your level to understand the scope of your compliance efforts.
+
+### Cardholder Data Environment (CDE)
+Define the scope of your Cardholder Data Environment (CDE)—the systems and processes that store, process, or transmit cardholder data. This includes:
+
+- Payment gateways.
+- Web servers that handle transactions.
+- Databases storing card information.
+
+To minimize risks, implement network segmentation to isolate the CDE from other parts of your network. This reduces the scope of PCI DSS compliance and simplifies your efforts.
+
+### Security Controls
+To comply with PCI DSS, implement the following key controls:
+
+- Encrypt Cardholder Data: Use strong encryption (e.g., AES-256) to secure card data both at rest and in transit.
+- Mask PANs (Primary Account Numbers): Ensure that full card numbers are visible only to authorized personnel.
+- Install Firewalls: Configure firewalls to protect sensitive systems and prevent unauthorized access.
+- Update and Patch Systems: Regularly update software and firmware to address vulnerabilities.
+- Use Multi-Factor Authentication (MFA): Require MFA for remote access to the CDE.
+
+Additionally, ensure that payment card data is not stored unnecessarily. If storing data is unavoidable, implement tokenization to replace sensitive information with non-sensitive tokens.
+
+### Monitoring and Testing
+PCI DSS emphasizes ongoing monitoring and testing to ensure security:
+
+- Install Logging and Monitoring Tools: Continuously monitor access to cardholder data and network activity.
+- Conduct Regular Vulnerability Scans: Perform quarterly scans and address identified issues promptly.
+- Perform Penetration Testing: Simulate attacks on your systems to identify and fix weaknesses.
+- Maintain Audit Logs: Retain detailed logs of all access to cardholder data for at least a year.
+
+These practices help detect potential threats and ensure a robust defense against breaches.
+
+### Train Your Team
+Educate employees on the importance of protecting payment data. Training should include:
+
+- Recognizing phishing attempts and social engineering attacks.
+- Handling cardholder data securely.
+- Following secure payment processes.
+
+Training promotes a culture of security awareness, reducing human errors that could lead to data breaches.
+
+### Validate Compliance
+To validate PCI DSS compliance, complete the appropriate Self-Assessment Questionnaire (SAQ) or undergo an audit conducted by a Qualified Security Assessor (QSA). Validation requirements depend on your compliance level:
+
+- For Level 1, an annual on-site audit and quarterly vulnerability scans are required.
+- For Levels 2–4, businesses typically complete an SAQ and conduct regular scans.
+
+Submit your compliance validation to your acquiring bank or payment processor.
+
+### Maintain Compliance
+PCI DSS compliance is an ongoing process. Regularly review and update security measures to adapt to evolving threats. Incorporate continuous monitoring and incident response planning to stay proactive in protecting cardholder data. Additionally, renew your compliance validation annually to maintain your certified status.
+
+![image](https://github.com/user-attachments/assets/5e29ee49-55c9-4bd4-a106-1234e79b15e4)
+
