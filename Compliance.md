@@ -165,3 +165,9 @@ Schedule an external audit by a certification body to achieve official ISO 27001
 
 ###  Continual Improvement
 ISO 27001 emphasizes continuous improvement. Use feedback from audits, risk assessments, and incidents to refine your ISMS. Establish a cycle of regular reviews to adapt to changes in technology, regulations, or your business environment.
+
+
+## PCI DSS
+The Payment Card Industry Data Security Standard (PCI DSS) is a global standard designed to protect payment card information and ensure secure transactions. If your business processes, stores, or transmits cardholder data, PCI DSS compliance is mandatory. Compliance involves meeting a set of security requirements that safeguard sensitive payment data and build trust with your customers.
+
+### PCI DSS Framework
