@@ -1,5 +1,5 @@
-* [Web Guest Messaging: AI Assistant main](https://github.com/domits1/Domits/issues/443)
-* [Presentation Web Guest Messaging: AI Travel Assistant](https://docs.google.com/presentation/d/1wzmVfp6vzGBkio572tQSVY1A79F7Ii-g5jgNHLFtH1U)
+* [Web Guest Messaging: AI Agent main](https://github.com/domits1/Domits/issues/443)
+* [Presentation Web Guest Messaging: AI Travel Agent](https://docs.google.com/presentation/d/1wzmVfp6vzGBkio572tQSVY1A79F7Ii-g5jgNHLFtH1U)
 
 # Domits LLM-Gestuurde Chatbot - Technische Documentatie
 
