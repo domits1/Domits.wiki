@@ -1,2 +1,0 @@
-* [Web Host Messaging: AI Assistant for Property Managers](https://github.com/domits1/Domits/issues/493)
-* [Presentation Web Host Messaging: AI Assistant for Property Managers](https://docs.google.com/presentation/d/1vymUqk3UxNDHs0L_GrgGwb1GWzRdgjwRYGWJtMXU7ZM/)
