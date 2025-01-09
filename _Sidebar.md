@@ -37,9 +37,9 @@
 
 ## 💻  **Web**
 * [Web Guest experience](https://github.com/domits1/Domits/wiki/Web-guest-experience)
-* [Web Guest AI Assistant](https://github.com/domits1/Domits/wiki/AI-travel-assistant-and-customer-support)
+* [Web Guest AI Assistant](https://github.com/domits1/Domits/wiki/AI-travel-Agent-and-customer-support)
 * [Web Host experience](https://github.com/domits1/Domits/wiki/Web-host-experience)
-* [Web Host AI Assistant](https://github.com/domits1/Domits/wiki/AI-Assistant-for-property-managers)
+* [Web Host AI Assistant](https://github.com/domits1/Domits/wiki/AI-Agent-for-property-managers)
 * [Web Customer IAM (CIAM)](https://github.com/domits1/Domits/wiki/Web-user-profile-management)
 * [Web Search](https://github.com/domits1/Domits/wiki/Web-Search)
 * [Web Payments](https://github.com/domits1/Domits/wiki/Web-payments)
