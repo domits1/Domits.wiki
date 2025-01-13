@@ -1,7 +1,7 @@
 **Social proof Domits**
 -----
 **Company**
-* North Star Metric (NSM) is the number on which your entire company focuses to achieve long-term growth. Nights booked combines the value for the host and the guest. Nights booked: <100
+* Nights booked: <100. North Star Metric (NSM) is the number on which your entire company focuses to achieve long-term growth. Nights booked combines the value for the host and the guest. 
 * Listings: <100
 * Own reviews guests/hosts:
 * [Trustpilot reviews](https://nl.trustpilot.com/review/domits.com)
