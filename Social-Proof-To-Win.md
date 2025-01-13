@@ -11,7 +11,7 @@
 * Revenue Under Management (RUM): 
 
 **People**
-* Engineering talent: <10
+* Engineering talent: <20
 * Growth talent: <10
 * Talent pools dev/data/sec: <100
 * Talent pools growth/rev/ops: <100
@@ -27,6 +27,7 @@
 * App Store reviews:
 * Google Play reviews:
 * Other product reviews:
+* [Github stars: 5](https://github.com/domits1/Domits/stargazers)
 
 **Host experience**
 * Daily interactions: <10
