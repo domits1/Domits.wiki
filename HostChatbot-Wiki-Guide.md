@@ -54,11 +54,19 @@ Custom hooks to modularize logic:
   {
     "OwnerId": "USER_ID"
   }
+
+
 Fetch All Accommodations
+
 URL: https://cbh7zhdwt9.execute-api.eu-north-1.amazonaws.com/default/General-Messaging-AiAssistent-Production-Read-AllAccomodations
+
 Method: POST
+
+
 Fetch FAQ
+
 URL: https://lsenj0sq47.execute-api.eu-north-1.amazonaws.com/default/General-Help-Production-Read-Faqlist
+
 Method: GET
 
 
