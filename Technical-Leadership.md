@@ -24,6 +24,23 @@ Suggestions for following roles.
 
 ---
 Dev talent pool
+* Mortada - SysAdmin, Host Experience, Revenue management
+* Bekir - SysAdmin, Host Experience,Marketplace, Open API
+* Marijn - Host Experience, Reporting, BI
+* Yusuf - Guest Experience, Booking Engine, Guest Dashboard
+* Etka - Reservations, Check-in, Front Office, Housekeeping
+* Muhammed - Reservations, Check-in, Front Office, Housekeeping
+* Kacper - Search, filters, QA
+* Sem - Calendar, Rate management, Dynamic pricing
+* Jansen - Messaging
+* Ryan - Reviews, Support 
+* Randy - Channel management
+* Sebastiaan - Compliance, Security
+* Stephanie - App
+* Sander - App backend
+* ? - AI Agents
+
+Dev talent pool
 * Chant - SysAdmin and Dev Host Experience
 * Santosh - Dev Guest Experience
 * Tim H. - Product Owner Guest/Host Experience
