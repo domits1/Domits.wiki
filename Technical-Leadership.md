@@ -23,39 +23,37 @@ Suggestions for following roles.
 * - QA Testing Engineer
 
 ---
-Dev talent pool
-* Mortada - SysAdmin, Host Experience, Revenue management
-* Bekir - SysAdmin, Host Experience,Marketplace, Open API
+Dev talent pool from 02/2025
+* Tim H. - UX/UI Design, Product Owner Guest/Host Experience
+* Mortada - Technical vision, Team alignment, SysAdmin, Host Experience, Revenue management
+* Bekir - Technical vision, Team alignment, SysAdmin, Host Experience,Marketplace, Open API
 * Marijn - Host Experience, Reporting, BI
 * Yusuf - Guest Experience, Booking Engine, Guest Dashboard
 * Etka - Reservations, Check-in, Front Office, Housekeeping
 * Muhammed - Reservations, Check-in, Front Office, Housekeeping
 * Kacper - Search, filters, QA
 * Sem - Calendar, Rate management, Dynamic pricing
-* Jansen - Messaging
+* Jansen - Messaging, Notifications, Unified inbox, Support & AI
+* Alessander - Messaging, Notifications, Unified inbox, Support & AI
 * Ryan - Reviews, Support 
 * Randy - Channel management
-* Sebastiaan - Compliance, Security
+* Sebastiaan - Regulatory Compliance, Security
 * Stephanie - App
 * Sander - App backend
 * ? - AI Agents
 * ? - Fintech
 
-Dev talent pool
+Dev talent pool support
 * Chant - SysAdmin and Dev Host Experience
 * Santosh - Dev Guest Experience
-* Tim H. - Product Owner Guest/Host Experience
 * Justin - Dev Channel Management for Distribution Host Experience
 * Nick Ryan - Dev AI Travel Assistant Guest Experience
 * Fejsal - Dev AI Assistant Host Experience
 * Sam - QA Testing Dev Guest/Host Experience
-* Alessander - QA Testing Dev Guest/Host Experience
 * Roozbeh - Dev Revenues Host Experience
 * Robin - Dev Cyber security
 * Mohamed D. - Dev Regulatory Compliance Host Experience
-
-Previous Dev Support pool
-Jiaming, Hamza, Muhammed C., Sebastiaan, Chahid
+* Jiaming, Hamza, Chahid
 
 ---
 
