@@ -41,7 +41,7 @@ Dev talent pool from 02/2025
 * Stephanie - App
 * Sander - App backend
 * ? - AI Agents
-* ? - Fintech
+* ? - Finance & Fintech
 
 Dev talent pool support
 * Chant - SysAdmin and Dev Host Experience
