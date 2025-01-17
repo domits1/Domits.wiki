@@ -37,7 +37,7 @@ Dev talent pool from 02/2025
 * Alessander - Messaging, Notifications, Unified inbox, Support & AI
 * Ryan - Reviews, Support 
 * Randy - Channel management
-* Sebastiaan - Regulatory Compliance, Security
+* Sebastiaan - Regulatory Compliance, Security, Identity
 * Stephanie - App
 * Sander - App backend
 * ? - AI Agents
