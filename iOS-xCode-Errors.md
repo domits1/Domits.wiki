@@ -53,4 +53,10 @@ First go into the Domits/app/Domits folder and delete the `node_modules` folder.
 There might be a chance you get the cache loyalty problem but then you can check that also in here (above this problem there should be a cache loyalty problem (See problem above)
 
 as a last step it might complain about flipper again but for this issue you just run (cd .. out of ios folder) `export NO_FLIPPER=1` then you `cd ios` and finally run `pod install`
+
+## MsghandlingError PIF Problem
+<img width="468" alt="image" src="https://github.com/user-attachments/assets/79b95693-8fe8-4eab-9472-aff5051ae8d3" />
+
+### How do you solve the problem?
+If you encounter this problem you just simply close Xcode through force quit, restart it, then go to product clean the build and build it again.
  
