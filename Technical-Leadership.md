@@ -35,7 +35,7 @@ Dev talent pool from 02/2025
 * Sem - Calendar, Rate management, Dynamic pricing
 * Jansen - Messaging, Notifications, Unified inbox, Support & AI
 * Alessander - Messaging, Notifications, Unified inbox, Support & AI
-* Ryan - Reviews, Support 
+* Ryan - Reviews, Support, Sustainabilty
 * Randy - Channel management
 * Sebastiaan - Security, Identity, Compliance
 * Stephanie - App
