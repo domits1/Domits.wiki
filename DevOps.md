@@ -1,6 +1,12 @@
 DevOps (a portmanteau of "Development" and "Operations") is a collaborative approach that integrates software development (Dev) and IT operations (Ops) to shorten the software development lifecycle while delivering high-quality software continuously. The core idea is to improve collaboration between teams, automate workflows, and enhance efficiency through iterative development, testing, deployment, and monitoring.
 
-[Visual onboarding roadmap DevOps](https://roadmap.sh/devops).
+* [Visual onboarding roadmap DevOps](https://roadmap.sh/devops).
+* **CI/CD Pipeline Github**
+* [What is CI/CD pipeline?](https://github.com/resources/articles/devops/ci-cd)
+* [How to build a CI/CD pipeline with GitHub Actions in four simple steps](https://github.blog/enterprise-software/ci-cd/build-ci-cd-pipeline-github-actions-four-steps/)
+* [Github Basics](https://github.com/domits1/Domits/wiki/Github-basics)
+* [Github Workflow](https://github.com/domits1/Domits/wiki/Github:-workflow)
+* [Handling Pull Requests & Checking the build at AWS Amplify](https://github.com/domits1/Domits/wiki/Handling-Pull-Requests-&-Checking-the-Website-Build-at-AWS-Amplify)
 
 Here are the key aspects of DevOps:
 
@@ -33,9 +39,3 @@ Here are the key aspects of DevOps:
 * Scalability: Automated infrastructure scaling handles traffic spikes with ease.
 * Resilience: Early issue detection and self-healing systems improve system reliability.
 ---
-* **CI/CD Pipeline Github**
-* [What is CI/CD pipeline?](https://github.com/resources/articles/devops/ci-cd)
-* [How to build a CI/CD pipeline with GitHub Actions in four simple steps](https://github.blog/enterprise-software/ci-cd/build-ci-cd-pipeline-github-actions-four-steps/)
-* [Github Basics](https://github.com/domits1/Domits/wiki/Github-basics)
-* [Github Workflow](https://github.com/domits1/Domits/wiki/Github:-workflow)
-* [Handling Pull Requests & Checking the build at AWS Amplify](https://github.com/domits1/Domits/wiki/Handling-Pull-Requests-&-Checking-the-Website-Build-at-AWS-Amplify)
