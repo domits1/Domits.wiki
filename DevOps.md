@@ -8,6 +8,8 @@ DevOps (a portmanteau of "Development" and "Operations") is a collaborative appr
 * [Github Workflow](https://github.com/domits1/Domits/wiki/Github:-workflow)
 * [Handling Pull Requests & Checking the build at AWS Amplify](https://github.com/domits1/Domits/wiki/Handling-Pull-Requests-&-Checking-the-Website-Build-at-AWS-Amplify)
 
+![CI_CD](https://github.com/mostpros1/repository/assets/70891159/d03c3891-eb8d-4ed6-9e29-d4c1ead5d627)
+
 Here are the key aspects of DevOps:
 
 1. Key Practices in DevOps
