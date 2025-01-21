@@ -19,7 +19,6 @@
   * [Database schema design](https://github.com/domits1/Domits/wiki/Database-schema-design)
   * [Daily summaries](https://github.com/domits1/Domits/wiki/Guide-for-Writing-Daily-Activity-Summaries)
   * [Technical leadership](https://github.com/domits1/Domits/wiki/Technical-Leadership)
-  * [APIs](https://github.com/domits1/Domits/wiki/APIs)
   * [FAQ](https://github.com/domits1/Domits/wiki/Frequently-Asked-Questions-(FAQ))
   * [Debugging](https://github.com/domits1/Domits/wiki/Debugging)
   * [Disaster recovery](https://github.com/domits1/Domits/wiki/Disaster-Recovery)
@@ -57,7 +56,8 @@
   * [Web Customer IAM (CIAM)](https://github.com/domits1/Domits/wiki/Web-user-profile-management)
   * [Web Payments](https://github.com/domits1/Domits/wiki/Web-payments)
   * Web Marketplace for integrations
-  * Web Open API
+  * [Web Open APIs](https://github.com/domits1/Domits/wiki/APIs)
+
   * [HTTPS Status Codes](https://github.com/domits1/Domits/wiki/Web-404-Not-Found)
   * [Web Admin panel](https://github.com/domits1/Domits/wiki/Web-admin-panel)
 * **Web Guest experience**
