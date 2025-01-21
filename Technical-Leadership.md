@@ -40,7 +40,7 @@ Dev talent pool from 02/2025
 * Sebastiaan - Security, Identity, Compliance
 * Stephanie - App
 * Sander - App backend
-* ? - AI Agents
+* Hamza H. - AI Agents
 * ? - Finance & Fintech
 
 Dev talent pool support
