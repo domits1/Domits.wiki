@@ -34,11 +34,11 @@
 * **App Guest Experience**
   * [App Guest experience](https://github.com/domits1/Domits/wiki/App-guest-experience)
   * [App Booking engine](https://github.com/domits1/Domits/wiki/App-Search)
+  * App Check-in experience
   * App Guest AI agent
 * **App Host Operations**
   * [App Host experience](https://github.com/domits1/Domits/wiki/App-host-experience)
   * [App Availability calendar](https://github.com/domits1/Domits/wiki/App-booking-&-availability)
-  * [App Messaging](https://github.com/domits1/Domits/wiki/App-chat)
   * App Reservations
   * App Rate management (Pricing)
   * App Housekeeping
@@ -47,6 +47,7 @@
   * App Reporting
   * App Revenue management
   * App Channel management
+  * App Finance
   * App Business intelligence
   * App Host AI agent
 
@@ -54,22 +55,32 @@
 * **Web General**
   * [Web Customer IAM (CIAM)](https://github.com/domits1/Domits/wiki/Web-user-profile-management)
   * [Web Payments](https://github.com/domits1/Domits/wiki/Web-payments)
+  * Web Marketplace for integrations
+  * Web Open API
   * [HTTPS Status Codes](https://github.com/domits1/Domits/wiki/Web-404-Not-Found)
   * [Web Admin panel](https://github.com/domits1/Domits/wiki/Web-admin-panel)
 * **Web Guest experience**
   * [Web Guest experience](https://github.com/domits1/Domits/wiki/Web-guest-experience)
   * [Web Booking engine](https://github.com/domits1/Domits/wiki/Web-Search)
+  * Web Check-in experience
   * [Web Guest AI Agent](https://github.com/domits1/Domits/wiki/AI-travel-Agent-and-customer-support)
 * **Web Host Operations**
   * [Web Host experience](https://github.com/domits1/Domits/wiki/Web-host-experience)
-  * [Web Host AI Agent](https://github.com/domits1/Domits/wiki/AI-Agent-for-property-managers)
-  * [Web Calendar & prices](https://github.com/domits1/Domits/wiki/Web-booking-&-availability)
+  * [Web Availability Calendar](https://github.com/domits1/Domits/wiki/Web-booking-&-availability)
+  * Web Reservations
   * [Web Messaging](https://github.com/domits1/Domits/wiki/Web-chat)
-  * [Web Revenue](https://github.com/domits1/Domits/wiki/Web-revenue-management)
-  * [Web Finance](https://github.com/domits1/Domits/wiki/Web-reporting-and-accounting-automation)
+  * Web Rate management (pricing)
+  * Web Housekeeping
+  * Web Front office
   * [Web Reviews](https://github.com/domits1/Domits/wiki/Web-reviews)
+  * Web Reporting
+  * [Web Revenue](https://github.com/domits1/Domits/wiki/Web-revenue-management)
   * [Web Channel management](https://github.com/domits1/Domits/wiki/Research-Document-for-channel-management)
+  * [Web Finance](https://github.com/domits1/Domits/wiki/Web-reporting-and-accounting-automation)
+  * Web Business intelligence
   * [Web Help](https://github.com/domits1/Domits/wiki/Web-help)
+  * [Web Host AI Agent](https://github.com/domits1/Domits/wiki/AI-Agent-for-property-managers)
+
 
 ## 🔍  **Testing**
 * [Quality Assurance (QA)](https://github.com/domits1/Domits/wiki/Testing-101)
