@@ -57,7 +57,6 @@
   * [Web Payments](https://github.com/domits1/Domits/wiki/Web-payments)
   * Web Marketplace for integrations
   * [Web Open APIs](https://github.com/domits1/Domits/wiki/APIs)
-
   * [HTTPS Status Codes](https://github.com/domits1/Domits/wiki/Web-404-Not-Found)
   * [Web Admin panel](https://github.com/domits1/Domits/wiki/Web-admin-panel)
 * **Web Guest experience**
