@@ -24,23 +24,23 @@ Suggestions for following roles.
 
 ---
 Dev talent pool from 02/2025
-* Tim H. - UX/UI Design, Product Owner Guest/Host Experience
-* Mortada - Technical vision, Team alignment, SysAdmin, Host Experience, Revenue management
-* Bekir - Technical vision, Team alignment, SysAdmin, Host Experience,Marketplace, Open API
-* Marijn - Host Experience, Reporting, BI
-* Yusuf - Guest Experience, Booking Engine, Guest Dashboard
-* Etka - Reservations, Check-in, Front Office, Housekeeping
-* Muhammed - Reservations, Check-in, Front Office, Housekeeping
-* Kacper - Search, filters, QA
-* Sem - Calendar, Rate management, Dynamic pricing
-* Jansen - Messaging, Notifications, Unified inbox, Support & AI
-* Alessander - Messaging, Notifications, Unified inbox, Support & AI
-* Ryan - Reviews, Support, Sustainabilty
-* Randy - Channel management
-* Sebastiaan - Security, Identity, Compliance
-* Stephanie - App
-* Sander - App backend
-* Hamza H. - AI Agents
+* Tim H. - Blue. UX/UI Design, Product Owner Guest/Host Experience
+* Mortada - Blue. Technical vision, Team alignment, SysAdmin, Host Experience, Revenue management
+* Bekir - Red. Technical vision, Team alignment, SysAdmin, Host Experience,Marketplace, Open API
+* Marijn - Blue. Host Experience, Reporting, BI
+* Yusuf - Red. Guest Experience, Booking Engine, Guest Dashboard
+* Etka - Red. Reservations, Check-in, Front Office, Housekeeping
+* Muhammed - Red. Reservations, Check-in, Front Office, Housekeeping
+* Kacper - Blue. Search, filters, QA
+* Sem - Red. Calendar, Rate management, Dynamic pricing
+* Jansen - Blue. Messaging, Notifications, Unified inbox, Support & AI
+* Alessander - Red. Messaging, Notifications, Unified inbox, Support & AI
+* Ryan - Blue. Reviews, Support, Sustainabilty
+* Randy - Blue. Channel management
+* Sebastiaan - Blue. Security, Identity, Compliance
+* Stephanie - Red. App
+* Sander - Red. App backend
+* Hamza H. - Blue. AI Agents
 * ? - Finance & Fintech
 
 Dev talent pool support
