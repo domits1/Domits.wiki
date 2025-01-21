@@ -49,6 +49,7 @@
   * App Channel management
   * App Finance
   * App Business intelligence
+  * App Compliance
   * App Host AI agent
 
 ## 💻  **Web**
@@ -78,9 +79,9 @@
   * [Web Channel management](https://github.com/domits1/Domits/wiki/Research-Document-for-channel-management)
   * [Web Finance](https://github.com/domits1/Domits/wiki/Web-reporting-and-accounting-automation)
   * Web Business intelligence
+  * Web Compliance
   * [Web Help](https://github.com/domits1/Domits/wiki/Web-help)
   * [Web Host AI Agent](https://github.com/domits1/Domits/wiki/AI-Agent-for-property-managers)
-
 
 ## 🔍  **Testing**
 * [Quality Assurance (QA)](https://github.com/domits1/Domits/wiki/Testing-101)
