@@ -26,7 +26,7 @@
 ## 📱  **App**
 * **App General**
   * [App Dev onboarding](https://github.com/domits1/Domits/wiki/App-Dev-Onboarding)
-  * [App Customer IAM (CIAM)](https://github.com/domits1/Domits/wiki/App-user-profile-management)
+  * [App Authentication](https://github.com/domits1/Domits/wiki/App-user-profile-management)
   * [App Payments](https://github.com/domits1/Domits/wiki/App-payments)
   * App Marketplace for integrations
   * App Open API
@@ -53,7 +53,7 @@
 
 ## 💻  **Web**
 * **Web General**
-  * [Web Customer IAM (CIAM)](https://github.com/domits1/Domits/wiki/Web-user-profile-management)
+  * [Web Authentication](https://github.com/domits1/Domits/wiki/Web-user-profile-management)
   * [Web Payments](https://github.com/domits1/Domits/wiki/Web-payments)
   * Web Marketplace for integrations
   * [Web Open APIs](https://github.com/domits1/Domits/wiki/APIs)
