@@ -18,9 +18,9 @@
 * People reviews: 
 
 **Product**
-* Total hours in product: <10.000h
-* Daily hours in product: 100h
-* Daily hours in product marketing: 20h
+* Total hours in product: <20.000h
+* Daily hours in product: 200h
+* Daily hours in product marketing: 40h
 * Daily web visitors: <100
 * App downloads: 
 * App users: 
