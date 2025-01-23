@@ -38,7 +38,7 @@
 * **App Host Operations**
   * [App Host experience](https://github.com/domits1/Domits/wiki/App-host-experience)
   * [App Availability calendar](https://github.com/domits1/Domits/wiki/App-booking-&-availability)
-  * App Reservations
+  * App Bookings (Reservations)
   * App Rate management (Pricing)
   * App Housekeeping
   * [App Reviews](https://github.com/domits1/Domits/wiki/App-reviews)
@@ -67,7 +67,7 @@
 * **Web Host Operations**
   * [Web Host experience](https://github.com/domits1/Domits/wiki/Web-host-experience)
   * [Web Availability Calendar](https://github.com/domits1/Domits/wiki/Web-booking-&-availability)
-  * Web Reservations
+  * Web Bookings (Reservations)
   * [Web Messaging](https://github.com/domits1/Domits/wiki/Web-chat)
   * Web Rate management (pricing)
   * Web Housekeeping
