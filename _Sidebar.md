@@ -39,6 +39,7 @@
   * [App Host experience](https://github.com/domits1/Domits/wiki/App-host-experience)
   * [App Availability calendar](https://github.com/domits1/Domits/wiki/App-booking-&-availability)
   * App Bookings (Reservations)
+  * App Messaging
   * App Rate management (Pricing)
   * App Housekeeping
   * [App Reviews](https://github.com/domits1/Domits/wiki/App-reviews)
