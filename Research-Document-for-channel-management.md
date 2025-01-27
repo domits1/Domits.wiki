@@ -1,5 +1,8 @@
 [Milestone Channel Management for Distribution](https://github.com/domits1/Domits/milestone/39)
 
+[Channel Management Presentation](https://github.com/domits1/Domits/issues/699)
+
+[Channel Management Requirement Checklist](https://github.com/domits1/Domits/issues/1226)
 
 Definition Channel Management
 -	Channel manager is a software tool
