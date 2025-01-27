@@ -35,9 +35,12 @@ How we will implement this step-by-step
 -	Channel management integration with other booking and rental websites/services
 
 Other things to keep in mind...
--	iCal doesn’t provide real-time sync as an API
--	Considering between paying percentage (pay as long as you have customers) or flat fee (fixed amount) (based on size of business)
--       
+-	iCal Limitations: iCal doesn’t provide real-time sync as an API, which means there could be delays in data updates between platforms. This introduces the risk of discrepancies in availability or bookings, especially during high-traffic periods.
+- Cost Models: When considering cost models, whether to pay a percentage (pay as long as you have customers) or a flat fee (fixed amount), it's important to weigh the size of the business and its growth potential. Choosing the wrong model could lead to overspending or resource constraints.
+- Data Synchronization Risks: Synchronizing booking data across channels without errors is critical but can be disrupted by network instability, duplication issues, or system failures. Weak error handling or missing encryption can lead to vulnerabilities or data breaches.
+- API Integration Risks: Integrating multiple APIs can introduce compatibility issues, protocol mismatches, or security loopholes. Poor handling of these integrations might result in data loss, inefficiencies, or even downtime.
+- Scalability Challenges: As Domits grows, increasing user and data loads might strain the system. Failing to scale effectively could result in performance bottlenecks, reduced customer satisfaction, and reputational damage.
+- System Performance Risks: Slow loading times, server crashes, or delays can impact the user experience significantly. Not addressing these risks proactively could lead to frustrated users and lost business opportunities.
 
 Issue #587: Sync calendars via iCal
 -	Synchronising calendars of various platforms with each other via iCal (free of charge)
