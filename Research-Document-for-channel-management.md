@@ -12,7 +12,7 @@ Channel Management components
 -	Sync reservations, pricing messages, revenues, reporting, reviews
 
 Current Channel Management
--	Syncing calendars for availability via iCal (WIP)
+-	Semi-Synchronised calendars for availability via iCal through url links
 -	(iCal is a file format (.ics) used for sharing calendar information between systems)
 
 Future Channel Management
@@ -37,6 +37,7 @@ How we will implement this step-by-step
 Other things to keep in mind...
 -	iCal doesn’t provide real-time sync as an API
 -	Considering between paying percentage (pay as long as you have customers) or flat fee (fixed amount) (based on size of business)
+-       
 
 Issue #587: Sync calendars via iCal
 -	Synchronising calendars of various platforms with each other via iCal (free of charge)
