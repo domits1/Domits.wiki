@@ -1,30 +1,5 @@
+# Overview
 
-Table of Contents
-[Overview](https://github.com/domits1/Domits/wiki/_new#overview)
-
-[Features](https://github.com/domits1/Domits/wiki/_new#features)
-
-[Accommodation Management](https://github.com/domits1/Domits/wiki/_new#1-accommodation-management)
-
-[FAQ Support](https://github.com/domits1/Domits/wiki/_new#2-faq-support)
-
-[Voice Functionality](https://github.com/domits1/Domits/wiki/_new#3-voice-functionality)
-
-[PDF Upload](https://github.com/domits1/Domits/wiki/_new#4-pdf-upload)
-
-[Chat History](https://github.com/domits1/Domits/wiki/_new#5-chat-history)
-
-[Hooks Used](https://github.com/domits1/Domits/wiki/_new#hooks-used)
-
-[APIs and Endpoints](https://github.com/domits1/Domits/wiki/_new#apis-and-endpoints)
-
-[Known Issues and Solutions](https://github.com/domits1/Domits/wiki/_new#known-issues-and-solutions)
-
-[Future Improvements](https://github.com/domits1/Domits/wiki/_new#future-improvements)
-
-
-
-Overview
 The HostChatbot is designed to assist hosts on the Domits platform. It enables seamless interaction through an intuitive chat interface. The chatbot supports text-based and voice-based interactions, allowing users to:
 
 Retrieve and manage accommodation data.
