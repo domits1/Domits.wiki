@@ -60,3 +60,13 @@ as a last step it might complain about flipper again but for this issue you just
 ### How do you solve the problem?
 If you encounter this problem you just simply close Xcode through force quit, restart it, then go to product clean the build and build it again.
  
+## react-native-maps problem
+<img width="590" alt="Screenshot 2025-01-29 at 11 12 54" src="https://github.com/user-attachments/assets/c212e52b-7b3e-4116-8581-016bfc05d16c" />
+
+### How do you solve the problem?
+step 1: go to the cd domits/app/domits
+step 2: remove the node modules folder: `rm -rf node_modules package-lock.json` if this doesn't work then remove the folder manually from the directories.
+step 3: `npm install` in the terminal 
+step 4: `cd ios` -> `rm -rf Pods Podfile.lock` -> `pod install`
+step 5: xcode might give the MsghandlingError PIF Problem (follow the instruction above at MsghandlingError PIF Problem)
+step 6: 
