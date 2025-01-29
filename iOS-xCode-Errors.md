@@ -69,4 +69,6 @@ step 2: remove the node modules folder: `rm -rf node_modules package-lock.json` 
 step 3: `npm install` in the terminal 
 step 4: `cd ios` -> `rm -rf Pods Podfile.lock` -> `pod install`
 step 5: xcode might give the MsghandlingError PIF Problem (follow the instruction above at MsghandlingError PIF Problem)
-step 6: 
+step 6: the last error xcode might be able to give is kcpplibver if this occurs proceed to step 7 else your done.
+step 7: `cd ios` -> `export NO_FLIPPER=1` -> `pod install`
+
