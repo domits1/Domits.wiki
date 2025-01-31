@@ -33,15 +33,15 @@ Dev talent pool from 02/2025
 * Muhammed - Red. Reservations, Check-in, Front Office, Housekeeping
 * Kacper - Blue. Search, filters, QA
 * Sem - Red. Calendar, Rate management, Dynamic pricing
-* Jansen - Blue. Messaging, Notifications, Unified inbox, Support & AI
+* Sander - Red. App, Android, Messaging, Notifications, Unified inbox, Support & AI
 * Alessander - Red. Messaging, Notifications, Unified inbox, Support & AI
 * Ryan - Blue. Reviews, Support, Sustainabilty
 * Randy - Blue. Channel management
 * Sebastiaan - Blue. Security, Identity, Compliance
-* Stephanie - Red. App
-* Sander - Red. App backend
+* Stephanie - Red. App, iOS
 * Hamza H. - Blue. AI Agents
-* ? - Finance & Fintech
+* Maria - Blue. QA testing, Cypress, Pages, Features
+* Damian Eiking - Red. Payments, Finance, Fintech & AI
 
 Dev talent pool support
 * Chant - SysAdmin and Dev Host Experience
