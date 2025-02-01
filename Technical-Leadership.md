@@ -24,6 +24,7 @@ Suggestions for following roles.
 
 ---
 Dev talent pool from 02/2025
+-
 Team Red
 * Bekir - Red. Technical vision, Team alignment, SysAdmin, Host Experience,Marketplace, Open API
 * Yusuf - Red. Guest Experience, Booking Engine, Guest Dashboard
@@ -34,7 +35,7 @@ Team Red
 * Alessander - Red. Messaging, Notifications, Unified inbox, Support & AI
 * Stephanie - Red. App, iOS
 * Damian Eiking - Red. Payments, Finance, Fintech & AI
-
+-
 Team Blue
 * Tim H. - Blue. UX/UI Design, Product Owner Guest/Host Experience
 * Mortada - Blue. Technical vision, Team alignment, SysAdmin, Host Experience, Revenue management
