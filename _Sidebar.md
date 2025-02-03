@@ -28,11 +28,12 @@
   * [App Dev onboarding](https://github.com/domits1/Domits/wiki/App-Dev-Onboarding)
   * [App Authentication](https://github.com/domits1/Domits/wiki/App-user-profile-management)
   * [App Payments](https://github.com/domits1/Domits/wiki/App-payments)
+  * [App Search](https://github.com/domits1/Domits/wiki/App-Search)
   * App Marketplace for integrations
   * App Open API
 * **App Guest Experience**
   * [App Guest experience](https://github.com/domits1/Domits/wiki/App-guest-experience)
-  * [App Booking engine](https://github.com/domits1/Domits/wiki/App-Search)
+  * App Booking engine
   * App Check-in experience
   * App Guest AI agent
 * **App Host Operations**
@@ -56,13 +57,14 @@
 * **Web General**
   * [Web Authentication](https://github.com/domits1/Domits/wiki/Web-user-profile-management)
   * [Web Payments](https://github.com/domits1/Domits/wiki/Web-payments)
+  * [Web Search](https://github.com/domits1/Domits/wiki/Web-Search)
   * Web Marketplace for integrations
   * [Web Open APIs](https://github.com/domits1/Domits/wiki/APIs)
   * [HTTPS Status Codes](https://github.com/domits1/Domits/wiki/Web-404-Not-Found)
   * [Web Admin panel](https://github.com/domits1/Domits/wiki/Web-admin-panel)
 * **Web Guest experience**
   * [Web Guest experience](https://github.com/domits1/Domits/wiki/Web-guest-experience)
-  * [Web Booking engine](https://github.com/domits1/Domits/wiki/Web-Search)
+  * Web Booking engine
   * Web Check-in experience
   * [Web Guest AI Agent](https://github.com/domits1/Domits/wiki/AI-travel-Agent-and-customer-support)
 * **Web Host Operations**
