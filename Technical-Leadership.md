@@ -26,7 +26,7 @@ Suggestions for following roles.
 Dev talent pool from 02/2025
 -
 Team Red
-* Bekir - Red. Technical vision, Team alignment, SysAdmin, Host Experience ([Onboarding](https://github.com/domits1/Domits/issues/182) & [Dashboard](https://github.com/domits1/Domits/issues/149)), [Dynamic pricing](https://github.com/domits1/Domits/issues/435), [Marketplace](https://github.com/domits1/Domits/issues/433), [Open API](https://github.com/domits1/Domits/issues/434)
+* Bekir - Red. Technical vision, Team alignment, SysAdmin, Host Experience ([Onboarding](https://github.com/domits1/Domits/issues/182) & [Dashboard](https://github.com/domits1/Domits/issues/149)), [Channel management](https://github.com/domits1/Domits/wiki/Research-Document-for-channel-management), [Dynamic pricing](https://github.com/domits1/Domits/issues/435), [Marketplace](https://github.com/domits1/Domits/issues/433), [Open API](https://github.com/domits1/Domits/issues/434)
 * Yusuf - Red. Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142))
 * Etka - Red. [Reservations](https://github.com/domits1/Domits/issues/501), [Check-in](https://github.com/domits1/Domits/issues/1476), [Front Office](https://github.com/domits1/Domits/issues/1477), [Housekeeping](https://github.com/domits1/Domits/issues/446)
 * Muhammed - Red. [Reservations](https://github.com/domits1/Domits/issues/501), [Check-in](https://github.com/domits1/Domits/issues/1476), [Front Office](https://github.com/domits1/Domits/issues/1477), [Housekeeping](https://github.com/domits1/Domits/issues/446)
