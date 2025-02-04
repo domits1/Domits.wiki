@@ -34,7 +34,7 @@ Team Red
 * Sander - Red. App, Android, [Messaging](https://github.com/domits1/Domits/milestone/31), Notifications, Unified inbox, Support & AI
 * Alessander - Red. [Messaging](https://github.com/domits1/Domits/milestone/16), Notifications, Unified inbox, Support & AI
 * Stephanie - Red. [App](https://github.com/domits1/Domits/milestone/11), iOS
-* Damian Eiking - Red. [Payments](https://github.com/domits1/Domits/wiki/Web-payments), Finance, Fintech & AI
+* Damian Eiking - Red. [Payments](https://github.com/domits1/Domits/wiki/Web-payments), [Channel management](https://github.com/domits1/Domits/wiki/Research-Document-for-channel-management), [Revenue management](https://github.com/domits1/Domits/issues/436), Finance, Fintech & AI
 -
 Team Blue
 * Tim H. - Blue. UX/UI Design, Product Owner Guest/Host Experience
