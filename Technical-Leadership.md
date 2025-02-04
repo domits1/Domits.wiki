@@ -14,7 +14,7 @@ Suggestions for following roles.
 * - CTO (Technical vision, Cross-functional Alignment, Leadership Development)
 * - SysOps Admin
 * - Product Owner/Manager
-* - Dev Engineer (Fullstack Javascript Web/App, AWS)
+* - Software Engineer (Fullstack Javascript Web/App, AWS)
 * - Data Engineer
 * - Sec Engineer
 * - Cloud Engineer
@@ -26,9 +26,9 @@ Suggestions for following roles.
 Dev talent pool from 02/2025
 -
 Team Red
-* Bekir - Red. Technical vision, Team alignment, SysAdmin, Host Experience,Marketplace, Open API
-* Yusuf - Red. Guest Experience, Booking Engine, Guest Dashboard
-* Etka - Red. Reservations, Check-in, Front Office, Housekeeping
+* Bekir - Red. Technical vision, Team alignment, SysAdmin, Host Experience ([Onboarding](https://github.com/domits1/Domits/issues/182) & [Dashboard](https://github.com/domits1/Domits/issues/149)), [Marketplace](https://github.com/domits1/Domits/issues/433), [Open API](https://github.com/domits1/Domits/issues/434)
+* Yusuf - Red. Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142))
+* Etka - Red. [Reservations](https://github.com/domits1/Domits/issues/501), [Check-in](https://github.com/domits1/Domits/issues/1476), [Front Office](https://github.com/domits1/Domits/issues/1477), Housekeeping
 * Muhammed - Red. Reservations, Check-in, Front Office, Housekeeping
 * Sem - Red. Calendar, Rate management, Dynamic pricing
 * Sander - Red. App, Android, Messaging, Notifications, Unified inbox, Support & AI
@@ -38,14 +38,14 @@ Team Red
 -
 Team Blue
 * Tim H. - Blue. UX/UI Design, Product Owner Guest/Host Experience
-* Mortada - Blue. Technical vision, Team alignment, SysAdmin, Host Experience, Revenue management
-* Hamza H. - Blue. AI Vision, AI Agents
-* Marijn - Blue. Host Experience, Reporting, BI
-* Kacper - Blue. Search, filters, QA
+* Mortada - Blue. Technical vision, Team alignment, SysAdmin, Host Experience, [Revenue management](https://github.com/domits1/Domits/issues/436)
+* Hamza H. - Blue. AI Vision, [AI Agents](https://github.com/domits1/Domits/milestone/55)
+* Marijn - Blue. Host Experience ([Onboarding](https://github.com/domits1/Domits/issues/182) & [Dashboard](https://github.com/domits1/Domits/issues/149)), Reporting, BI
+* Kacper - Blue. Search, filters, QA, Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142))
 * Ryan - Blue. Reviews, Support, Sustainabilty
-* Randy - Blue. Channel management
-* Sebastiaan - Blue. Security, Identity, Compliance
-* Maria - Blue. QA testing, Cypress, Pages, Features
+* Randy - Blue. [Channel management](https://github.com/domits1/Domits/wiki/Research-Document-for-channel-management)
+* Sebastiaan - Blue. [Security](https://github.com/domits1/Domits/wiki/Cyber-Security), Identity, Compliance
+* Maria - Blue. [QA testing](https://github.com/domits1/Domits/issues/88), Cypress, Pages, Features
 
 
 
