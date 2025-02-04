@@ -41,11 +41,11 @@ Team Blue
 * Mortada - Blue. Technical vision, Team alignment, SysAdmin, Host Experience, [Revenue management](https://github.com/domits1/Domits/issues/436)
 * Hamza H. - Blue. AI Vision, [AI Agents](https://github.com/domits1/Domits/milestone/55)
 * Marijn - Blue. Host Experience ([Onboarding](https://github.com/domits1/Domits/issues/182) & [Dashboard](https://github.com/domits1/Domits/issues/149)), Reporting, BI
-* Kacper - Blue. Search, filters, QA, Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142))
+* Kacper - Blue. [Search](https://github.com/domits1/Domits/issues/18), filters, QA, Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142))
 * Ryan - Blue. [Reviews](https://github.com/domits1/Domits/issues/90), [Support](https://github.com/domits1/Domits/issues/1500), [Sustainabilty](https://github.com/domits1/Domits/issues/1311)
 * Randy - Blue. [Channel management](https://github.com/domits1/Domits/wiki/Research-Document-for-channel-management)
-* Sebastiaan - Blue. [Security](https://github.com/domits1/Domits/wiki/Cyber-Security), Identity, Compliance
-* Maria - Blue. [QA testing](https://github.com/domits1/Domits/issues/88), Cypress, Pages, Features
+* Sebastiaan - Blue. [Security](https://github.com/domits1/Domits/wiki/Cyber-Security), Identity, [Compliance](https://github.com/domits1/Domits/issues/761)
+* Maria - Blue. [QA testing](https://github.com/domits1/Domits/issues/88), Cypress, [Pages](https://github.com/domits1/Domits/issues/162), Features
 
 
 
