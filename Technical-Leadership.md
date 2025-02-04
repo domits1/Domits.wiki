@@ -28,13 +28,13 @@ Dev talent pool from 02/2025
 Team Red
 * Bekir - Red. Technical vision, Team alignment, SysAdmin, Host Experience ([Onboarding](https://github.com/domits1/Domits/issues/182) & [Dashboard](https://github.com/domits1/Domits/issues/149)), [Marketplace](https://github.com/domits1/Domits/issues/433), [Open API](https://github.com/domits1/Domits/issues/434)
 * Yusuf - Red. Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142))
-* Etka - Red. [Reservations](https://github.com/domits1/Domits/issues/501), [Check-in](https://github.com/domits1/Domits/issues/1476), [Front Office](https://github.com/domits1/Domits/issues/1477), Housekeeping
-* Muhammed - Red. Reservations, Check-in, Front Office, Housekeeping
-* Sem - Red. Calendar, Rate management, Dynamic pricing
-* Sander - Red. App, Android, Messaging, Notifications, Unified inbox, Support & AI
-* Alessander - Red. Messaging, Notifications, Unified inbox, Support & AI
-* Stephanie - Red. App, iOS
-* Damian Eiking - Red. Payments, Finance, Fintech & AI
+* Etka - Red. [Reservations](https://github.com/domits1/Domits/issues/501), [Check-in](https://github.com/domits1/Domits/issues/1476), [Front Office](https://github.com/domits1/Domits/issues/1477), [Housekeeping](https://github.com/domits1/Domits/issues/446)
+* Muhammed - Red. [Reservations](https://github.com/domits1/Domits/issues/501), [Check-in](https://github.com/domits1/Domits/issues/1476), [Front Office](https://github.com/domits1/Domits/issues/1477), [Housekeeping](https://github.com/domits1/Domits/issues/446)
+* Sem - Red. Calendar, Rate management, [Dynamic pricing](https://github.com/domits1/Domits/issues/435)
+* Sander - Red. App, Android, [Messaging](https://github.com/domits1/Domits/milestone/31), Notifications, Unified inbox, Support & AI
+* Alessander - Red. [Messaging](https://github.com/domits1/Domits/milestone/16), Notifications, Unified inbox, Support & AI
+* Stephanie - Red. [App](https://github.com/domits1/Domits/milestone/11), iOS
+* Damian Eiking - Red. [Payments](https://github.com/domits1/Domits/wiki/Web-payments), Finance, Fintech & AI
 -
 Team Blue
 * Tim H. - Blue. UX/UI Design, Product Owner Guest/Host Experience
