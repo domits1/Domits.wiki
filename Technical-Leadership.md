@@ -30,7 +30,7 @@ Team Red
 * Yusuf - Red. Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142))
 * Etka - Red. [Reservations](https://github.com/domits1/Domits/issues/501), [Check-in](https://github.com/domits1/Domits/issues/1476), [Front Office](https://github.com/domits1/Domits/issues/1477), [Housekeeping](https://github.com/domits1/Domits/issues/446)
 * Muhammed - Red. [Reservations](https://github.com/domits1/Domits/issues/501), [Check-in](https://github.com/domits1/Domits/issues/1476), [Front Office](https://github.com/domits1/Domits/issues/1477), [Housekeeping](https://github.com/domits1/Domits/issues/446)
-* Sem - Red. Calendar, Rate management, [Dynamic pricing](https://github.com/domits1/Domits/issues/435)
+* Sem - Red. [Channel management](https://github.com/domits1/Domits/wiki/Research-Document-for-channel-management)
 * Sander - Red. App, Android, [Messaging](https://github.com/domits1/Domits/milestone/31), Notifications, Unified inbox, Support & AI
 * Alessander - Red. [Messaging](https://github.com/domits1/Domits/milestone/16), Notifications, Unified inbox, Support & AI
 * Stephanie - Red. [App](https://github.com/domits1/Domits/milestone/11), iOS
