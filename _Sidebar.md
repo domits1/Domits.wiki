@@ -71,6 +71,7 @@
   * [Web Host experience](https://github.com/domits1/Domits/wiki/Web-host-experience)
   * [Web Availability Calendar](https://github.com/domits1/Domits/wiki/Web-booking-&-availability)
   * Web Bookings (Reservations)
+  * [Web Bookings (Reservations with delayed paying)](https://github.com/domits1/Domits/wiki/Web-reservation-delayed)
   * [Web Messaging](https://github.com/domits1/Domits/wiki/Web-chat)
   * Web Rate management (pricing)
   * Web Housekeeping
