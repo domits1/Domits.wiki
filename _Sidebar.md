@@ -64,8 +64,8 @@
   * [Web Admin panel](https://github.com/domits1/Domits/wiki/Web-admin-panel)
 * **Web Guest experience**
   * [Web Guest experience](https://github.com/domits1/Domits/wiki/Web-guest-experience)
-  * Web Booking engine
-  * Web Check-in experience
+  * [Web Booking engine](https://github.com/domits1/Domits/wiki/Web-booking-engine)
+  * [Web Check-in experience](https://github.com/domits1/Domits/wiki/Web-check%E2%80%90in)
   * [Web Guest AI Agent](https://github.com/domits1/Domits/wiki/AI-travel-Agent-and-customer-support)
 * **Web Host Operations**
   * [Web Host experience](https://github.com/domits1/Domits/wiki/Web-host-experience)
