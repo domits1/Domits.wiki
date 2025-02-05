@@ -49,7 +49,8 @@ Where is data currently stored?
 
 What APIs are already in place?
 API's for retrieving:
-	- Property listings
-	- User records
-	- Booking information
+
+- Property listings
+- User records
+- Booking information
 
