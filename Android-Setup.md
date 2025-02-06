@@ -1,185 +1,72 @@
-## How to Set Up Android Studio and Configure for React Native Development
+## Android Studio setup
+Download the Android Studio installer: `https://developer.android.com/studio`
+
+Complete the installer and make sure to check the install emulator checkbox.
 
 
-### Step 1: Install choco
-1. Open **Command Prompt** as an administrator.
-2. Run the following command:
+## JDK-17 setup
+Download and run the OpenJDK-17 installer: `https://learn.microsoft.com/en-us/java/openjdk/download#openjdk-17`
 
-   ```cmd
-   choco install -y nodejs-lts microsoft-openjdk17
-   ```
+Open Control Panel and lookup: "environment variables". Press: "Edit the system environment variables" and click on the "Environment Variables..." button.
 
-### Step 2: Download and Install Android Studio
-1. Download Android Studio from the official website: [Download Android Studio Emulator](https://developer.android.com/studio)
-2. Install Android Studio by following the setup wizard.
+Search for an environment variable called: "JAVA_HOME", if it does not exist yet, click the "New..." button. As the variable name you will put: "JAVA_HOME" and as variable value you will put the path to the JDK-17 you just installed. If it does exist, simply edit the variable value to the path to the JDK-17 you just installed.
+
+Next look for an environment variable called: "Path", open it up and add the path to the JDK-17 you just installed. If there is any other JDK paths in here, remove them.
 
 
+## Project folder setup
+Open explorer and go to your SSD drive (Root). Create a folder where you will be storing the files for your projects (You can attempt to store the project where you usually would but React-Native has a library which checks for the length of file paths which means you need it to be as short as possible.). 
 
-### Step 3: Configure SDK Components
-1. Open Android Studio.  
-   ![image](https://github.com/user-attachments/assets/dda54411-0e0c-4f9b-a101-15f527781a76)
-2. Click on **More Actions**, then select **SDK Manager**.
-3. In the **SDK Platforms** tab:
-   - Enable **Show Package Details**.
-   - Select the following components:
-     - **Android 15.0 ("VanillaIceCream")**  
-       - Google Play Intel x86_64 Atom System Image
-     - **Android 14.0 ("UpsideDownCake")**  
-       - Android SDK Platform 34  
-       - Sources for Android 34  
-       - Intel x86_64 Atom System Image  
-       - Google Play Intel x86_64 Atom System Image
+Open the folder and click the file-path bar, type cmd to open cmd in the current directory.
 
-4. Switch to the **SDK Tools** tab:
-   - Check **Show Package Details**.
-   - Expand **Android SDK Build-Tools**.
-   - Select **version 35.0.0**.
+In your cmd, type `git clone git@github.com:domits1/Domits.git` if you have SSH keys setup for github, otherwise use `git clone https://github.com/domits1/Domits.git`.
+
+Open your project in Android Studio and, if Android Studio automatically generates .idea/misc.xml, type `git stash` in your android studio terminal followed by `git checkout acceptance`.
 
 
-
-### Step 4: Set the ANDROID_HOME Environment Variable
-1. Open **Windows Control Panel**.
-2. Navigate to:  
-   **User Accounts > User Accounts > Change my environment variables**.
-3. Create a new **ANDROID_HOME** user variable:
-   - Name: `ANDROID_HOME`
-   - Value: `%LOCALAPPDATA%\Android\Sdk`
-4. Click **OK** to save.
-
-![image](https://github.com/user-attachments/assets/d2cc4464-91b4-449e-9bf0-5c826fe8edec)
+## NodeJs Setup
+Download and run the NodeJs installer: `https://nodejs.org/en/download`
 
 
-### Step 5: Add `platform-tools` to PATH
-1. Open **Windows Control Panel**.
-2. Navigate to:  
-   **User Accounts > User Accounts > Change my environment variables**.
-3. Select the **Path** variable and click **Edit**.
-4. Click **New** and add the following path:
+## AWS Setup
+`For these steps you will need to be added to the Domits-Team on AWS. If you are not added yet, ask Stefan for help or skip these steps for now (Your build will NOT fully run at the end of this guide but you can come back to this later and it will function properly.).`
 
-   ```
-   %LOCALAPPDATA%\Android\Sdk\platform-tools
-   ```
+### You have to do these steps everytime you switch branch or git pull.
 
+Type `cd app/Domits`
 
+Type `npm install -g @aws-amplify/cli`
 
-### Step 6: Verify Environment Variables
-1. Open a new **Command Prompt** window.
-2. Open **PowerShell** and run:
+To confirm the global install was successful, type `amplify -v`
 
-   ```powershell
-   Get-ChildItem -Path Env:\
-   ```
-3. Verify that `ANDROID_HOME` is listed.
+Delete the existing amplify folder in the app/Domits directory
+
+Type `amplify pull --appId d34jwd0sihmsus --envName develop`
+
+Amplify will open a tab to AWS in your browser, log in with the credentials given to you by Stefan and go back to your android studio. 
+
+Use your arrow keys to select the following options. (None (Press enter) -> JavaScript (Press enter) -> React-Native (Press enter) -> (Press enter) -> (Press enter) -> (Press enter) -> (Press enter) -> (Type out) no (Press enter))
 
 
----
+## Node_Modules setup
+Type `npm install`
 
-### Step 7: Open Android Emulator and Run Your App
+After installing all packages, press the shift key two times to open a search pop-up window. Type `app\Domits\node_modules\react-native\index.js` and open the first result. 
 
-#### 1. Navigate to the Android Directory
-- Locate and open the folder where your Android project resides:
-
-  ```
-  Domits\App\Domits\Android
-  ```
-
-#### 2. Add a New Virtual Device
-- Open **Android Studio**.
-- Navigate to the **AVD Manager** (Android Virtual Device Manager).
-- Create a new virtual device:
-  - Select a device, such as **Pixel 8 Pro**.
-  - Configure it with your preferred settings.
-  - Finish setup and start the emulator.
-
-#### 3. Start the Metro Bundler
-- Open your terminal in Android Studio.
-- Run the following command to start the Metro Bundler:
-
-  ```bash
-  npx react-native start
-  ```
-
-#### 4. Connect a Physical Android Device (Optional)
-- If you want to use a physical Android device instead of the emulator:
-  1. **Enable Android Debugging** on your phone:
-     - Go to **Settings > Developer Options**.
-     - Toggle on **USB Debugging** (for wired) or **Wireless Debugging** (for wireless).
-  2. **Connect the Device**:
-     - **Wired:** Use a USB cable to connect the device to your computer.
-     - **Wireless:** Follow the steps to pair your device via wireless debugging in Android Studio or your terminal.
-
-#### 5. Run Your React Native App
-- Once your emulator or physical device is ready, run the app with:
-
-  ```bash
-  npx react-native run-android
-  ```
-
----
-
-### Troubleshooting Common Build Problems
-
-#### 1. **Gradle Issues**
-- If you encounter a Gradle error (e.g., `Could not resolve dependency`):
- First go to:
-
-  ```
-  Domits\App\Domits
-  ```
-
-  - Delete the `node_modules` folder and reinstall:
-    ```bash
-    rm -rf node_modules
-    npm install
-    ```
-  - Sync Gradle in Android Studio:
-    - Open the **Android** folder in Android Studio.
-    - Go to **File > Sync Project with Gradle Files**.
-
-#### 2. **SDK Version Mismatch**
-- Ensure the installed SDK versions match your project requirements:
-  - Check the `build.gradle` file for the `compileSdkVersion` and `targetSdkVersion`.
-  - Ensure those SDK versions are installed in the SDK Manager.
-
-#### 3. **Java Version Issues**
-- If you encounter errors related to Java versions:
-  - Ensure you're using the correct version of Java (OpenJDK 17, as per your tutorial).
-
-#### 4. **ADB Not Found**
-- If ADB (Android Debug Bridge) is missing or not found:
-  - Ensure the **platform-tools** directory is correctly added to your `PATH` environment variable.
-
-#### 5. **Metro Bundler Stuck**
-- If the Metro Bundler freezes or crashes:
-  - Stop the Metro Bundler and clear the cache:
-    ```bash
-    npx react-native start --reset-cache
-    ```
-
-#### 6. **Device Connection Issues**
-- If your device doesn't appear in `adb devices`:
-  - Restart the ADB server:
-    ```bash
-    adb kill-server
-    adb start-server
-    adb devices
-    ```
-
-#### 7. **App Build Fails**
-- Run a clean build:
-  ```bash
-  ./gradlew clean
-  npx react-native run-android
-  ```
-
----
-
-### [React Native Setup](https://reactnative.dev/docs/environment-setup) Guide
-Follow the official React Native environment setup guide for more details:  
-[React Native Setup](https://reactnative.dev/docs/environment-setup)
-
----
+Press ctrl + f and lookup: "ViewPropTypes", it will show you a console.error. Comment out the entire getter. (You will have to do this step everytime you run "npm install")
 
 
+## Final build setup
+In Android Studio, go to your 'Device Manager' tab. Click on the '+' followed by 'Create Virtual Device'. 
 
+Select the 'Medium Phone' and click 'Next'.
 
+Select the system image with API 34, this will be target Android 14.0 with release name: "UpsideDownCake", and click Next.
+
+Name your emulator if you like and click Finish.
+
+Click the Start button on your emulator and your emulator will start in the 'Running Devices' tab.
+
+In your terminal, type `npx react-native start`. Wait for Metro to start, once you see an option in your terminal saying: "a - run on Android", press: "a".
+
+Now wait for Android Studio to prepare a build and download it on your emulator. This can take quite some time.
