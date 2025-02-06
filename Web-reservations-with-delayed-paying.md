@@ -56,7 +56,7 @@ API's for retrieving:
 
 
 
-new possible Lambda function for creating accommodations including columns for expiry dates for reservations:
+new possible Lambda function for creating accommodations including columns for expiry dates for reservations (To be tested):
 
 ```
 import AWS from "aws-sdk";
