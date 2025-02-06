@@ -54,3 +54,129 @@ API's for retrieving:
 - User records
 - Booking information
 
+
+
+new possible Lambda function for creating accommodations including columns for expiry dates for reservations:
+
+```
+import AWS from "aws-sdk";
+import { v4 as uuidv4 } from "uuid";
+
+const dynamoDb = new AWS.DynamoDB.DocumentClient();
+const s3 = new AWS.S3();
+
+const TABLE_NAME = "Accommodation";
+const BUCKET_NAME = "accommodation";
+
+export const handler = async (event) => {
+    try {
+        console.log("Received event:", JSON.stringify(event, null, 2));
+
+        let requestBody;
+        if (typeof event === "string") {
+            try {
+                requestBody = JSON.parse(event);
+            } catch (parseError) {
+                console.error("Error parsing JSON:", parseError.message);
+                return {
+                    statusCode: 400,
+                    body: JSON.stringify({
+                        message: "Invalid JSON in request body",
+                        error: parseError.message,
+                    }),
+                };
+            }
+        } else if (typeof event === "object" && event !== null) {
+            requestBody = event;
+        } else {
+            return {
+                statusCode: 400,
+                body: JSON.stringify({ message: "Request body is undefined or empty." }),
+            };
+        }
+
+        if (!requestBody.Title || !requestBody.OwnerId) {
+            return {
+                statusCode: 400,
+                body: JSON.stringify({ message: "Missing required fields: Title or OwnerId" }),
+            };
+        }
+
+        // Assign payment deadlines (use provided values or defaults)
+        requestBody.PaymentDeadlineAfterBooking = requestBody.PaymentDeadlineAfterBooking || 24; // Default: 24 hours
+        requestBody.PaymentDeadlineBeforeCheckIn = requestBody.PaymentDeadlineBeforeCheckIn || 48; // Default: 48 hours
+
+        await uploadPicturesToS3(requestBody.ID, requestBody.Images);
+        await saveAccommodationToDynamoDB(requestBody);
+
+        return {
+            statusCode: 201,
+            body: JSON.stringify({ message: "Accommodation created successfully" }),
+        };
+    } catch (error) {
+        console.error("Error creating accommodation:", error);
+        return {
+            statusCode: 500,
+            body: JSON.stringify({
+                message: "Error creating accommodation",
+                error: error.message || "An unknown error occurred",
+            }),
+        };
+    }
+};
+
+async function uploadPicturesToS3(accommodationId, pictures) {
+    console.log("Original pictures object:", pictures);
+
+    const picturesArray = Object.entries(pictures).map(([key, url]) => {
+        const extension = url.split('.').pop();
+        return {
+            data: url,
+            extension: extension,
+        };
+    });
+
+    console.log("Pictures array:", picturesArray);
+
+    const pictureUrls = [];
+
+    for (const picture of picturesArray) {
+        const pictureId = uuidv4();
+        const pictureKey = `images/${accommodationId}/${pictureId}.${picture.extension}`;
+
+        const params = {
+            Bucket: BUCKET_NAME,
+            Key: pictureKey,
+            Body: Buffer.from(picture.data, "base64"),
+            ContentType: `image/${picture.extension}`,
+        };
+
+        try {
+            console.log("Uploading picture:", params);
+            await s3.upload(params).promise();
+            const pictureUrl = `https://${BUCKET_NAME}.s3.amazonaws.com/${pictureKey}`;
+            pictureUrls.push(pictureUrl);
+        } catch (error) {
+            console.error("Error uploading picture to S3:", error);
+            throw new Error("Failed to upload pictures");
+        }
+    }
+
+    return pictureUrls;
+}
+
+async function saveAccommodationToDynamoDB(accommodation) {
+    const params = {
+        TableName: TABLE_NAME,
+        Item: accommodation,
+    };
+
+    try {
+        await dynamoDb.put(params).promise();
+    } catch (error) {
+        console.error("Error saving accommodation to DynamoDB:", error);
+        throw new Error("Failed to save accommodation");
+    }
+}
+```
+
