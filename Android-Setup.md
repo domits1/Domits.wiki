@@ -21,7 +21,7 @@ Open the folder and click the file-path bar, type cmd to open cmd in the current
 
 In your cmd, type `git clone git@github.com:domits1/Domits.git` if you have SSH keys setup for github, otherwise use `git clone https://github.com/domits1/Domits.git`.
 
-Open your project in Android Studio and, if Android Studio automatically generates .idea/misc.xml, type `git stash` in your android studio terminal followed by `git checkout acceptance`.
+Open your project in Android Studio and, if Android Studio automatically generates .idea/misc.xml, type `git stash` in your android studio terminal followed by `git checkout acceptance`. If it doesn't create .idea/misc.xml, no extra action is needed.
 
 
 ## NodeJs Setup
