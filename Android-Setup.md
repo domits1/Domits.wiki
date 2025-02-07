@@ -1,17 +1,33 @@
+### (FOR ALL ENVIRONMENT VARIABLE STEPS, YOU NEED TO ADD THEM TO YOUR USER VARIABLES)
+
 ## Android Studio setup
 Download the Android Studio installer: `https://developer.android.com/studio`
 
 Complete the installer and make sure to check the install emulator checkbox.
 
+Go to settings and lookup `sdk`, select: "Android SDK" under 'Languages & Frameworks'. In this menu, select Android 15.0 with API Level 35 as well as Android 14 with API Level 34 and press ok.
+
+Press windows key + r and type `%LOCALAPPDATA%`. Look for the "Android" directory and open it, in here Open the "sdk" directory and copy the complete file path.
+
+Open Control Panel and lookup: `environment variables`. Press: "Edit the system environment variables" and click on the "Environment Variables..." button.
+
+Create a variable called: "ANDROID_HOME", the value will be the path you just copied.
+
+Next look for environment variable called: "Path", open it up and add the same path you just copied.
+
+Create a variable called: "ANDROID_SDK_ROOT", the value will be the same path you just copied.
+
 
 ## JDK-17 setup
 Download and run the OpenJDK-17 installer: `https://learn.microsoft.com/en-us/java/openjdk/download#openjdk-17`
 
-Open Control Panel and lookup: "environment variables". Press: "Edit the system environment variables" and click on the "Environment Variables..." button.
+Open Control Panel and lookup: `environment variables`. Press: "Edit the system environment variables" and click on the "Environment Variables..." button.
 
 Search for an environment variable called: "JAVA_HOME", if it does not exist yet, click the "New..." button. As the variable name you will put: "JAVA_HOME" and as variable value you will put the path to the JDK-17 you just installed. If it does exist, simply edit the variable value to the path to the JDK-17 you just installed.
 
 Next look for an environment variable called: "Path", open it up and add the path to the JDK-17 you just installed. If there is any other JDK paths in here, remove them.
+
+Now reboot your device for the changes to take effect.
 
 
 ## Project folder setup
