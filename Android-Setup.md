@@ -5,7 +5,7 @@ Download the Android Studio installer: `https://developer.android.com/studio`
 
 Complete the installer and make sure to check the install emulator checkbox.
 
-Open and Android Studio and go to settings and lookup `sdk`, select: "Android SDK" under 'Languages & Frameworks'. In this menu, select Android 15.0 with API Level 35 as well as Android 14 with API Level 34 and press ok.
+Open Android Studio and go to settings and lookup `sdk`, select: "Android SDK" under 'Languages & Frameworks'. In this menu, select Android 15.0 with API Level 35 as well as Android 14 with API Level 34 and press ok.
 
 Press windows key + r and type `%LOCALAPPDATA%`. Look for the "Android" directory and open it, in here Open the "sdk" directory and copy the complete file path.
 
