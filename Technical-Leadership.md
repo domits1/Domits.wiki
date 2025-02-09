@@ -49,7 +49,7 @@ Team Blue
 * Randy - Blue. [Channel management](https://github.com/domits1/Domits/wiki/Research-Document-for-channel-management)
 * Sebastiaan - Blue. [Security](https://github.com/domits1/Domits/wiki/Cyber-Security), Identity, [Compliance](https://github.com/domits1/Domits/issues/761)
 * Maria - Blue. [QA testing](https://github.com/domits1/Domits/issues/88), Cypress, [Pages](https://github.com/domits1/Domits/issues/162), Features, Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142))
-* Sebastiaan - Blue. [Security](https://github.com/domits1/Domits/wiki/Cyber-Security), Identity, [Compliance](https://github.com/domits1/Domits/issues/761)
+* Karim - Blue. [Security](https://github.com/domits1/Domits/wiki/Cyber-Security), Identity, [Compliance](https://github.com/domits1/Domits/issues/761)
 
 
 Dev talent pool support
