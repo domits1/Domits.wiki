@@ -35,7 +35,9 @@ Team Red
 * Sander - Red. App, Android, [Messaging](https://github.com/domits1/Domits/milestone/31), Notifications, Unified inbox, Support & AI
 * Alessander - Red. [Messaging](https://github.com/domits1/Domits/milestone/16), Notifications, Unified inbox, Support & AI
 * Stephanie - Red. [App](https://github.com/domits1/Domits/milestone/11), iOS
-* Damian Eiking - Red. [Payments](https://github.com/domits1/Domits/wiki/Web-payments), [Channel management](https://github.com/domits1/Domits/wiki/Research-Document-for-channel-management), [Revenue management](https://github.com/domits1/Domits/issues/436), Finance, Fintech & AI
+* Damian - Red. [Payments](https://github.com/domits1/Domits/wiki/Web-payments), [Channel management](https://github.com/domits1/Domits/wiki/Research-Document-for-channel-management), [Revenue management](https://github.com/domits1/Domits/issues/436), Finance, Fintech & AI
+* Sam - Red. Dev Guest/Host Experience.
+
 -
 Team Blue
 * Tim H. - Blue. UX/UI Design, Product Owner Guest/Host Experience
@@ -47,7 +49,7 @@ Team Blue
 * Randy - Blue. [Channel management](https://github.com/domits1/Domits/wiki/Research-Document-for-channel-management)
 * Sebastiaan - Blue. [Security](https://github.com/domits1/Domits/wiki/Cyber-Security), Identity, [Compliance](https://github.com/domits1/Domits/issues/761)
 * Maria - Blue. [QA testing](https://github.com/domits1/Domits/issues/88), Cypress, [Pages](https://github.com/domits1/Domits/issues/162), Features, Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142))
-
+* Sebastiaan - Blue. [Security](https://github.com/domits1/Domits/wiki/Cyber-Security), Identity, [Compliance](https://github.com/domits1/Domits/issues/761)
 
 
 Dev talent pool support
@@ -56,7 +58,6 @@ Dev talent pool support
 * Justin - Dev Channel Management for Distribution Host Experience
 * Nick Ryan - Dev AI Travel Assistant Guest Experience
 * Fejsal - Dev AI Assistant Host Experience
-* Sam - QA Testing Dev Guest/Host Experience
 * Roozbeh - Dev Revenues Host Experience
 * Robin - Dev Cyber security
 * Mohamed D. - Dev Regulatory Compliance Host Experience
