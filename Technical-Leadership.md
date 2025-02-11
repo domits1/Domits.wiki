@@ -2,11 +2,6 @@ Structuring technical leadership for a software company like Domits, which inten
 
 Current technical leadership that can ensure technical excellence, foster innovation, and support business growth:
 
-Suggestions for following roles. 
-* Tech advisors:
-* CTO: 
-* VP Engineering: 
-
 ---
 
 * Stefan - CEO/Head of Product
@@ -64,6 +59,12 @@ Dev talent pool support
 * Mohamed D. - Dev Regulatory Compliance Host Experience
 * Jiaming, Hamza, Chahid
 
+---
+
+Suggestions for following roles. 
+* Tech advisors:
+* CTO: 
+* VP Engineering: 
 ---
 
 Future technical leadership structure that can ensure technical excellence, foster innovation, and support business growth:
