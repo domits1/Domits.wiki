@@ -23,11 +23,11 @@ Dev talent pool from 02/2025
 
 Team Red
 * Bekir - Red. Technical vision, Team alignment, SysAdmin, Host Experience ([Onboarding](https://github.com/domits1/Domits/issues/182) & [Dashboard](https://github.com/domits1/Domits/issues/149)), [Channel management](https://github.com/domits1/Domits/wiki/Research-Document-for-channel-management), [Dynamic pricing](https://github.com/domits1/Domits/issues/435), [Marketplace](https://github.com/domits1/Domits/issues/433), [Open API](https://github.com/domits1/Domits/issues/434)
-* Yusuf - Red. [Reservations](https://github.com/domits1/Domits/issues/501), [Check-in](https://github.com/domits1/Domits/issues/1476), [Front Office](https://github.com/domits1/Domits/issues/1477), [Housekeeping](https://github.com/domits1/Domits/issues/446)
-* Etka - Red. [Reservations](https://github.com/domits1/Domits/issues/501), [Check-in](https://github.com/domits1/Domits/issues/1476), [Front Office](https://github.com/domits1/Domits/issues/1477), [Housekeeping](https://github.com/domits1/Domits/issues/446)
-* Muhammed - Red. [Reservations](https://github.com/domits1/Domits/issues/501), [Check-in](https://github.com/domits1/Domits/issues/1476), [Front Office](https://github.com/domits1/Domits/issues/1477), [Housekeeping](https://github.com/domits1/Domits/issues/446)
-* Sem - Red. [Channel management](https://github.com/domits1/Domits/wiki/Research-Document-for-channel-management)
+* Sem - Red. UX/UI design, frontend engineer
 * Sander - Red. App, Android, [Messaging](https://github.com/domits1/Domits/milestone/31), Notifications, Unified inbox, Support & AI
+* Muhammed - Red. [Reservations](https://github.com/domits1/Domits/issues/501), [Check-in](https://github.com/domits1/Domits/issues/1476), [Front Office](https://github.com/domits1/Domits/issues/1477), [Housekeeping](https://github.com/domits1/Domits/issues/446)
+* Etka - Red. [Reservations](https://github.com/domits1/Domits/issues/501), [Check-in](https://github.com/domits1/Domits/issues/1476), [Front Office](https://github.com/domits1/Domits/issues/1477), [Housekeeping](https://github.com/domits1/Domits/issues/446)
+* Yusuf - Red. [Reservations](https://github.com/domits1/Domits/issues/501), [Check-in](https://github.com/domits1/Domits/issues/1476), [Front Office](https://github.com/domits1/Domits/issues/1477), [Housekeeping](https://github.com/domits1/Domits/issues/446)
 * Alessander - Red. [Messaging](https://github.com/domits1/Domits/milestone/16), Notifications, Unified inbox, Support & AI
 * Stephanie - Red. [App](https://github.com/domits1/Domits/milestone/11), iOS
 * Damian - Red. [Payments](https://github.com/domits1/Domits/wiki/Web-payments), [Channel management](https://github.com/domits1/Domits/wiki/Research-Document-for-channel-management), [Revenue management](https://github.com/domits1/Domits/issues/436), Finance, Fintech & AI
@@ -36,7 +36,6 @@ Team Red
 -
 
 Team Blue
-* Tim H. - Blue. UX/UI Design, Product Owner Guest/Host Experience
 * Mortada - Blue. Technical vision, Team alignment, SysAdmin, Host Experience, [Revenue management](https://github.com/domits1/Domits/issues/436)
 * Hamza H. - Blue. AI Vision, [AI Agents](https://github.com/domits1/Domits/milestone/55)
 * Marijn - Blue. Host Experience ([Onboarding](https://github.com/domits1/Domits/issues/182) & [Dashboard](https://github.com/domits1/Domits/issues/149)), Reporting, BI
@@ -46,6 +45,7 @@ Team Blue
 * Sebastiaan - Blue. [Security](https://github.com/domits1/Domits/wiki/Cyber-Security), Identity, [Compliance](https://github.com/domits1/Domits/issues/761)
 * Maria - Blue. [QA testing](https://github.com/domits1/Domits/issues/88), Cypress, [Pages](https://github.com/domits1/Domits/issues/162), Features, Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142))
 * Karim - Blue. [Security](https://github.com/domits1/Domits/wiki/Cyber-Security), Identity, [Compliance](https://github.com/domits1/Domits/issues/761)
+* Tim H. - Blue. UX/UI Design, Product Owner Guest/Host Experience
 * Ken - Blue. UX/UI Designer, Front-end development
 
 Dev talent pool support
