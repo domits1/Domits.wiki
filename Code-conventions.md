@@ -18,21 +18,21 @@ Lowercase Folders: All folder names within the project should be in lowercase. T
      - pages/
 HostOnboarding.js
      - components/
-- propertyType.js
-- propertySpaceType.js
-- propertyName.js
-- propertyLocation.js
-- propertyDescription.js
-- propertyAmountOfGuests.js
-- propertyAmenities.js
-- propertyHouseRules.js
-- propertyHostProfile.js
-- propertyChannelManager.js
-- propertyPhotos.js
-- propertyRate.js
-- propertyCalendarAvailability.js
-- propertyRegistrationNumber.js
-- propertyCheckAndCompletion.js
+      - propertyType.js
+      - propertySpaceType.js
+      - propertyName.js
+      - propertyLocation.js
+      - propertyDescription.js
+      - propertyAmountOfGuests.js
+      - propertyAmenities.js
+      - propertyHouseRules.js
+      - propertyHostProfile.js
+      - propertyChannelManager.js
+      - propertyPhotos.js
+      - propertyRate.js
+      - propertyCalendarAvailability.js
+      - propertyRegistrationNumber.js
+      - propertyCheckAndCompletion.js
      - context/
      - hooks/
       - usepropertyType.js
