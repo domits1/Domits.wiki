@@ -8,9 +8,9 @@ The project follows a standardized folder structure to enhance organization and 
 Lowercase Folders: All folder names within the project should be in lowercase. This applies to both top-level and nested folders.
 
 ### Example:
-- app/
- - src/
-  - features/
+> - app/
+>  - src/
+>   - features/
 - web/
  - src/
    - features/
