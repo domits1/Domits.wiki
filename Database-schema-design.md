@@ -2,7 +2,7 @@
 * DynamoDB schema design: https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/bp-general-nosql-design.html
 * Amazon DynamoDB Deep Dive: https://www.youtube.com/watch?v=HaEPXoXVf2k
 * How to model: https://medium.com/@ratulsaha/how-to-model-amazon-dynamodb-databases-with-nosql-workbench-bdb1bdbb6fcc
-* https://github.com/domits1/Domits/issues/1420 
+* [Current/ Old Database tables naming & structure](https://github.com/domits1/Domits/issues/1420) 
 * [v2 Domits Database Model - ERD](https://www.figma.com/design/CTGbCIqZXdLBKgZCwo9XXE/Domits-Screens?node-id=6185-12161&t=0V2dWJ8GmgJU9ARi-1)
 
 V1 Domits Database Model - ERD:
