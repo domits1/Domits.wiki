@@ -12,6 +12,7 @@ How to model
 
 [v2 Domits Database Model - ERD](https://www.figma.com/design/CTGbCIqZXdLBKgZCwo9XXE/Domits-Screens?node-id=6185-12161&t=0V2dWJ8GmgJU9ARi-1)
 
+V1 Domtis Database Model - ERD:
 ![v1 Domits Database Schema Design](https://github.com/domits1/Domits/assets/134593650/b7354657-168d-40fe-a06b-1da0fd5b530f)
 
 
