@@ -9,16 +9,16 @@ Lowercase Folders: All folder names within the project should be in lowercase. T
 
 ### Example:
 - app/
- - src/
-  - features/
+  - src/
+    - features/
 
 - web/
- - src/
-   - features/
-    - hostonboarding
-     - pages/
-HostOnboarding.js
-     - components/
+  - src/
+    - features/
+     - hostonboarding
+      - pages/
+       - HostOnboarding.js
+      - components/
       - propertyType.js
       - propertySpaceType.js
       - propertyName.js
