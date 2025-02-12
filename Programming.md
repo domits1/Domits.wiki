@@ -22,6 +22,7 @@ Tech Stack
 7. [AWS Infrastructure - Cloud](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
 8. Version control: Git (Github)
 9. Tools: Discord, Slack, Asana, Stripe, 
+10. APIs (RESTful APIs, HTTP APIs, WEBSOCKET APIs) 
 
 Engineering Departments
 * Infrastructure department
