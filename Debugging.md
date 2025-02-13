@@ -40,7 +40,7 @@ Domits is a company similar to Airbnb, currently in development. We utilize Reac
 ### Example Usage
 ## Debugging Template
 
-```plaintext
+```md
 
 I need assistance in debugging this code.
 ## Issue Summary
@@ -51,6 +51,7 @@ I need assistance in debugging this code.
 ## Context
 - OS: Windows 10
 - Software Version: 
+- Host / Guest environment
 - Environment: Production
 
 ## Code Snippet
