@@ -74,6 +74,11 @@ npm run build
 Node.js version: >=14.0.0* 
 React version: ^18.2.0* 
 
+
+------- needs to be added to the onboarding:
+## ESLINT OR PRETTIER
+- [ ] https://github.com/domits1/Domits/issues/1030
+
 Code Linting
 npm run lint
 
