@@ -9,7 +9,7 @@
 * Understand the product www.domits.com
 * Get access to tooling (AWS, Github, Slack, Discord, Figma, ...)
 * Get the code locally
-* Set up your IDE to [use code convention-checkers prettier&ESLint](https://github.com/domits1/Domits/wiki/Setting-up-automatic-code-conventions-checks)
+* Set up your IDE to [use code convention-checkers prettier&ESLint](https://github.com/domits1/Domits/wiki/Setting-up-automatic-code-conventions-checks) and [familiarize yourself with our code-conventions.](https://github.com/domits1/Domits/wiki/Code-conventions)
 * Understand the code pipeline
 
 Other subjects to understand:
