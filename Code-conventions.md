@@ -126,7 +126,7 @@ cd app
 2. Use the following code to create a base folder structure:
 
 ```
-$folders = @("components", "context", "hooks", "navigation", "pages", "services", "store", "styles")
+$folders = @("components", "context", "hooks", "navigation", "services", "store", "styles", "tests", "utils", "views")
 $basePath = "src/features/NewFeatureName"
 
 foreach ($folder in $folders) {
