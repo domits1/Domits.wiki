@@ -357,5 +357,4 @@ project-specific needs.
 
 ## ESLINT OR PRETTIER
 
-<To be setup!>
-- [ ]  https://github.com/domits1/Domits/issues/1030
+[https://github.com/domits1/Domits/issues/1030](https://github.com/domits1/Domits/wiki/Setting-up-automatic-code-conventions-checks)
