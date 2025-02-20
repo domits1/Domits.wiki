@@ -1,25 +1,26 @@
+
 # Code Conventions for Domits
 
 ## Table of Contents
 
 <!-- TOC -->
 * [Code Conventions for Domits](#code-conventions-for-domits)
-    * [Table of Contents](#table-of-contents)
-    * [Introduction](#introduction)
-    * [Overview File naming](#overview-file-naming)
-    * [Folder Structure](#folder-structure)
-    * [Folder structure usage](#folder-structure-usage)
-    * [Constants](#constants)
-        * [Examples](#examples)
-        * [Files with multiple words](#files-with-multiple-words)
-    * [Setup instructions for a new feature](#setup-instructions-for-a-new-feature)
-        * [Directory Structure Examples](#directory-structure-examples)
-    * [Imports](#imports)
-    * [Descriptive Naming Conventions](#descriptive-naming-conventions)
-        * [Example](#example)
-    * [Color Constants (CSS)](#color-constants-css)
-    * [Conclusion](#conclusion)
-    * [ESLINT OR PRETTIER](#eslint-or-prettier)
+  * [Table of Contents](#table-of-contents)
+  * [Introduction](#introduction)
+  * [Overview File naming](#overview-file-naming)
+  * [Folder Structure](#folder-structure)
+  * [Folder structure usage](#folder-structure-usage)
+  * [Constants](#constants)
+    * [Examples](#examples)
+    * [Files with multiple words](#files-with-multiple-words)
+  * [Setup instructions for a new feature](#setup-instructions-for-a-new-feature)
+    * [Directory Structure Examples](#directory-structure-examples)
+  * [Imports](#imports)
+  * [Descriptive Naming Conventions](#descriptive-naming-conventions)
+    * [Example](#example)
+  * [Cascading Style Sheets (CSS)](#cascading-style-sheets-css)
+  * [Conclusion](#conclusion)
+  * [ESLINT OR PRETTIER](#eslint-or-prettier)
 <!-- TOC -->
 
 ## Introduction
@@ -307,7 +308,7 @@ const Comp = () => {
 ```
 
 
-## Color Constants (CSS)
+## Cascading Style Sheets (CSS)
 
 Domits has a color preset to keep things consistent. --primary-color is our green color (mostly used for guest side) and
 --secondary-color is used for the host side.
