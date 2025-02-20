@@ -32,12 +32,12 @@ emphasis on lowercase folder names and uppercase JavaScript file names.
 
 | Type of file       | naming convention                        |
 |--------------------|------------------------------------------|
-| Folders            | camelcase                                |
-| Js Component files | CamelCase                                |
+| Folders            | lowercase                                |
+| Js Component files | PascalCase                               |
 | css                | lowercase                                |
 | Attributes         | camelCase                                |
 | Methods            | camelCase                                |
-| Constants          | UPPERCASE_WITH_UNDERSCORES_WHERE_NEEDED |
+| Constants          | UPPERCASE_WITH_UNDERSCORES_WHERE_NEEDED  |
 
 ## Folder Structure
 
