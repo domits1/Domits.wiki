@@ -4,22 +4,22 @@
 
 <!-- TOC -->
 * [Code Conventions for Domits](#code-conventions-for-domits)
-  * [Table of Contents](#table-of-contents)
-  * [Introduction](#introduction)
-  * [Overview File naming](#overview-file-naming)
-  * [Folder Structure](#folder-structure)
-  * [Folder structure usage](#folder-structure-usage)
-  * [Constants](#constants)
-    * [Examples](#examples)
-    * [Files with multiple words](#files-with-multiple-words)
-  * [Setup instructions for a new feature](#setup-instructions-for-a-new-feature)
-    * [Directory Structure Examples](#directory-structure-examples)
-  * [Imports](#imports)
-  * [Descriptive Naming Conventions](#descriptive-naming-conventions)
-    * [Example](#example)
-  * [Color Constants (CSS)](#color-constants-css)
-  * [Conclusion](#conclusion)
-  * [ESLINT OR PRETTIER](#eslint-or-prettier)
+    * [Table of Contents](#table-of-contents)
+    * [Introduction](#introduction)
+    * [Overview File naming](#overview-file-naming)
+    * [Folder Structure](#folder-structure)
+    * [Folder structure usage](#folder-structure-usage)
+    * [Constants](#constants)
+        * [Examples](#examples)
+        * [Files with multiple words](#files-with-multiple-words)
+    * [Setup instructions for a new feature](#setup-instructions-for-a-new-feature)
+        * [Directory Structure Examples](#directory-structure-examples)
+    * [Imports](#imports)
+    * [Descriptive Naming Conventions](#descriptive-naming-conventions)
+        * [Example](#example)
+    * [Color Constants (CSS)](#color-constants-css)
+    * [Conclusion](#conclusion)
+    * [ESLINT OR PRETTIER](#eslint-or-prettier)
 <!-- TOC -->
 
 ## Introduction
@@ -30,14 +30,14 @@ emphasis on lowercase folder names and uppercase JavaScript file names.
 
 ## Overview File naming
 
-| Type of file       | naming convention                        |
-|--------------------|------------------------------------------|
-| Folders            | lowercase                                |
-| Js Component files | PascalCase                               |
-| css                | lowercase                                |
-| Attributes         | camelCase                                |
-| Methods            | camelCase                                |
-| Constants          | UPPERCASE_WITH_UNDERSCORES_WHERE_NEEDED  |
+| Type of file           | naming convention                       |
+|------------------------|-----------------------------------------|
+| Folders                | lowercase                               |
+| Js classes/files       | PascalCase                              |
+| html/css classes/files | kebab-case                              |
+| Attributes             | camelCase                               |
+| Methods                | camelCase                               |
+| Constants              | UPPERCASE_WITH_UNDERSCORES_WHERE_NEEDED |
 
 ## Folder Structure
 
@@ -155,36 +155,14 @@ foreach ($folder in $folders) {
 │ │ ├───hooks
 │ ├───hostonboarding
 │ │ ├───components
-│ │ │ AddressFormFields.js
-│ │ │ AmenityCategory.js
-│ │ │ AmenityItem.js
 │ │ │ CheckBoxGroup.js
-│ │ │ DeclarationSection.js
 │ │ │ FeatureTable.js
-│ │ │ GuestAccessTypeSelector.js
-│ │ │ GuestAmountItem.js
-│ │ │ HouseRuleCheckbox.js
-│ │ │ ImagePreview.js
-│ │ │ LabeledInput.js
-│ │ │ LabeledSelect.js
-│ │ │ PricingRow.js
-│ │ │ RadioGroup.js
-│ │ │ SpecificationForm.js
-│ │ │ SpecificationsTable.js
-│ │ │ StayControl.js
-│ │ │ SummaryTable.js
-│ │ │ TextAreaField.js
 │ │ │ TimeSelector.js
-│ │ │ TypeSelector.js
 │ │ ├───constants
-│ │ │ accommodationData.js
 │ │ │ amenitiesData.js
 │ │ ├───context
 │ │ ├───hooks
 │ │ │ StepGuard.js
-│ │ │ useAccommodationTitle.js
-│ │ │ useAddressInput.js
-│ │ │ useAvailability.js
 │ │ ├───navigation
 │ │ ├───pages
 │ │ │ HostOnboarding.js
@@ -328,6 +306,7 @@ const Comp = () => {
 }; 
 ```
 
+
 ## Color Constants (CSS)
 
 Domits has a color preset to keep things consistent. --primary-color is our green color (mostly used for guest side) and
@@ -335,22 +314,32 @@ Domits has a color preset to keep things consistent. --primary-color is our gree
 
 Use the global web/src/App.css to apply global constants in styling.
 
-```
+
 // Good
-background-color: var(--primary-color);
-color: var(--secondary-color);
-};
+```
+import domits-got-it-going.html
+import domits-got-it-going.css
+
+.domits-header {
+  background-color: var(--domits-green);
+}
+``` 
 
 // Avoid
-background-color: #4caf50;
-color: #036;
-}; 
+``` 
+import domitsGotItGoing.html
+import domitsGotItGoing.css
+
+.domitsHeader {
+  background-color: var(--domits-green);
+}
+
 ```
 
 If you want to set a hover on a button for example please use the example below:
 
 ```
-.personalMenuDropdown .personalMenuDropdownContent button:hover {
+.menu-dropdown button:hover {
     opacity: 90%;
 }
 ```
