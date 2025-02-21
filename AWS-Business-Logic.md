@@ -88,6 +88,7 @@ https://aws.amazon.com/products/
 * AWS CodePipeline: https://aws.amazon.com/codepipeline/
 * AWS Device Farm: https://aws.amazon.com/device-farm/
 * AWS CodeStar: https://aws.amazon.com/codestar/
+* AWS CodeGuru: https://aws.amazon.com/codeguru/
 
 ***
 
