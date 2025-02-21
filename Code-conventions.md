@@ -737,11 +737,10 @@ project-specific needs.
 
 ------- needs to be added to the conventions
 
-## ESLINT OR PRETTIER
+## ESLINT and PRETTIER
 
-[https://github.com/domits1/Domits/issues/1030](https://github.com/domits1/Domits/wiki/Setting-up-automatic-code-conventions-checks)
-
-}
+You can set up your IDE to automatically check
+https://github.com/domits1/Domits/wiki/Setting-up-code-conventions-checks-(automatic-IDE)
 
 ```
 
