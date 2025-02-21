@@ -18,8 +18,15 @@
   * [Descriptive Naming Conventions](#descriptive-naming-conventions)
     * [Example](#example)
   * [Cascading Style Sheets (CSS)](#cascading-style-sheets-css)
+    * [Files with multiple words](#files-with-multiple-words-1)
+  * [Setup instructions for a new feature](#setup-instructions-for-a-new-feature-1)
+    * [Directory Structure Examples](#directory-structure-examples-1)
+  * [Imports](#imports-1)
+  * [Descriptive Naming Conventions](#descriptive-naming-conventions-1)
+    * [Example](#example-1)
+  * [Cascading Style Sheets (CSS)](#cascading-style-sheets-css-1)
   * [Conclusion](#conclusion)
-  * [Codechecks (automatic IDE)](#codechecks-automatic-ide)
+  * [ESLINT OR PRETTIER](#eslint-or-prettier)
 <!-- TOC -->
 
 ## Introduction
@@ -53,6 +60,7 @@ filenames. This convention improves visibility and distinguishes these files fro
 
 ## Folder structure usage
 
+```
 - web/ # Web-specific configuration and public files
     - src/
         - features/ # base folder (unless global or otherwise)
@@ -80,6 +88,7 @@ filenames. This convention improves visibility and distinguishes these files fro
         - ios/ # Ios specific files
         - amplify/ # Amplify specific files
         - features/
+```
 
 ## Constants
 
@@ -100,11 +109,13 @@ export const apiUrl = "https://example.com";
 
 ### Files with multiple words
 
+```
 - src/
     - components/
         - contact/
             - ThisIsAnExample.js
             - thisisanexample.css
+```
 
 ## Setup instructions for a new feature
 
@@ -267,6 +278,7 @@ foreach ($folder in $folders) {
 
 ## Imports
 
+```
 - External imports (e.g. React, PropTypes) first
 - Internal imports (e.g. utils, components) second
 - styles as last
@@ -284,6 +296,7 @@ import utils from '../../utils';
 import PropTypes from 'prop-types';
 import React from 'react';
 import MyComponent from '../MyComponent';
+```
 
 ## Descriptive Naming Conventions
 
@@ -396,6 +409,8 @@ filenames. This convention improves visibility and distinguishes these files fro
 
 ## Folder structure usage
 
+```
+
 - web/ # Web-specific configuration and public files
     - src/
         - features/ # base folder (unless global or otherwise)
@@ -424,12 +439,16 @@ filenames. This convention improves visibility and distinguishes these files fro
         - amplify/ # Amplify specific files
         - features/
 
+```
+
 ## Constants
 
 Constants are attributes that never change.
 These are allways written in UPPERCASE_WITH_UNDERSCORES_WHERE_NEEDED.
 
 ### Examples
+
+```js
 
 **Good**
 export const MAX_USERS = 100;
@@ -438,6 +457,7 @@ export const API_URL = "https://example.com";
 **Avoid**
 export const maxUsers = 100;
 export const apiUrl = "https://example.com";
+```
 
 ---
 
@@ -449,8 +469,8 @@ export const apiUrl = "https://example.com";
             - ThisIsAnExample.js
             - thisisanexample.css
 
-
 ## Setup instructions for a new feature
+
 When starting a new feature, it begins in the folder
 web or app.
 
@@ -473,7 +493,6 @@ cd app
 2. Use the following code to create a base folder structure:
 
 ```
-
 $folders = @("components", "context", "hooks", "navigation", "services", "store", "styles", "tests", "utils", "views")
 $basePath = "src/features/NewFeatureName"
 
@@ -481,7 +500,6 @@ foreach ($folder in $folders) {
 New-Item -ItemType Directory -Path "$basePath/$folder" -Force
 New-Item -ItemType File -Path "$basePath/$folder/.gitkeep" -Force | Out-Null
 }
-
 ```
 
 3. ***Make sure you replace {NewFeatureName} !!!**
@@ -533,6 +551,7 @@ New-Item -ItemType File -Path "$basePath/$folder/.gitkeep" -Force | Out-Null
 │ │ PropertyRateView.js
 │ │ PropertyTypeView.js
 │ │ SummaryView.js
+```
 
 ---
 
@@ -614,27 +633,33 @@ New-Item -ItemType File -Path "$basePath/$folder/.gitkeep" -Force | Out-Null
 │ │ ├───tests
 └───────└───utils
 
-```
-
 ## Imports
 
 - External imports (e.g. React, PropTypes) first
 - Internal imports (e.g. utils, components) second
 - styles as last
 
+```js
 // Good
 import React from 'react';
 import PropTypes from 'prop-types';
 
 import MyComponent from '../MyComponent';
 import utils from '../../utils';
-import style.css from '../styles/style.css';
+import style
+
+.
+css
+from
+'../styles/style.css';
 
 // Avoid
 import utils from '../../utils';
 import PropTypes from 'prop-types';
 import React from 'react';
 import MyComponent from '../MyComponent';
+
+``` 
 
 ## Descriptive Naming Conventions
 
@@ -645,7 +670,7 @@ functionality.
 
 ### Example
 
-```
+```js
 
 // Good
 const Header = () => {
@@ -659,7 +684,6 @@ const Comp = () => {
 
 ```
 
-
 ## Cascading Style Sheets (CSS)
 
 Domits has a color preset to keep things consistent. --primary-color is our green color (mostly used for guest side) and
@@ -667,8 +691,8 @@ Domits has a color preset to keep things consistent. --primary-color is our gree
 
 Use the global web/src/App.css to apply global constants in styling.
 
-
 // Good
+
 ```
 
 import domits-got-it-going.html
@@ -681,6 +705,7 @@ background-color: var(--domits-green);
 ``` 
 
 // Avoid
+
 ``` 
 
 import domitsGotItGoing.html
@@ -717,6 +742,7 @@ project-specific needs.
 [https://github.com/domits1/Domits/issues/1030](https://github.com/domits1/Domits/wiki/Setting-up-automatic-code-conventions-checks)
 
 }
+
 ```
 
 ## Conclusion
@@ -726,9 +752,3 @@ maintenance in the long run. Developers are encouraged to follow these guideline
 
 Remember, code conventions are meant to be guidelines, and it's essential to maintain flexibility based on
 project-specific needs.
-
-------- needs to be added to the conventions
-
-## Codechecks (automatic IDE)
-
-[Setting up code conventions checks (automatic IDE)](https://github.com/domits1/Domits/wiki/Setting-up-code-conventions-checks-(automatic-IDE))
