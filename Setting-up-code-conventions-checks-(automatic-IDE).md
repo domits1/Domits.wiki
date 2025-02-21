@@ -36,3 +36,7 @@ This guide will enable you to set up your IDE to use the project based code-conv
 ![img](https://github.com/user-attachments/assets/87d993ba-8ca9-43b5-9e47-7fb47e132fe5)
 
 -----------
+
+
+## Conclusion
+Of course you may also run either in the command line, but setting up to check automatically is probably best.
