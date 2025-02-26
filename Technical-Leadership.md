@@ -30,7 +30,7 @@ Team Red
 * Yusuf - Red. [Reservations](https://github.com/domits1/Domits/issues/501), [Check-in](https://github.com/domits1/Domits/issues/1476), [Front Office](https://github.com/domits1/Domits/issues/1477), [Housekeeping](https://github.com/domits1/Domits/issues/446)
 * Alessander - Red. [Messaging](https://github.com/domits1/Domits/milestone/16), Notifications, Unified inbox, Support & AI
 * Stephanie - Red. [App](https://github.com/domits1/Domits/milestone/11), iOS
-* Damian - Red. [Payments](https://github.com/domits1/Domits/wiki/Web-payments), [Channel management](https://github.com/domits1/Domits/wiki/Research-Document-for-channel-management), [Revenue management](https://github.com/domits1/Domits/issues/436), Finance, Fintech & AI
+* Damien - Red. [Payments](https://github.com/domits1/Domits/wiki/Web-payments), [Channel management](https://github.com/domits1/Domits/wiki/Research-Document-for-channel-management), [Revenue management](https://github.com/domits1/Domits/issues/436), Finance, Fintech & AI
 * Sam - Red. Dev Guest/Host Experience.
 * Raman - Red. [QA testing Cypress](https://github.com/domits1/Domits/issues/88), [Reservations](https://github.com/domits1/Domits/issues/501), Rate management, [Messaging](https://github.com/domits1/Domits/milestone/16)
 -
