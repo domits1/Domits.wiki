@@ -10,9 +10,9 @@
 * Sprint 1 Web
 * Sprint 2 App
 * Sprint 3 Web/App
-* Sprint 4 Reviews
-* Sprint 5 Property Management System (PMS)
-* Sprint X API's
-* Sprint X QA Testing/AI
-* Sprint X Revenue Management
-* Sprint X Channel Management
+* Sprint 4 Property Management System (PMS)
+* Sprint 5 Central Reservation Management (CRS)
+* Sprint X Channel Management 
+* Sprint X ...
+* Sprint X 
+* Sprint X 
