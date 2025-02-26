@@ -47,6 +47,7 @@ Team Blue
 * Karim - Blue. [Security](https://github.com/domits1/Domits/wiki/Cyber-Security), Identity, [Compliance](https://github.com/domits1/Domits/issues/761)
 * Tim H. - Blue. UX/UI Design, Product Owner Guest/Host Experience
 * Ken - Blue. UX/UI Designer, Front-end development
+* Jasper - Blue. Technical Client Onboarding. [QA testing](https://github.com/domits1/Domits/issues/88), Cypress, [Pages](https://github.com/domits1/Domits/issues/162)
 
 Dev talent pool support
 * Chant - SysAdmin and Dev Host Experience
