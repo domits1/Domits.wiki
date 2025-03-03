@@ -8,6 +8,16 @@ DevOps (a portmanteau of "Development" and "Operations") is a collaborative appr
 * [Github Workflow](https://github.com/domits1/Domits/wiki/Github:-workflow)
 * [Handling Pull Requests & Checking the build at AWS Amplify](https://github.com/domits1/Domits/wiki/Handling-Pull-Requests-&-Checking-the-Website-Build-at-AWS-Amplify)
 
+**Developer Tools** https://aws.amazon.com/products/developer-tools/
+* AWS CodeCatalyst: https://aws.amazon.com/codecatalyst/
+* AWS CodeBuild: https://aws.amazon.com/codebuild/
+* AWS CodeCommit: https://aws.amazon.com/codecommit/
+* AWS CodeDeploy: https://aws.amazon.com/codedeploy/
+* AWS CodePipeline: https://aws.amazon.com/codepipeline/
+* AWS Device Farm: https://aws.amazon.com/device-farm/
+* AWS CodeStar: https://aws.amazon.com/codestar/
+* AWS CodeGuru: https://aws.amazon.com/codeguru/
+
 ![CI_CD](https://github.com/mostpros1/repository/assets/70891159/d03c3891-eb8d-4ed6-9e29-d4c1ead5d627)
 
 Here are the key aspects of DevOps:
