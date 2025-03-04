@@ -22,17 +22,17 @@ Dev talent pool from 02/2025
 -
 
 Team Red
-* Bekir - Red. Technical vision, Team alignment, SysAdmin, Host Experience ([Onboarding](https://github.com/domits1/Domits/issues/182) & [Dashboard](https://github.com/domits1/Domits/issues/149)), [Channel management](https://github.com/domits1/Domits/wiki/Research-Document-for-channel-management), [Dynamic pricing](https://github.com/domits1/Domits/issues/435), [Marketplace](https://github.com/domits1/Domits/issues/433), [Open API](https://github.com/domits1/Domits/issues/434)
-* Sem - Red. UX/UI design, frontend engineer
-* Sander - Red. App, Android, [Messaging](https://github.com/domits1/Domits/milestone/31), Notifications, Unified inbox, Support & AI
+* Sander - Red. Web/Android App, Technical vision, Team alignment, SysAdmin, ([Host Onboarding](https://github.com/domits1/Domits/issues/182), [PMS](https://github.com/domits1/Domits/issues/149)), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440)
+* Bekir - Red. Web, [PMS](https://github.com/domits1/Domits/issues/149)), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [Pricing](https://github.com/domits1/Domits/issues/505), [Marketplace](https://github.com/domits1/Domits/issues/433), [Open API](https://github.com/domits1/Domits/issues/434)
+* Raman - Red. Web/App, [PMS](https://github.com/domits1/Domits/issues/149)), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [Pricing](https://github.com/domits1/Domits/issues/505)
+* Damien - Red. Web, ([Host Onboarding](https://github.com/domits1/Domits/issues/182), Payments, Finance, Fintech & AI
+* Stephanie - Red. [App Android/iOS](https://github.com/domits1/Domits/milestone/11)
 * Muhammed - Red. [Reservations](https://github.com/domits1/Domits/issues/501), [Check-in](https://github.com/domits1/Domits/issues/1476), [Front Office](https://github.com/domits1/Domits/issues/1477), [Housekeeping](https://github.com/domits1/Domits/issues/446)
 * Etka - Red. [Reservations](https://github.com/domits1/Domits/issues/501), [Check-in](https://github.com/domits1/Domits/issues/1476), [Front Office](https://github.com/domits1/Domits/issues/1477), [Housekeeping](https://github.com/domits1/Domits/issues/446)
-* Yusuf - Red. [Reservations](https://github.com/domits1/Domits/issues/501), [Check-in](https://github.com/domits1/Domits/issues/1476), [Front Office](https://github.com/domits1/Domits/issues/1477), [Housekeeping](https://github.com/domits1/Domits/issues/446)
+* Sem - Red. UX/UI design, Frontend engineer
+* Yusuf - Red. UX/UI design, Frontend engineer
 * Alessander - Red. [Messaging](https://github.com/domits1/Domits/milestone/16), Notifications, Unified inbox, Support & AI
-* Stephanie - Red. [App](https://github.com/domits1/Domits/milestone/11), iOS
-* Damien - Red. [Payments](https://github.com/domits1/Domits/wiki/Web-payments), [Channel management](https://github.com/domits1/Domits/wiki/Research-Document-for-channel-management), [Revenue management](https://github.com/domits1/Domits/issues/436), Finance, Fintech & AI
-* Sam - Red. Dev Guest/Host Experience.
-* Raman - Red. [QA testing Cypress](https://github.com/domits1/Domits/issues/88), [Reservations](https://github.com/domits1/Domits/issues/501), Rate management, [Messaging](https://github.com/domits1/Domits/milestone/16)
+
 -
 
 Team Blue
@@ -40,7 +40,7 @@ Team Blue
 * Hamza H. - Blue. AI Vision, [AI Agents](https://github.com/domits1/Domits/milestone/55)
 * Marijn - Blue. Host Experience ([Onboarding](https://github.com/domits1/Domits/issues/182) & [Dashboard](https://github.com/domits1/Domits/issues/149)), Reporting, BI
 * Kacper - Blue. [Search](https://github.com/domits1/Domits/issues/18), filters, QA, Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142))
-* Ryan - Blue. [Reviews](https://github.com/domits1/Domits/issues/90), [Support](https://github.com/domits1/Domits/issues/1500), [Sustainabilty](https://github.com/domits1/Domits/issues/1311)
+* Ryan - Blue. [DevOps](https://github.com/domits1/Domits/wiki/DevOps), [Reviews](https://github.com/domits1/Domits/issues/90), [Support](https://github.com/domits1/Domits/issues/1500), [Sustainabilty](https://github.com/domits1/Domits/issues/1311)
 * Randy - Blue. [Channel management](https://github.com/domits1/Domits/wiki/Research-Document-for-channel-management)
 * Sebastiaan - Blue. [Security](https://github.com/domits1/Domits/wiki/Cyber-Security), Identity, [Compliance](https://github.com/domits1/Domits/issues/761)
 * Maria - Blue. [QA testing](https://github.com/domits1/Domits/issues/88), Cypress, [Pages](https://github.com/domits1/Domits/issues/162), Features, Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142))
@@ -51,6 +51,7 @@ Team Blue
 
 Dev talent pool support
 * Chant - SysAdmin and Dev Host Experience
+* Sam - Red. Dev Guest/Host Experience.
 * Santosh - Dev Guest Experience
 * Justin - Dev Channel Management for Distribution Host Experience
 * Nick Ryan - Dev AI Travel Assistant Guest Experience
