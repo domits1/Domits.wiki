@@ -36,7 +36,7 @@ Team Red
 -
 
 Team Blue
-* Mortada - Blue. Technical vision, Team alignment, SysAdmin, [PMS](https://github.com/domits1/Domits/issues/149)), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [Revenue management](https://github.com/domits1/Domits/issues/436)
+* Mortada - Blue. Technical vision, Team alignment, SysAdmin, [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [Revenue management](https://github.com/domits1/Domits/issues/436)
 * Hamza H. - Blue. AI Vision, [AI Agents](https://github.com/domits1/Domits/milestone/55), [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440)
 * Marijn - Blue. Host Experience ([Onboarding](https://github.com/domits1/Domits/issues/182), [PMS](https://github.com/domits1/Domits/issues/149)), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), Reporting, BI
 * Kacper - Blue. [Search & filters](https://github.com/domits1/Domits/issues/18), QA, Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142)), [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440)
