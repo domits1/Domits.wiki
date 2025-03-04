@@ -22,7 +22,7 @@ Dev talent pool from 02/2025
 -
 
 Team Red
-* Sander - Red. Web/Android App, Technical vision, Team alignment, SysAdmin, [Host Onboarding](https://github.com/domits1/Domits/issues/182), [PMS](https://github.com/domits1/Domits/issues/149)), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440)
+* Sander - Red. Web/Android App, Technical vision, Team alignment, SysAdmin, [Host Onboarding](https://github.com/domits1/Domits/issues/182), [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440)
 * Bekir - Red. Web, [PMS](https://github.com/domits1/Domits/issues/149)), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [Pricing](https://github.com/domits1/Domits/issues/505), [Marketplace](https://github.com/domits1/Domits/issues/433), [Open API](https://github.com/domits1/Domits/issues/434)
 * Raman - Red. Web/App, [PMS](https://github.com/domits1/Domits/issues/149)), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [Pricing](https://github.com/domits1/Domits/issues/505)
 * Damien - Red. Web, [Host Onboarding](https://github.com/domits1/Domits/issues/182), Payments, Finance, Fintech & AI
