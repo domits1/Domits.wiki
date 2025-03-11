@@ -12,7 +12,7 @@
 
 1. Checken dat de merge -> acceptance gaat (niet naar Main)
 > 1. Kijken welke bestanden veranderd zijn.
-> 2. 
+> 2. Code regels overzien en kijken dat er niet onverwachte plekken iets veranderd is.
 3. Wanneer je de pull request Accepteerd, hou **Amplify** in de achtergrond draaiend om de build in de gaten te houden.
 4. Als de build in **Amplify** faalt, graag gelijk erin duiken
 
