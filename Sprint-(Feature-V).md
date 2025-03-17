@@ -4,20 +4,20 @@
 * ...
 
 **Sprint duration:**
-* x-month-2024 2024 until x-month-2024 (2 weeks)
+* x-month-year until x-month-year (2 weeks)
 
 **Sprint planning meeting & goal:**
-* Monday x-month-2024
+* Monday x-month-year
 * Introduce sprint goal
 * Determine together which backlog items are included (issues)
 * Division of tasks based on issues (Github Projects)
 * Define definition of done
 
 **Sprint review:**
-* x-month-2024
+* Monday x-month-year
 * Duration review = 60 to 120 minutes
 * All stakeholders present
-* ++ Here we demonstrate what's done, what's not, why and determine future adaptations++
+* ++ Here we demonstrate what's done, what's not, why, major blockers, risks and determine future adaptations++
 * ...
 
 **Sprint retrospective:**
@@ -28,16 +28,7 @@
 * [All milestones](https://github.com/domits1/Domits/milestones?direction=asc&sort=title&state=open) 
 
 **Responsibilities team**
-* Santosh Kakkar - Product Owner, Fullstack web/app dev, UX/UI Design
-* Chant Balci - Product Owner, Fullstack web/app dev, UX/UI Design
-* Jiaming Yan - Head of engineering
-* Justin Chan - Head of AI 
-* Nick Ryan - Fullstack web/app dev, AI 
-* Tasnim Kabir - Fullstack web/app dev
-* Fejsal Aziz - Fullstack web/app dev
-* Alessander Anthony - Fullstack web/app dev
-* Robin van Dijk - Cyber security
-* Mohamed Dinle - SysOps administrator
+* https://github.com/domits1/Domits/wiki/Technical-Leadership
 
 **Sprint issues backlog**
 * [Web Github projects](https://github.com/orgs/domits1/projects/4)
