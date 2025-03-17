@@ -29,7 +29,7 @@
 * [All milestones](https://github.com/domits1/Domits/milestones?direction=asc&sort=title&state=open) 
 
 **Responsibilities team**
-https://github.com/domits1/Domits/wiki/Technical-Leadership
+* https://github.com/domits1/Domits/wiki/Technical-Leadership
 
 
 **Sprint issues backlog**
