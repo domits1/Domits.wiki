@@ -1,7 +1,7 @@
-**Domits Sprint (Property Care (Mostpros))**
+**Domits Sprint (Housekeeping (Mostpros))**
 
 **Sprint goal:**
-* [Property Care (Mostpros) Milestone](https://github.com/domits1/Domits/milestone/41)
+* [Housekeeping (Mostpros) Milestone](https://github.com/domits1/Domits/milestone/41)
 
 **Sprint duration:**
 * x-month-year until x-month-year (2 weeks)
@@ -14,10 +14,10 @@
 * Define definition of done
 
 **Sprint review:**
-* x-month-2024
+* Monday x-month-year
 * Duration review = 60 to 120 minutes
 * All stakeholders present
-* ++ Here we demonstrate what's done, what's not, why and determine future adaptations++
+* ++ Here we demonstrate what's done, what's not, why, major blockers, risks and determine future adaptations++
 * ...
 
 **Sprint retrospective:**
