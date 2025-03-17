@@ -1,1 +1,1 @@
-Web booking & availability
+Web booking & availability calendar
