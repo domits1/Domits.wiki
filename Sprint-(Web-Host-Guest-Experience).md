@@ -1,4 +1,4 @@
-**Domits Sprint (Web Host/Guest Experience)**
+**Domits Sprint 11 (Web Host/Guest Experience)**
 
 **Sprint goal:**
 * [Web: Host Experience (Onboarding + Dashboard)](https://github.com/domits1/Domits/milestone/23)
@@ -18,7 +18,7 @@
 * 13 april 2024
 * Duration review = 60 to 120 minutes
 * All stakeholders present
-* ++ Here we demonstrate what's done, what's not, why and determine future adaptations++
+* ++ Here we demonstrate what's done, what's not, why, major blockers, risks and determine future adaptations++
 * ...
 
 **Sprint retrospective:**
