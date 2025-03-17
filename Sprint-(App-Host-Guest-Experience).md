@@ -5,17 +5,17 @@
 * [App: Guest Experience (Booking Engine + Dashboard)](https://github.com/domits1/Domits/milestone/26)
 
 **Sprint duration:**
-* 21 October 2024 until XX November 2024 (2 weeks)
+* x-month-year until x-month-year (2 weeks)
 
 **Sprint planning meeting & goal:**
-* Monday 21 October
+* Monday x-month-year
 * Introduce sprint goal
 * Determine together which backlog items are included (issues)
 * Division of tasks based on issues (Github Projects)
 * Define definition of done
 
 **Sprint review:**
-* 7 October 2024
+* Monday x-month-year
 * Duration review = 60 to 120 minutes
 * All stakeholders present
 * ++ Here we demonstrate what's done, what's not, why and determine future adaptations++
@@ -29,19 +29,7 @@
 * [All milestones](https://github.com/domits1/Domits/milestones?direction=asc&sort=title&state=open) 
 
 **Responsibilities team**
-* Chant Balci - SysAdmin and Dev Host Experience
-* Santosh Kakkar - Dev Guest Experience
-* Tim Hart - Product Owner Guest/Host Experience
-* Justin Chan - Dev Channel Management for Distribution Host Experience
-* Nick Ryan - Dev AI Travel Assistant Guest Experience
-* Fejsal Aziz - Dev AI Assistant Host Experience
-* Sam Siu - QA Testing Dev Guest/Host Experience
-* Alessander Anthony - QA Testing Dev Guest/Host Experience
-* Roozbeh Kouchaki - Dev Revenues Host Experience
-* Robin van Dijk - Dev Cyber security
-* Mohamed Dinle - Dev Regulatory Compliance Host Experience
-* Robert Hopman - Dev Advisor
-* Jiaming Yan - Dev support, Property Management (Host/Guest experience, listings, calendar, reservations, payments, messaging, reviews)
+* https://github.com/domits1/Domits/wiki/Technical-Leadership
 
 **Sprint issues backlog**
 * [Web Github projects](https://github.com/orgs/domits1/projects/4)
