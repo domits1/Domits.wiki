@@ -8,7 +8,7 @@
 * 17 march 2024 until 13 april 2024 (4 weeks)
 
 **Sprint planning meeting & goal:**
-* Monday 19 march
+* Wednesday 19 march
 * Introduce sprint goal
 * Determine together which backlog items are included (issues)
 * Division of tasks based on issues (Github Projects)
