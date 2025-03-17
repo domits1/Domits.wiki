@@ -16,10 +16,10 @@
 * Define definition of done
 
 **Sprint review:**
-* x-month-2024
+* Monday x-month-year
 * Duration review = 60 to 120 minutes
 * All stakeholders present
-* ++ Here we demonstrate what's done, what's not, why and determine future adaptations++
+* ++ Here we demonstrate what's done, what's not, why, major blockers, risks and determine future adaptations++
 * ...
 
 **Sprint retrospective:**
