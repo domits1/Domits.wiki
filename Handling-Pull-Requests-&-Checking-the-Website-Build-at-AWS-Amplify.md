@@ -2,19 +2,17 @@
 
 ## Creating a Pull Request
 
-Ensure Your Branch is Up-to-Date:
+Ensure Your **OWN** Branch `<your-feature-branch>` is Up-to-Date:
 
-`git checkout acceptance`
+```git checkout <your-feature-branch>```
 
-`git pull`
+`git pull origin acceptance` # Fetch the latest changes from acceptance
 
-`git checkout <your-feature-branch>`
-
-`git pull origin acceptance`
+```$git merge origin acceptance```  # Merge acceptance into your branch
 
 Push Your Changes:
 
-`git push`
+`git push origin <your-feature-branch>`
 
 ## Open a Pull Request:
 
