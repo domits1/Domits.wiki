@@ -12,6 +12,7 @@
 * Familiarize yourself with our [code-conventions.](https://github.com/domits1/Domits/wiki/Code-conventions)
 * Set up [code convention-checkers prettier&ESLint](https://github.com/domits1/Domits/wiki/Setting-up-code-conventions-checks-(automatic-IDE)) in your IDE. 
 * Understand the code pipeline
+* Improve [programming](https://github.com/domits1/Domits/wiki/Programming)
 
 Other subjects to understand:
 * [Domain Driven Design (DDD)](https://en.wikipedia.org/wiki/Domain-driven_design)
