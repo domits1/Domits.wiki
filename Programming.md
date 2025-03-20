@@ -1,7 +1,9 @@
 Programming
 
 * [Visual role-based and skill-based roadmaps for onboarding engineers](https://roadmap.sh/roadmaps)
-* Visual onboarding [frontend](https://roadmap.sh/frontend), [backend](https://roadmap.sh/backend), [fullstack](https://roadmap.sh/full-stack), [engineering manager](https://roadmap.sh/engineering-manager), [system design](https://roadmap.sh/system-design) ... 
+* Visual onboarding [frontend](https://roadmap.sh/frontend), [backend](https://roadmap.sh/backend), [fullstack](https://roadmap.sh/full-stack), [engineering manager](https://roadmap.sh/engineering-manager),  ... 
+* [Javascript](https://roadmap.sh/javascript), [React](https://roadmap.sh/react), [Node.js](https://roadmap.sh/nodejs)
+* [Software design architecture](https://roadmap.sh/software-design-architecture), [system design](https://roadmap.sh/system-design)
 * [Code conventions](https://github.com/domits1/Domits/wiki/Code-conventions)
 * [Documentation standards](https://github.com/domits1/Domits/wiki/Documentation-standards)
 * [CSS Guide](https://github.com/domits1/Domits/wiki/CSS-Guide)
