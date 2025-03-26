@@ -15,6 +15,7 @@ De enige mensen in het bedrijf die mogen reviewen zijn:
 - Sebastiaan
 - Ryan
 - Sander
+- Marijn
 
 ## Pull request aanmaken
 1. Eerst altijd Acceptance pullen
