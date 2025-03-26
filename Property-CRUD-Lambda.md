@@ -21,5 +21,5 @@ For this functinoality, we implement a 'Layered-architecture' or 'Three-Tiered-A
 We use this architecture as it's generally the easiest to learn and implement while it also enforces you to implement correct Object Oriented Programming.
 
 # Sequence
-The following sequence diagram shows the rough flow of the Create functionality (View in light-mode or open in new tab).
-![Create-Property-Sequence-Diagram](https://github.com/user-attachments/assets/13b1db88-2d90-4c44-9c1e-350a74dd8dd6)
+The following sequence diagram shows the rough flow of the Create functionality.
+![afbeelding](https://github.com/user-attachments/assets/f5512f69-5b14-494f-a690-332b9d04871e)
