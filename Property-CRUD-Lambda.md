@@ -19,3 +19,7 @@ See: Lambda function PropertyHandler directory business/service/propertyBuilder.
 For this functinoality, we implement a 'Layered-architecture' or 'Three-Tiered-Architecture'. This refers to the 3 layers of the system, this being the: controller-, business- and data-layer. Each layer has its own task and responsibility. The controller-layer being the top layer of the system receives the requests, retrieves the data from the request and returns a response. The business-layer being the second layer of the system is for business logic, this layer validates all given data and compares given data to data we have in our database. Finally the data-layer is responsible for all database interactions, it retrieves, updates, deletes and saves data to the database.
 
 We use this architecture as it's generally the easiest to learn and implement while it also enforces you to implement correct Object Oriented Programming.
+
+# Sequence
+The following sequence diagram shows the rough flow of the Create functionality (View in light-mode or open in new tab).
+![Create-Property-Sequence-Diagram](https://github.com/user-attachments/assets/13b1db88-2d90-4c44-9c1e-350a74dd8dd6)
