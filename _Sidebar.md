@@ -70,6 +70,7 @@
   * [Web Guest AI Agent](https://github.com/domits1/Domits/wiki/AI-travel-Agent-and-customer-support)
 * **Web Host Operations**
   * [Web Host experience](https://github.com/domits1/Domits/wiki/Web-host-experience)
+  * [Lambda architecture and structure](https://github.com/domits1/Domits/wiki/Property-CRUD-Lambda)
   * [Web Availability Calendar](https://github.com/domits1/Domits/wiki/Web-booking-&-availability)
   * Web Bookings (Reservations)
   * [Web Bookings (Reservations with delayed paying)](https://github.com/domits1/Domits/wiki/Web-reservations-with-delayed-paying)
