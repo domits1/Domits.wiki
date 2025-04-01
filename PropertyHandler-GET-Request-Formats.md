@@ -25,7 +25,7 @@
 }
 ```
 
-## Get all properties from a host
+## Get all your own properties
 ```json
 {
     "method": "GET",
