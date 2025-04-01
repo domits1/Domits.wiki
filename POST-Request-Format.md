@@ -1,4 +1,5 @@
-`{
+```json
+{
     "headers": {
         "Authorization": "String",
         "Content-Type": "String"
@@ -102,4 +103,5 @@
             "fourWheelDrive": "Boolean"
         }
     }
-}`
+}
+```
