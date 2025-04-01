@@ -28,4 +28,5 @@ The following sequence diagram shows the rough flow of the Create functionality.
 As there are many different HTTP methods implemented in the PropertyHandler lambda function, each method requires its own format. We need these formats to check what method is being requested and what response we should give the user. The methods require the following formats:
 
 POST: https://github.com/domits1/Domits/wiki/PropertyHandler-POST-Request-Format
+
 GET: https://github.com/domits1/Domits/wiki/PropertyHandler-GET-Request-Formats
