@@ -72,6 +72,7 @@
   * [Web Host experience](https://github.com/domits1/Domits/wiki/Web-host-experience)
   * [Web Host property backend](https://github.com/domits1/Domits/wiki/Property-CRUD-Lambda)
     * [POST Request Format](https://github.com/domits1/Domits/wiki/PropertyHandler-POST-Request-Format)
+    * [GET Request Formats](https://github.com/domits1/Domits/wiki/PropertyHandler-GET-Request-Formats)
   * [Web Availability Calendar](https://github.com/domits1/Domits/wiki/Web-booking-&-availability)
   * Web Bookings (Reservations)
   * [Web Bookings (Reservations with delayed paying)](https://github.com/domits1/Domits/wiki/Web-reservations-with-delayed-paying)
