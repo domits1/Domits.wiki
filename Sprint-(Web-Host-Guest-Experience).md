@@ -5,17 +5,17 @@
 * [Web: Guest Experience (Booking Engine + Dashboard)](https://github.com/domits1/Domits/milestone/22)
 
 **Sprint duration:**
-* 17 march 2024 until 13 april 2024 (4 weeks)
+* 2 april 2024 until 16 april 2024 (2 weeks)
 
 **Sprint planning meeting & goal:**
-* Wednesday 19 march
+* Wednesday 2 april
 * Introduce sprint goal
 * Determine together which backlog items are included (issues)
 * Division of tasks based on issues (Github Projects)
 * Define definition of done
 
 **Sprint review:**
-* 13 april 2024
+* 16 april 2024
 * Duration review = 60 to 120 minutes
 * All stakeholders present
 * ++ Here we demonstrate what's done, what's not, why, major blockers, risks and determine future adaptations++
