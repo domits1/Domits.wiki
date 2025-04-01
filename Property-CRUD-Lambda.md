@@ -23,3 +23,8 @@ We use this architecture as it's generally the easiest to learn and implement wh
 # Sequence
 The following sequence diagram shows the rough flow of the Create functionality.
 ![afbeelding](https://github.com/user-attachments/assets/f5512f69-5b14-494f-a690-332b9d04871e)
+
+# Request formats
+As there are many different HTTP methods implemented in the PropertyHandler lambda function, each method requires its own format. We need these formats to check what method is being requested and what response we should give the user. The methods require the following formats:
+
+POST:
