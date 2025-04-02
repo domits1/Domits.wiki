@@ -75,7 +75,7 @@
     * [POST Request Format](https://github.com/domits1/Domits/wiki/PropertyHandler-POST-Request-Format)
     * [GET Request Formats](https://github.com/domits1/Domits/wiki/PropertyHandler-GET-Request-Formats)
   * [Web Availability Calendar](https://github.com/domits1/Domits/wiki/Web-booking-&-availability)
-  * Web Bookings (Reservations)
+  * [Web Booking & reservation backend](https://github.com/domits1/Domits/wiki/Web-booking-&-reservation-CRUD-Lambda)
   * [Web Bookings (Reservations with delayed paying)](https://github.com/domits1/Domits/wiki/Web-reservations-with-delayed-paying)
   * [Web Messaging](https://github.com/domits1/Domits/wiki/Web-chat)
   * Web Rate management (pricing)
