@@ -79,7 +79,7 @@
   * [Web Booking & reservation backend](https://github.com/domits1/Domits/wiki/Web-booking-&-reservation-CRUD-Lambda)
   * [Web Bookings (Reservations with delayed paying)](https://github.com/domits1/Domits/wiki/Web-reservations-with-delayed-paying)
   * [Web Messaging](https://github.com/domits1/Domits/wiki/Web-chat)
-  * Web Rate management (pricing)
+  * [Web Rate management (pricing)](https://github.com/domits1/Domits/wiki/Web-Rate-management-(pricing))
   * Web Housekeeping
   * Web Front office
   * [Web Reviews](https://github.com/domits1/Domits/wiki/Web-reviews)
