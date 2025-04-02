@@ -1,5 +1,5 @@
-[Rate management (pricing)](https://github.com/domits1/Domits/issues/505)
-[AI dynamic pricing](https://github.com/domits1/Domits/issues/435)
+* [Rate management (pricing)](https://github.com/domits1/Domits/issues/505)
+* [AI dynamic pricing](https://github.com/domits1/Domits/issues/435)
 ---
 
 # Core functionality
