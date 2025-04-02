@@ -1,8 +1,13 @@
 # Core functionality
-...
+The CRUD is responsible for 4 tasks, which are:
+1. Make bookings and put them in the database 
+2. Read bookings for host dashboard
+3. Read bookings for guest dashboard
+4. Remove bookings for host dashboard
+All API requests will go through this lambda function, and that will determine which function is suited for which task.
 
 # Security
-...
+Authorization will be implemented, and there will be an check to see if data is being handled correctly, incorrect data will return a 400.
 
 # Design pattern
 ...
