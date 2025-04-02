@@ -85,6 +85,7 @@
   * Web Reporting
   * [Web Revenue](https://github.com/domits1/Domits/wiki/Web-revenue-management)
   * [Web Channel management research](https://github.com/domits1/Domits/wiki/Research-Document-for-channel-management)
+  * [Web Channel management backend](https://github.com/domits1/Domits/wiki/Channel-Management-for-distribution-backend-CRUD-Lambda)
   * [Web Finance](https://github.com/domits1/Domits/wiki/Web-reporting-and-accounting-automation)
   * Web Business intelligence
   * Web Compliance
