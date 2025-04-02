@@ -10,7 +10,10 @@
 # Architectural pattern
 ...
 
-# Sequence
+# Class diagram
+...
+
+# Sequence diagram
 ...
 
 # Request formats
