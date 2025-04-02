@@ -5,7 +5,7 @@
 * [Web: Guest Experience (Booking Engine + Dashboard)](https://github.com/domits1/Domits/milestone/22)
 
 **Sprint duration:**
-* 2 april 2024 until 16 april 2024 (2 weeks)
+* 2 april 2024 until 16 april 2024 (1 - 4 weeks)
 
 **Sprint planning meeting & goal:**
 * Wednesday 2 april
