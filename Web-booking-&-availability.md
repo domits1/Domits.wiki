@@ -1,1 +1,22 @@
-Web booking & availability calendar
+Web availability & booking calendar
+
+# Core functionality
+...
+
+# Security
+...
+
+# Design pattern
+...
+
+# Architectural pattern
+...
+
+# Class diagram
+...
+
+# Sequence diagram
+...
+
+# Request formats
+...
