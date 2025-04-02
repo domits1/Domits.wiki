@@ -16,6 +16,7 @@
   * [Scripting](https://github.com/domits1/Domits/wiki/Scripting)
   * [Agile Scrum](https://github.com/domits1/Domits/wiki/Agile-Scrum)
   * [Developer Experience (DX)](https://github.com/domits1/Domits/wiki/Developer-Experience-(DX))
+  * [Domain model](https://github.com/domits1/Domits/wiki/Domain-model)
  
 * **Tools**
   * [Database schema design](https://github.com/domits1/Domits/wiki/Database-schema-design)
