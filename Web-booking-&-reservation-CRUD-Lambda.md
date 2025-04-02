@@ -1,3 +1,6 @@
+# Core information
+For naming concerns, we refer to reservations in the front-end and booking in the back-end. 
+
 # Core functionality
 The CRUD is responsible for 4 tasks, which are:
 1. Make bookings and put them in the database 
