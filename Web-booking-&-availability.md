@@ -1,4 +1,3 @@
-Web availability & booking calendar
 [Main availability & booking calendar issue](https://github.com/domits1/Domits/issues/36)
 
 # Core functionality
