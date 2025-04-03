@@ -25,7 +25,9 @@ We use this architecture as it's generally the easiest to learn and implement wh
 
 # Sequence diagram
 The following sequence diagram shows the rough flow of the Create functionality.
-![afbeelding](https://github.com/user-attachments/assets/f5512f69-5b14-494f-a690-332b9d04871e)
+![mermaid-flow-1x](https://github.com/user-attachments/assets/82199907-b8c3-4dea-8c18-70956394265a)
+
+MermaidFlow: https://github.com/domits1/Domits/wiki/PropertyHandler-Create-Method-Sequence-Diagram-Mermaid-Flow
 
 # Request formats
 As there are many different HTTP methods implemented in the PropertyHandler lambda function, each method requires its own format. We need these formats to check what method is being requested and what response we should give the user. The methods require the following formats:
