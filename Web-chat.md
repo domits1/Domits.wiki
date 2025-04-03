@@ -13,6 +13,13 @@ The Chat component is a React functional component that serves as a chat interfa
   *   GraphQL Operations: Queries, mutations, and subscriptions for interacting with the GraphQL API.
   *   React Router: For navigation and handling URL parameters.
 
+## Sequence Diagram
+
+![Sequence diagram Web messaging drawio (1)](https://github.com/user-attachments/assets/e99aadaf-2086-4980-b511-857f6d40ab60)
+
+
+
+
 ## State Variables
 
   *   chats: Stores the list of chat messages.
