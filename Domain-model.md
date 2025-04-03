@@ -1,3 +1,6 @@
+# Class diagram
+...
+
 1. User (Abstract Entity)
 Attributes:
 
@@ -195,6 +198,10 @@ Explanation:
 * Payment is linked to a Booking, where payments are made for the booked property.
 
 * Availability keeps track of when a Property is available for guests.
+
+
+# Sequence diagram
+...
 
 * Domain model
 * https://en.wikipedia.org/wiki/Domain_model
