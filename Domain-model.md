@@ -1,5 +1,3 @@
-# Class diagram
-...
 
 1. User (Abstract Entity)
 Attributes:
@@ -199,9 +197,14 @@ Explanation:
 
 * Availability keeps track of when a Property is available for guests.
 
+# Class diagram
+...
+
 
 # Sequence diagram
 ...
+
+# Others
 
 * Domain model
 * https://en.wikipedia.org/wiki/Domain_model
