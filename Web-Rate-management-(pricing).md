@@ -22,7 +22,8 @@
 
 
 # Sequence diagram
-...
+
+![image](https://github.com/user-attachments/assets/94f081d2-ec28-4aff-bcbf-6dc88af33f8b)
 
 # Request formats
 ...
