@@ -57,3 +57,17 @@ POST Request example:
   }
 }
 ```
+GET Request example:
+```
+{
+  "httpMethod": "GET",
+  "readType": "propertyId",
+  "headers": {
+    "Authorization": "token!"
+  },
+  "queryStringParameters": {
+    "id": "123",
+    "name": "test"
+  }
+}
+```
