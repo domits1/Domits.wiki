@@ -16,7 +16,7 @@
 ...
 
 # Class diagram
-![image](https://github.com/user-attachments/assets/faf13e3b-bfa1-4bc1-8b84-4f867ebdb603)
+![image](https://github.com/user-attachments/assets/d91265cf-dcb4-4d84-8ab3-173bf33682d2)
 
 
 # Sequence diagram
