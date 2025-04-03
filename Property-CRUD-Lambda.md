@@ -21,7 +21,10 @@ For this functinoality, we implement a 'Layered-architecture' or 'Three-Tiered-A
 We use this architecture as it's generally the easiest to learn and implement while it also enforces you to implement correct Object Oriented Programming.
 
 # Class diagram
-...
+The following class diagram shows all property entities and how they are connected. (User refers to the user in Cognito)
+![mermaid-flow-1x(1)](https://github.com/user-attachments/assets/73c7fa0a-0c72-4f82-889b-9743f4e29d60)
+
+MermaidFlow: https://github.com/domits1/Domits/wiki/Property-Class-Diagram-MermaidFlow
 
 # Sequence diagram
 The following sequence diagram shows the rough flow of the Create functionality.
