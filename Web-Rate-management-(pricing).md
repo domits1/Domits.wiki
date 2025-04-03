@@ -22,7 +22,8 @@
 
 
 # Sequence diagram
-![image](https://github.com/user-attachments/assets/e2e0c12e-60d5-47da-9c05-098852ef38c3)
+![image](https://github.com/user-attachments/assets/fd10b09a-b410-4411-b10b-9b1788f33dcc)
+
 
 
 
