@@ -1,5 +1,5 @@
 # Core information
-For naming concerns, we refer to reservations in the front-end and booking in the back-end. 
+For naming concerns, we refer to reservations in the front-end and booking in the back-end. In the lambda function, both keywords booking and reservations are used, but that has to be one name to ensure naming consistency. This will be changed, to only have the word booking in it.
 
 Main issue: [#501](https://github.com/domits1/Domits/issues/501)
 # Core functionality
