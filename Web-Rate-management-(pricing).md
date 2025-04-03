@@ -17,6 +17,7 @@
 
 # Class diagram
 ![image](https://github.com/user-attachments/assets/544a0866-80f3-45c7-8bc9-c1b095f093be)
+![image](https://github.com/user-attachments/assets/c174a087-c1a0-45cc-9afa-5e83f0374538)
 
 
 
