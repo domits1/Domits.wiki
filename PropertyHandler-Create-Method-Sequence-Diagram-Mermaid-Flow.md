@@ -1,4 +1,4 @@
-`sequenceDiagram
+    sequenceDiagram
     participant index.js
     participant controller
     participant authManager
@@ -52,4 +52,3 @@
 
     controller -->> index.js: Responds with status code 200 and "Property created."
     deactivate controller
-`
