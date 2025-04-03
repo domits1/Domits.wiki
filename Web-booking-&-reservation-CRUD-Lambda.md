@@ -8,7 +8,8 @@ The CRUD is responsible for 4 tasks, which are:
 2. Read bookings for host dashboard
 3. Read bookings for guest dashboard
 4. Remove bookings for host dashboard
-All API requests will go through this lambda function, and that will determine which function is suited for which task.
+
+All API requests will go through this lambda function (General-Bookings-CRUD-Bookings-develop), and that will determine which function is suited for which task.
 ...
 
 # Security
