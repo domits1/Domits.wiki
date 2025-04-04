@@ -39,15 +39,23 @@ Ask for the login details to the Domits AWS account. Once you have the credentia
 If this fails, try removing the folders named amplify and rerun the command. If the command succeeded you will be directed to the AWS login page (or if already logged in, then you will most likely be directed into the confirm page).
 
 After you have logged in to AWS, go back to your Code editor and you will be proceeded to the following steps:
-* Choose your default editor: Select None.
-* Choose the type of app that you're building: Javascript.
-* What type of Javascript framework are you using: react
-* Source directory path: src
-* Distribution Directory Path: Leave this as it is(just click enter)
-* Build Command: Leave this as it is. (just click enter)
-* Start Command: Leave this as it is. (just click enter)
-* Do you plan on modifying this backend: no
 
+
+    1. Choose your default editor: Select None.
+
+    2. Choose the type of app that you're building: Javascript.
+    
+    3. What type of Javascript framework are you using: react
+    
+    4. Source directory path: src
+    
+    5. Distribution Directory Path: Leave this as it is(just click enter)
+    
+    6. Build Command: Leave this as it is. (just click enter)
+    
+    7. Start Command: Leave this as it is. (just click enter)
+    
+    8. Do you plan on modifying this backend: no
 
 ### Starting the application
 
