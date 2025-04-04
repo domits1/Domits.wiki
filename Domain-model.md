@@ -5,7 +5,7 @@
 
 
 # Sequence diagram
-...
+![image](https://github.com/user-attachments/assets/d078d517-df55-4cd4-b178-eb058f4db1e3)
 
 # Others
 
