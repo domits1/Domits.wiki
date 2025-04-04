@@ -26,6 +26,120 @@ The Chat component is a React functional component that serves as a chat interfa
 [Sequence diagram edit link](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Sequence%20diagram%20Web%20messaging.drawio&dark=auto#R%3Cmxfile%3E%3Cdiagram%20name%3D%22Page-1%22%20id%3D%22YVmFtqAlZWMOuMCPK-ok%22%3E7R1Zc5s4%2BNd4pn1YD0Kcj4l77rTbzmZm%2B4xBsZlilAW5SffXrzCHjT75IkYIJ31IsQwf%2BLtPMcGz1dPHLHhYfqURSSamET1N8LuJaZqOafP%2FipXf5QrCPi5XFlkcVWvbhbv4P1ItGtXqOo5I3jqRUZqw%2BKG9GNI0JSFrrQVZRh%2Fbp93TpH3Xh2BBwMJdGCRw9UccsWW56pnudv0TiRfL%2Bs7I8ctvVkF9cvVL8mUQ0cedJfx%2BgmcZpaw8Wj3NSFJgr8ZLed2HPd82D5aRlJ1yAU7zP29%2FfHuP%2Fv6Qezhc%2FfP01frDrKjxK0jW1S%2Bunpb9rlGQ0XUakQKKMcG3j8uYkbuHICy%2BfeRU52tLtkr4J8QPK3AkY%2BRp74Oi5udzxiF0RVj2m59SXeBUCKtZpv78uMW%2FXSN1uYP7BtNBRfNFA3qLFn5QYeYMLCGApI9rkjOAKU7ih%2BJwvUpuQkYzjo8CEzFnpy%2FBnCTfaR6zmKb8lDlljK52TrhJ4kXxBaMCRumaJXFKZg2DG5dBMxLwbEI0YwmWnb6Q7BznRJJGN4VM808pTfnibRTkyw1rojbS2jybs4z%2BbOTXbPBHIiD8R7G3y4US9NRrGUkCFv9qg5fhrLrDdxrzG2%2BJ49ot4liWgPacrrOQVFftSv0RQAgJgFiQLQgDgDYkbH52d6q6r1TdEgM71tS3TR9xw4iw7aM2aUT9dSqNsWNPjWHJ7OlIZn77DQYPsac3JD%2FYtmDqkN2RBSAktfT3z6J%2FmAR5HoeHqK67KCPPaiO8q4LG9hFAPVOuZpQd0t1S%2BjMvniAM6YpGwcZlEcnJHQ%2FWJmBQeTAhpxDJJK7NKo6i4nKpDykj%2F%2FP8G3%2BPSOwwCJJxCO7NjTQvLSUtDaq7yGDctlGm19Wn8Y4A6ltkYND0JVjNowBQU3XohHFbmdiQ5T2lHG9JlUucLiabkP0%2BzlaVeuGP4ASrAiXl3%2BZjOs%2Brz0mhcKL4Fz9cFIc8JGJByDaxdRHom8b6oXiitARefZfERaRWXsx%2FxM71I9RpgjdvWhKdppbC9kuz%2FNgXaCC6Wif7bKI%2BVOyzIRhxvwtYMA9yMrgis1HbeA%2BuyGAcO8tIwEje0jVzwh4JKfRPlSAygjTifz9RSbZIe22DRQ%2FKHdyD6jHOvI%2BTZEaTImvHweB7LyRh2MSfO9%2FMPduyx5mAEO0HNrrqLusIoL51lyzgLG38Pd086JYjnH%2FXRY79NixJeFOgcTF%2Fwx%2BY39tAhlkeGG9LL6M6u3YS3ny%2BLwS78VrydRgSwtnm7Y5TUd5zrF6FmAjGEjGXJdx7E%2FP6Zs%2Bg7pasB6lLksLYXQkdBXWNJQGvo5SMsG5ySFtfg28opOGwWC05OcQVaSkC6lm%2F1pTaId1ftOXqxIXnswoi6CtqLyemkCzHktKXYoUHo6ibhKMqLZlxvzeOdKnI%2BhJ09VaP9SB3HlIsysoNpVAeeHC9yg2di4pDVxvcE8IA5RGr4BHLhARJaItEz%2FlyUqJhbwcWVYlM9cpUSW9tBx6MJMpo3eDuZBPHC2gbVaOHq1mjR20q9NLeQyllVwjJ7a4uo%2BtaU9uRS5eqKjB0%2BH%2BQeU7DnwTKkGrVg5r0lSY5RV9TL%2BZo00TZwjlYDgsWdmvTe3aUBUAZAqS%2BBUZDE42Q57bthSwfJBOU%2FiQFlhEPScoVJBJcgTE5wqd18vtcLvdtAEstk8Pg9tsDSTf5A5LnwWJTRGHBHNBU%2B0yCSKam9jpYhcSHRT1NehN83czvWHsWfX9IzeTXeHt2zyKEpFgvndC0qFxIxOYC4zTbC1qgLldyrZ%2Fg5RhfZJiCxbS7W1%2FU2IQtMKVsjgwYlVU5ho3dLdL6j3ujNO1NMCSWLKWktkvBgG69Np01CGtmh5uYa3SGGBnOoGrKMkQD2nlKCIBS3c9hnDD%2BpVxULKFQaJ6Y0%2B9xEtE4b6DqGqyxKfQCmv4zrLHY09YULpUxOgw7bjiJFpt4mC25gTDWOber%2FIkmzVhzTNPP0QhtMyCdbUMBUmxtoNd%2FR5LKGapQXrY4jA3bruBoYlnsoNYRkgwXXbm2coXZFIwvl7gDCda%2BdRV6cQ1cIJrAnYeUREsDIPVOPRNQ728OMya%2FNgnX2TIoHncZ54xWsj4qdcfjWncqCJtsHEZpyyOSzIY9U2RGNeMHuN7qmh0Ekggg9S4%2FsOp0ZfIjIFiWOFEsPRefJhuX9IAWBRHVJzeD%2BEcA9S48MJ7nwrPO0lp0EroYn8x4VnvLDlvmYltqRQYmBK6sfw3ZYsw%2BcAMb6nMMbXwdbNxGtN0wp%2BtGNhzS4D1sSDJadseJudOuMD69xRErNCrIPGVXqeKSDnldd3DpCC4tx3j3TKaY7mnIp0pQJONdmrSaIOD%2BDF3jqnlbL4txSo3LHLbZ00OXajeRgFItMC%2BujRF5luC6dd0swwRlfuXUg7HpB8LCpbAFxLZiU0IE29iMzncQaci169Tf%2FecC5Ypk44A9aleNdzIBjDu8LdJyT86TbNGg45OmYV%2Bq3wKCUt1vYWrY%2FMg92D2tcjsEdqUZSdH3vZy01HKo6Wg2x5l5FGdKh7MRllUNe9ybZda2uNezLwuUB9l4gdKNChA%2BL5C5tgw958m24samP6116fkRieBZyYD1vpclLFjWVa7J6PuPPLGDQpavx45SAXoNAq3OQaBYHwOQepcWGASC5HC5AWlGggIci1djzBd7guXBEstjqs0XY1mH8OumYMedCFvYYEAyzqu2yo97DEBfxC6OnphS6Fpw28r1Pki9K9TzSqlXaQ49f4pRRwKCLinV%2FexYUi5lNCMSkxjty8npr0RFe2hJJkEU28Oai14W4m1J4Vo14l9eV7Sosmwx39ZZXwFIfesr64UnMEzR%2BnTdb2obfO2D1DspYerirnoRhKAAw7E2HG7pfrBJFyvVf1rO6%2BrjjHd%2FrY0ISbVA6fg2UOQhYWNN2VsIJPQF8wIXrKBquP%2Boadh7XidyDE9iDu2CmgLiSZ%2F9AAvOaovb0IV564SarJ6F%2BRJ1w%2Fk0RpuS3XcEhKAU7wjYtLdppVuQsFWTdaJuAS12lxMW%2B7wo7Mq9kCKwalGocw8%2BgKQ8JWjDCG22ZyZ%2FVHMspoXb%2Ft3gcyz2ecOq1y5DlmVMLavN%2FF27jbeb6w%2FVbVy%2FV%2FaVuBscORd6oXrxDm%2BnPaJ0ucl%2B%2FjGjRS1yezq358uvNCLFGf8D%3C%2Fdiagram%3E%3C%2Fmxfile%3E)
 
 
+# Front-end Architecture
+
+## Overview
+
+This section will go into detail about the structure of the front-end messaging tab, breaking down each folder and its files.
+
+
+## /pages
+The /pages folder contains the main files for the messaging tab. The core functionality is handled within Messages.js, which integrates key components like the contact list and chat screen.
+
+
+### -Messages.js: 
+
+This file is _**the main entry point**_ for the messaging interface. It handles authentication, WebSocket connections, contact selection, and responsive UI behavior.
+
+Key Components & Logic: 
+
+* Providers:
+  * UserProvider wraps the app to provide authentication data.
+  * WebSocketProvider manages real-time messaging.
+
+* Event Handlers:
+  * handleContactClick: Selects a contact.
+  * handleBackToContacts: Resets selection.
+  * handleContactListMessage: Updates messages.
+
+* Components Used:
+  * Pages (dashboard navigation)
+  * ContactList (shows available contacts)
+  * -ChatScreen (chat interface)
+
+
+## /components
+The /components folder contains the UI components that make up the messaging interface. These components are responsible for rendering and managing different parts of the chat system.
+
+
+### -ContactList.jsx
+
+* Key Imports:
+
+  * useFetchContacts – Fetches the user's contacts and pending requests.
+  * ContactItem – Renders each individual contact in the list.
+  * WebSocketContext – Listens for new messages and updates the contact list in real time.
+
+* Functionality:
+  * WebSocket Integration: Updates contacts dynamically when new messages arrive.
+  * Loops & Displays Contacts: Iterates through the contact list and renders each contact using ContactItem.
+  * Handles Contact Selection: Calls handleContactClick(contactId, contactName) when a user selects a contact.
+  * Sorting: Contacts are sorted based on the latest message timestamp to keep recent chats at the top.
+
+### -ContactItem.js
+This component is the foundation of each contact in the list. It defines how a contact appears and behaves by displaying the contact’s details.
+
+### -ChatScreen.jsx
+
+This component manages the chat interface, displaying messages and allowing users to send texts and attachments.
+
+* Key Imports:
+
+  * useFetchMessages – Fetches chat history.
+  * useSendMessage – Handles sending messages.
+  * useFetchBookingDetails – Retrieves booking info (This is going to be its own component soon).
+  * ChatMessage – Renders individual messages.
+  * WebSocketContext – Listens for real-time updates.
+
+* Functionality:
+
+  * Fetches & Displays Messages: Loads previous messages and listens for new ones via WebSocket.
+  * Handles User Input: Allows text entry, Enter key submission, and file uploads.
+  * Shows Contact & Booking Details: Displays guest info like name, stay dates, and guest count.
+  * Real-Time Updates: Adds new messages to the list dynamically.
+
+### ChatMessage.js
+
+This component is the foundation of each message in the chat. It defines how a message appears by displaying the sender, timestamp, text, and any attached images.
+
+
+## /hooks
+The /hooks folder mostly contains custom hooks that interact with AWS Lambda functions.
+
+### useAuth.js
+
+This hook provides authentication details by retrieving the userId and token from the AuthContext. It ensures components can access the current user's authentication data easily.
+
+### useFetchContacts.js
+
+This hook retrieves the user's accepted and pending contacts. 
+
+* Lambda functions used:
+
+   * FetchContacts (fetches the list of contacts for the given user)
+   * GetUserInfo (fetches detailed information about each contact)
+   * General-Messaging-Production-Read-NewMessages (fetches the latest message for each contact)
+
+* Functionality:
+
+It first fetches the contacts using the **FetchContacts** Lambda function. For each contact, it retrieves additional details (such as the user's name) from **GetUserInfo**, and the latest message with the **General-Messaging-Production-Read-NewMessages** Lambda. 
+
+It returns the contacts and pending contacts
+
+### useFetchMessages.js
+
+This hook is responsible for fetching the message history between the current user (userId) and a recipient (recipientId). It also allows adding new messages to the state.
+
+* Lambda functions used:
+
+  * **General-Messaging-Production-Read-MessagesHistory**(fetches the history of messages between the user and a recipient)
+
+* Functionality:
+
+  * fetchMessages: Fetches the message history from the backend Lambda function for a given recipient. It sorts the messages by the creation date in descending order and updates the messages state.
+
+  * addNewMessage: Adds a new message to the messages state if it doesn't already exist in the list. This is used to update the chat with new incoming messages (e.g., from WebSocket connections).
+
 
 ## State Variables
 
