@@ -24,13 +24,19 @@ Before you start the backend setup make sure you `delete` the `amplify` map in t
 ## Backend Setup
 ### Our backend is cloud-based and uses AWS Amplify. To get the backend up and running on your system, follow these instructions:
 
-Install the Amplify CLI globally with the following command (In your code editor terminal inside web folder):`npm install -g @aws-amplify/cli`
+Install the Amplify CLI globally with the following command (In your code editor terminal inside web folder):
+```npm install -g @aws-amplify/cli```
+
 After installing the CLI, running `amplify -v` will return the version number. Use this to check if the install went well. Example of an output from a successful install: 12.10.1
 Depending on whether you're working on the web app or the mobile app, navigate to the corresponding folder using **cd web**.
 
 ### Hint: Before running the upcoming command, ask for the login credentials to the Domits AWS account.
 
-Ask for the login details to the Domits AWS account. Once you have the credentials, install the Amplify backend configuration using the following command: `amplify pull --appId d34jwd0sihmsus --envName develop` If this fails, try removing the folders named amplify and rerun the command. If the command succeeded you will be directed to the AWS login page (or if already logged in, then you will most likely be directed into the confirm page).
+Ask for the login details to the Domits AWS account. Once you have the credentials, install the Amplify backend configuration using the following command: 
+
+```amplify pull --appId d34jwd0sihmsus --envName develop```
+
+If this fails, try removing the folders named amplify and rerun the command. If the command succeeded you will be directed to the AWS login page (or if already logged in, then you will most likely be directed into the confirm page).
 
 After you have logged in to AWS, go back to your Code editor and you will be proceeded to the following steps:
 * Choose your default editor: Select None.
