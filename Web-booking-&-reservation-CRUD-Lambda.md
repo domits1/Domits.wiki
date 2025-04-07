@@ -29,6 +29,7 @@ Authorization will be implemented, and there will be an check to see if data is 
 (To edit the Class Diagram, click the link and click: "Open With -> draw.io")
 
 # Sequence diagram
+(pending refactor)
 Flow of the Create booking [(Code)](https://raw.githubusercontent.com/Bambaclad1/charts/refs/heads/main/bookingCRUDCreateSequence.txt)
 
 ![mermaid-flow-1x](https://github.com/user-attachments/assets/9e65e49b-c9d5-49e2-90a3-d461a162e092)
