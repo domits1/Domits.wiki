@@ -58,16 +58,18 @@ POST Request example:
 }
 ```
 GET Request example:
+> [!NOTE]
+> The readType has two known values, `property` and `guest`. The type of value will determine if it looks for bookings based on property_id or guestId.
 ```
 {
   "httpMethod": "GET",
-  "readType": "propertyId",
+  "readType": "guest",
   "headers": {
     "Authorization": "token!"
   },
-  "queryStringParameters": {
-    "id": "123",
-    "name": "test"
+  "identifiers": {
+    "property_Id": "ABCDEF",
+    "guest_Id": "1"
   }
 }
 ```
