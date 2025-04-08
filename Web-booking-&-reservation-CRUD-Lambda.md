@@ -1,6 +1,7 @@
 
 # Core information
 For naming concerns, we refer to reservations in the front-end and booking in the back-end. In the lambda function, both keywords booking and reservations are used, but that has to be one name to ensure naming consistency. This will be changed, to only have the word booking in it.
+Remember that the Class Diagram and Sequence Diagram design and is not 100% accurate to what exists currently. This is bound to be updated soon.
 
 Main issue: [#501](https://github.com/domits1/Domits/issues/501)
 # Core functionality
@@ -12,7 +13,6 @@ The CRUD is responsible for 4 tasks, which are:
 
 All API requests will go through this lambda function (General-Bookings-CRUD-Bookings-develop), and that will determine which function is suited for which task.
 
-Remember that the Class Diagram and Sequence Diagram design and is not 100% accurate to what exists currently. This is bound to be updated soon.
 ...
 
 # Security
