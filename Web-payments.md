@@ -1,5 +1,18 @@
 [Web payments](https://github.com/domits1/Domits/issues/163)
 
+
+
+Class diagram:
+![afbeelding](https://github.com/user-attachments/assets/df98d2e1-3992-4733-a51b-1c7620ac77b7)
+
+
+
+
+
+
+
+
+
 # Introduction
 
 Payments on Domits are handled with and through Stripe.
