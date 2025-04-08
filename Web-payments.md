@@ -3,7 +3,7 @@
 
 
 Sequence diagram:
-![afbeelding](https://github.com/user-attachments/assets/df98d2e1-3992-4733-a51b-1c7620ac77b7)
+![afbeelding](https://github.com/user-attachments/assets/88f314cf-76a5-4a2b-9aeb-b046f029cd96)
 
 
 
