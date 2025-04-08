@@ -36,7 +36,7 @@ There are a multiple components to work with, as listed below:
 ![Payment flow Domits com](https://github.com/domits1/Domits/assets/108460857/c36e91bb-46d7-4ddf-81a4-215d3c6d3ce7)
 
 
-![afbeelding](https://github.com/user-attachments/assets/d7462a88-e54c-44db-9724-f767b55be9b1)
+![afbeelding](https://github.com/user-attachments/assets/e5883665-d67e-4f07-bdfa-8357502de5bc)
 
 
 # Stripe Connect
