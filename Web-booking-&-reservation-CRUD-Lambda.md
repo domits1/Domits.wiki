@@ -61,10 +61,13 @@ POST Request example:
 ```
 GET Request example:
 > [!NOTE]
-> The readType has three known values, `property`, `guest` and `createdAt`. It runs querys based on GSI's. > The query works like this:
-					> property: property_id (partition key)
-					> guest: guest_id (partition key)
-					> createdAt: createdAt (partition key), property_id (sort key)
+> The readType has three known values, `property`, `guest` and `createdAt`. It runs querys based on GSI's.
+>  The query works like this:
+```
+		property: property_id (partition key)
+		guest: guest_id (partition key)
+		createdAt: createdAt (partition key), property_id (sort key)
+```
 
 ```
 {
