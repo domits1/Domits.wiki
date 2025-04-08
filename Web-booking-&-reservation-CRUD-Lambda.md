@@ -1,3 +1,4 @@
+
 # Core information
 For naming concerns, we refer to reservations in the front-end and booking in the back-end. In the lambda function, both keywords booking and reservations are used, but that has to be one name to ensure naming consistency. This will be changed, to only have the word booking in it.
 
@@ -60,7 +61,11 @@ POST Request example:
 ```
 GET Request example:
 > [!NOTE]
-> The readType has two known values, `property` and `guest`. The type of value will determine if it looks for bookings based on property_id or guestId.
+> The readType has three known values, `property`, `guest` and `createdAt`. It runs querys based on GSI's. > The query works like this:
+					> property: property_id (partition key)
+					> guest: guest_id (partition key)
+					> createdAt: createdAt (partition key), property_id (sort key)
+
 ```
 {
   "httpMethod": "GET",
