@@ -11,6 +11,8 @@ The CRUD is responsible for 4 tasks, which are:
 4. Remove bookings for host dashboard
 
 All API requests will go through this lambda function (General-Bookings-CRUD-Bookings-develop), and that will determine which function is suited for which task.
+
+Remember that the Class Diagram and Sequence Diagram design and is not 100% accurate to what exists currently. This is bound to be updated soon.
 ...
 
 # Security
@@ -24,14 +26,12 @@ Authorization will be implemented, and there will be an check to see if data is 
 ...
 
 # Class diagram
-Remember that this is the design and is not 100% accurate to what exists currently. This is bound to be updated soon.
 ![ReservationsCRUD drawio](https://github.com/user-attachments/assets/a2d0b969-836d-4ee3-8931-6aedc80742be)
 
 [Class Diagram Edit Link](https://drive.google.com/file/d/1R07G2hYAxQhD3D1YhsxFvE4A0kERSELc/view?usp=sharing)
 (To edit the Class Diagram, click the link and click: "Open With -> draw.io")
 
 # Sequence diagram
-Remember that this is the design and is not 100% accurate to what exists currently. This is bound to be updated soon.
 Flow of the Create booking [(Code)](https://raw.githubusercontent.com/Bambaclad1/charts/refs/heads/main/bookingCRUDCreateSequence.txt)
 
 ![mermaid-flow-1x](https://github.com/user-attachments/assets/9e65e49b-c9d5-49e2-90a3-d461a162e092)
