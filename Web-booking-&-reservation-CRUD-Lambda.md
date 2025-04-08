@@ -1,7 +1,8 @@
 
 # Core information
 For naming concerns, we refer to reservations in the front-end and booking in the back-end. In the lambda function, both keywords booking and reservations are used, but that has to be one name to ensure naming consistency. This will be changed, to only have the word booking in it.
-Remember that the Class Diagram and Sequence Diagram design and is not 100% accurate to what exists currently. This is bound to be updated soon.
+
+Also, remember that the Class Diagram and Sequence Diagram design and is not 100% accurate to what exists currently. This is bound to be updated soon.
 
 Main issue: [#501](https://github.com/domits1/Domits/issues/501)
 # Core functionality
