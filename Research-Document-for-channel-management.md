@@ -1,7 +1,3 @@
-
-![Screenshot 2025-04-09 135557](https://github.com/user-attachments/assets/88340a97-d472-42fc-81c0-370bc73194a4)
-
-
 [Milestone Channel Management for Distribution](https://github.com/domits1/Domits/milestone/39)
 
 [Channel Management Presentation](https://github.com/domits1/Domits/issues/699)
