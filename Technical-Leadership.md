@@ -36,7 +36,6 @@ Team Red
 -
 
 Team Blue
-* Hamza H. - Blue. [DevOps](https://github.com/domits1/Domits/issues/1334) Vision, [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440)
 * Ryan - Blue. [DevOps](https://github.com/domits1/Domits/wiki/DevOps), [Sustainabilty](https://github.com/domits1/Domits/issues/1311), [Reviews](https://github.com/domits1/Domits/issues/90), [Support](https://github.com/domits1/Domits/issues/1500), 
 * Marijn - Blue. Host Experience ([Onboarding](https://github.com/domits1/Domits/issues/182), [PMS](https://github.com/domits1/Domits/issues/149)), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), Reporting, BI
 * Kacper - Blue. [Search & filters](https://github.com/domits1/Domits/issues/18), QA, Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142)), [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440)
