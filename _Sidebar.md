@@ -65,6 +65,7 @@
   * [Web Open APIs](https://github.com/domits1/Domits/wiki/APIs)
   * [HTTPS Status Codes](https://github.com/domits1/Domits/wiki/Web-404-Not-Found)
   * [Web Admin panel](https://github.com/domits1/Domits/wiki/Web-admin-panel)
+  * [Web Email Service (SES)](https://github.com/domits1/Domits/wiki/Web-Email-Service-(SES))
 * **Web Guest experience**
   * [Web Guest experience](https://github.com/domits1/Domits/wiki/Web-guest-experience)
   * [Web Booking engine](https://github.com/domits1/Domits/wiki/Web-booking-engine)
