@@ -26,6 +26,9 @@
 ```
 
 ## Get all your own properties
+
+`Add '?ownedProperties="String"' to the end of the request Url (and replace "String" with actual the host id)`
+
 ```json
 {
     "method": "GET",
@@ -34,6 +37,7 @@
     }
 }
 ```
+(This queryStringParameter is only used to easily filter the requested GET method without making another api resource)
 
 ## Get property details (filtered by property id)
 
