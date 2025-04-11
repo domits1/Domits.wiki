@@ -1,10 +1,9 @@
 ## Get active properties (filtered by type)
 
-`URL: https://wkmwpwurbc.execute-api.eu-north-1.amazonaws.com/default/property/bookingEngine/byType`
+`URL: https://wkmwpwurbc.execute-api.eu-north-1.amazonaws.com/default/property/bookingEngine/byType?type=Boat`
 ```json
 {
-    "method": "GET",
-    "body": { "type": "The actual property type." }
+    "method": "GET"
 }
 ```
 
@@ -19,31 +18,28 @@
 
 ## Get active properties from a host (filtered by host id)
 
-`URL: https://wkmwpwurbc.execute-api.eu-north-1.amazonaws.com/default/property/bookingEngine/byHostId`
+`URL: https://wkmwpwurbc.execute-api.eu-north-1.amazonaws.com/default/property/bookingEngine/byHostId?hostId=123`
 ```json
 {
-    "method": "GET",
-    "body": { "hostId": "The actual host id."
+    "method": "GET"
 }
 ```
 
-## Get active properties (filtered by a set of given property ids)
+## Get active properties (filtered by a set of given property ids (maximum of 12 ids))
 
-`URL: https://wkmwpwurbc.execute-api.eu-north-1.amazonaws.com/default/property/bookingEngine/set`
+`URL: https://wkmwpwurbc.execute-api.eu-north-1.amazonaws.com/default/property/bookingEngine/set?properties=123,456,789`
 ```json
 {
-    "method": "GET",
-    "body": { "properties": ["The first property id.", "The second property id." "Continue like this with all your property ids."]
+    "method": "GET"
 }
 ```
 
 ## Get active property details (filtered by property id)
 
-`URL: https://wkmwpwurbc.execute-api.eu-north-1.amazonaws.com/default/property/bookingEngine/listingDetails`
+`URL: https://wkmwpwurbc.execute-api.eu-north-1.amazonaws.com/default/property/bookingEngine/listingDetails?property=123`
 ```json
 {
-    "method": "GET",
-    "body": { "property": "The actual property id." }
+    "method": "GET"
 }
 ```
 
@@ -61,13 +57,12 @@
 
 ## Get property details (filtered by property id and Authorization header)
 
-`URL: https://wkmwpwurbc.execute-api.eu-north-1.amazonaws.com/default/property/hostDashboard/single`
+`URL: https://wkmwpwurbc.execute-api.eu-north-1.amazonaws.com/default/property/hostDashboard/single?property=123`
 ```json
 {
     "method": "GET",
     "headers": {
         "Authorization": "String"
-    },
-    "body": { "property": "The actual property id." }
+    }
 }
 ```
