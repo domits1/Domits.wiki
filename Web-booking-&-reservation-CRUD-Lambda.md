@@ -47,7 +47,6 @@ POST Request example:
   },
   "identifiers": {
     "property_Id": "123456",
-    "guest_Id": "0f5cc159-c8b2-48f3-bf75-114a10a1d6b3"
   },
   "general": {
     "guests": 3,
