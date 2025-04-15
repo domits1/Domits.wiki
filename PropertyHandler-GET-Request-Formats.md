@@ -12,6 +12,7 @@
 `URL: https://wkmwpwurbc.execute-api.eu-north-1.amazonaws.com/default/property/bookingEngine/all`
 
 When paginating add the following query string parameters to the url.
+
 `lastEvaluatedKeyStatus=ACTIVE`.
 `lastEvaluatedKeyCreatedAt="Number"`.
 `lastEvaluatedKeyId="String"`.
@@ -19,6 +20,7 @@ When paginating add the following query string parameters to the url.
 Replace the 'Number' and 'String' with the actual createdAt- and id attributes of the last property in the array.
 
 Example of a paginated request url:
+
 `URL: https://wkmwpwurbc.execute-api.eu-north-1.amazonaws.com/default/property/bookingEngine/all?lastEvaluatedKeyStatus=ACTIVE&lastEvaluatedKeyCreatedAt=1&lastEvaluatedKeyId=1`
 
 ```json
