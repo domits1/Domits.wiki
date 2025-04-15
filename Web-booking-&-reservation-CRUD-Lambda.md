@@ -5,7 +5,7 @@ For naming concerns, we refer to reservations in the front-end and booking in th
 Also, remember that the Class Diagram and Sequence Diagram design and is not 100% accurate to what exists currently. This is bound to be updated soon.
 
 The host for a booking needs to have their account connected with Stripe.
-
+The total calculation for an booking is as followed: `const total = totalRoomRate + responseData.pricing.cleaning + responseData.pricing.service`## 
 Main issue: [#501](https://github.com/domits1/Domits/issues/501)
 # Core functionality
 The CRUD is responsible for 4 tasks, which are:
