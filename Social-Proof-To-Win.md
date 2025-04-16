@@ -27,7 +27,7 @@
 * App Store reviews:
 * Google Play reviews:
 * Other product reviews:
-* [Github stargazers: 12](https://github.com/domits1/Domits/stargazers)
+* [Github stargazers: 17](https://github.com/domits1/Domits/stargazers)
 
 **Host experience**
 * Daily interactions: <10
