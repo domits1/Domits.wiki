@@ -269,7 +269,6 @@ This section will go into detail about the structure of the back-end messaging t
   * Receives connectionId
   * Deletes connection out of 'General-Messaging-Production-WebSocketConnections'
   
-
 ### 9. General-Messaging-Production-Create-UploadUrl
   * Receives file type.
   * Sorts based on file type in which folder it is placed.
@@ -304,27 +303,20 @@ This section will go into detail about the structure of the back-end messaging t
 ## S3
 Web chat only has 1 bucket which is _**general-messaging-production-attachments**_
 
+
 ## Main JSX Structure
 
-   *  Main Container: The top-level container for the chat component.
-*     Chat Heading: A heading for the chat section.
-*     Chat Container: Contains the main chat interface and user list.
-*         Pages Component: Placeholder for additional page components.
-*         Chat Section:
-*             Message Area: Displays the chat messages and input field.
-*                 Image Display: Displays the selected image if any.
-*                 Input Field and Send Button: For typing and sending messages.
-*             User List: Displays a list of users with unread message notifications.
-
-## Detailed Functionality
-
-  *   Real-time Updates: The component subscribes to new chat messages using an API gateway websocket.
-*     Fetching Data: On component mount and when specific states change (e.g., recipientId), it fetches chat data, chat users, and unread messages.
-*     Image Upload: Users can upload and display images in the chat.
-*     Message Sending: Sends messages to the backend and updates the chat list.
-*     Unread Messages: Tracks unread messages and updates their status when the user selects a chat.
-
-This component provides a comprehensive chat interface with real-time capabilities, user management, and seamless data integration using AWS Amplify. As a new developer, understanding the state management, data fetching, and real-time updates will be crucial for maintaining and extending this component.
+*      -chat-components
+*          Pages Component
+*          ContactList component
+*          |   contact-list-toggle
+*          |   contact-list
+*          |        contact-item
+*          -ChatScreen component
+*          |   -chat-header
+*          |   chat-screen
+*          |       message
+*          |   chat-input
 
 ## Example Scenario
 
