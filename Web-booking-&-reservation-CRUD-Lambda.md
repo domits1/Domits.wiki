@@ -1,12 +1,15 @@
 
+
 # Core information
-For naming concerns, we refer to reservations in the front-end and booking in the back-end. In the lambda function, both keywords booking and reservations are used, but that has to be one name to ensure naming consistency. This will be changed, to only have the word booking in it.
+For naming concerns, we refer to reservations in the front-end and booking in the back-end. In the lambda function, both keywords booking and reservations are used, but that has to be one name to ensure naming consistency. This is planned to be changed to that.
 
 Also, remember that the Class Diagram and Sequence Diagram design and is not 100% accurate to what exists currently. This is bound to be updated soon.
 
 The host for a booking needs to have their account connected with Stripe.
-The total calculation for an booking is as followed: `const total = totalRoomRate + responseData.pricing.cleaning + responseData.pricing.service`## 
-Main issue: [#501](https://github.com/domits1/Domits/issues/501)
+The total calculation for an booking is as followed: `const total = totalRoomRate + responseData.pricing.cleaning + responseData.pricing.service`
+
+## Main issue: [#501](https://github.com/domits1/Domits/issues/501)
+
 # Core functionality
 The CRUD is responsible for 4 tasks, which are:
 1. Make bookings and put them in the database 
@@ -19,10 +22,14 @@ All API requests will go through this lambda function (General-Bookings-CRUD-Boo
 ...
 
 # Security
-Authorization will be implemented, and there will be an check to see if data is being handled correctly, incorrect data will return a 400.
-...
+Soon to be implemented Authorization will use your access_token. 
+*How to grab your access token?*
+1. Head to domits.com
+2. Open the Dev console (CTRL+SHIFT+I)
+3. Click the application tab, copy the token from **CognitoIdentityServiceProvider**.xxxxxxxxxxxxxxxx...**accessToken**
+4. Copy and paste this into your request as header (If you're using Postman or any API application to invoke the request, be aware that the accessToken resets every hour.)
 
-# Design pattern
+Authorization will be implemented, and there will be an check to see if data is being handled correctly, incorrect data will return a 400.
 ...
 
 # Architectural pattern
@@ -89,3 +96,8 @@ GET Request example:
   }
 }
 ```
+
+## Todo Wiki:
+- [ ] Update sequence/class diagram to current code for create/read
+- [ ] Show proper flow for creating a booking (flowchart) in Domits
+- [ ] ...
