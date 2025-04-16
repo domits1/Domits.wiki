@@ -27,4 +27,4 @@ Specific. Measurable. Acceptable. Realistic. Timely.
 **What's 1 idea to 10x the guest/host/dev experience? **
 Example: With XYZ the pagespeed can go from A to B. 
 
-**Please add these daily summaries to channel #4engineering-security in Slack!**
+**Please add these daily summaries to channel #4engineering-security in Discord!**
