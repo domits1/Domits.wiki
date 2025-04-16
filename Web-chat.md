@@ -36,56 +36,51 @@ This section will go into detail about the structure of the front-end messaging 
 
 
 ## /pages
-The /pages folder contains the main files for the messaging tab. The core functionality is handled within Messages.js, which integrates key components like the contact list and chat screen.
+> The /pages folder contains the main files for the messaging tab. The core functionality is handled within Messages.js, which integrates key components like the contact list and chat screen.
 
 
 ### -Messages.js: 
 
 This file is _**the main entry point**_ for the messaging interface. It handles authentication, WebSocket connections, contact selection, and responsive UI behavior.
 
-Key Components & Logic: 
-
-* Providers:
+_**Providers:**_
   * UserProvider wraps the app to provide authentication data.
   * WebSocketProvider manages real-time messaging.
 
-* Event Handlers:
+**_Event Handlers:_**
   * handleContactClick: Selects a contact.
   * handleBackToContacts: Resets selection.
   * handleContactListMessage: Updates messages.
 
-* Components Used:
+_**Components Used:**_
   * Pages (dashboard navigation)
   * ContactList (shows available contacts)
   * -ChatScreen (chat interface)
 
 
 ## /components
-The /components folder contains the UI components that make up the messaging interface. These components are responsible for rendering and managing different parts of the chat system.
+> The /components folder contains the UI components that make up the messaging interface. These components are responsible for rendering and managing different parts of the chat system.
 
 
 ### -ContactList.jsx
 
-* Key Imports:
+**__Key Imports:__**
 
   * useFetchContacts – Fetches the user's contacts and pending requests.
   * ContactItem – Renders each individual contact in the list.
   * WebSocketContext – Listens for new messages and updates the contact list in real time.
 
-* Functionality:
-  * WebSocket Integration: Updates contacts dynamically when new messages arrive.
-  * Loops & Displays Contacts: Iterates through the contact list and renders each contact using ContactItem.
-  * Handles Contact Selection: Calls handleContactClick(contactId, contactName) when a user selects a contact.
-  * Sorting: Contacts are sorted based on the latest message timestamp to keep recent chats at the top.
-
-### -ContactItem.js
-This component is the foundation of each contact in the list. It defines how a contact appears and behaves by displaying the contact’s details.
+**_Functionality:_**
+ * WebSocket Integration: Updates contacts dynamically when new messages arrive.
+ * Loops & Displays Contacts: Iterates through the contact list and renders each contact using ContactItem.
+ * Handles Contact Selection: Calls handleContactClick(contactId, contactName) when a user selects a contact.
+ * Sorting: Contacts are sorted based on the latest message timestamp to keep recent chats at the top.
 
 ### -ChatScreen.jsx
 
 This component manages the chat interface, displaying messages and allowing users to send texts and attachments.
 
-* Key Imports:
+**_Key Imports:_**
 
   * useFetchMessages – Fetches chat history.
   * useSendMessage – Handles sending messages.
@@ -93,29 +88,32 @@ This component manages the chat interface, displaying messages and allowing user
   * ChatMessage – Renders individual messages.
   * WebSocketContext – Listens for real-time updates.
 
-* Functionality:
+_**Functionality:**_
   * Fetches & Displays Messages: Loads previous messages and listens for new ones via WebSocket.
   * Handles User Input: Allows text entry, Enter key submission, and file uploads.
   * Shows Contact & Booking Details: Displays guest info like name, stay dates, and guest count.
   * Real-Time Updates: Adds new messages to the list dynamically.
 
-### ChatMessage.js
-
-This component is the foundation of each message in the chat. It defines how a message appears by displaying the sender, timestamp, text, and any attached images.
-
 ### chatUploadAttachments.js
 This Component is used for uploading attachments and being able to send it in a message.
 
-* Key Imports:
+**_Key Imports:_**
   * useUploadUrl – Fetches the upload- and fileurl after dragging in an attachment.
 
-* Functionality: 
+_**Functionality: **_
   * When an attachment is dropped, it uses the function getUploadUrl to create an uploadurl.
   * Uploads the file using the uploadurl.
   * When the file has succesfully been uploaded to the bucket, it returns the fileurl.
 
+### ChatMessage.js
+
+This component is the foundation of each message in the chat. It defines how a message appears by displaying the sender, timestamp, text, and any attached images.
+
+### -ContactItem.js
+This component is the foundation of each contact in the list. It defines how a contact appears and behaves by displaying the contact’s details.
+
 ## /hooks
-The /hooks folder mostly contains custom hooks that interact with AWS Lambda functions.
+> The /hooks folder mostly contains custom hooks that interact with AWS Lambda functions.
 
 ### useAuth.js
 
@@ -125,17 +123,17 @@ This hook provides authentication details by retrieving the userId and token fro
 
 This hook retrieves the user's accepted and pending contacts. 
 
-* Lambda functions used:
+_**Lambda functions used:**_
 
    * FetchContacts (fetches the list of contacts for the given user)
    * GetUserInfo (fetches detailed information about each contact)
    * General-Messaging-Production-Read-NewMessages (fetches the latest message for each contact)
 
-* Functionality:
+**_Functionality:_**
 
-It first fetches the contacts using the **FetchContacts** Lambda function. For each contact, it retrieves additional details (such as the user's name) from **GetUserInfo**, and the latest message with the **General-Messaging-Production-Read-NewMessages** Lambda. 
+*  It first fetches the contacts using the **FetchContacts** Lambda function. For each contact, it retrieves additional details (such as the user's name) from **GetUserInfo**, and the latest message with the **General-Messaging-Production-Read-NewMessages** Lambda. 
 
-It returns the contacts and pending contacts
+  * It returns the contacts and pending contacts
 
 ### useFetchMessages.js
 
@@ -203,7 +201,7 @@ This hook is responsible for creating an uploadurl and a fileurl.
   * getUploadUrl: Gives the filetype to the lambda function, and gets the uploadurl and fileurl. The uploadurl is used to upload the attachment to the bucket and the fileurl is put in the message array to display the file in the chat history.
 
 ## /context
-The context folder is used for managing the authentication and the websocketconnection.
+> The context folder is used for managing the authentication and the websocketconnection.
 
 ### AuthContext.js
 This file gets the current user and gives the userId value to use within -Messages.js.
@@ -222,7 +220,7 @@ This section will go into detail about the structure of the back-end messaging t
 
 ## Lambda Functions
 
-The default naming for functions that are related to messaging are General-Messaging-Production-(create, read, update or delete).
+> The default naming for functions that are related to messaging are General-Messaging-Production-(create, read, update or delete).
 
 ### FetchContacts and FetchContacts_Guest
   * Receives the userId of the user.
