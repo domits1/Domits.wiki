@@ -92,7 +92,6 @@ This component manages the chat interface, displaying messages and allowing user
   * WebSocketContext – Listens for real-time updates.
 
 * Functionality:
-
   * Fetches & Displays Messages: Loads previous messages and listens for new ones via WebSocket.
   * Handles User Input: Allows text entry, Enter key submission, and file uploads.
   * Shows Contact & Booking Details: Displays guest info like name, stay dates, and guest count.
@@ -102,6 +101,16 @@ This component manages the chat interface, displaying messages and allowing user
 
 This component is the foundation of each message in the chat. It defines how a message appears by displaying the sender, timestamp, text, and any attached images.
 
+### chatUploadAttachments.js
+This Component is used for uploading attachments and being able to send it in a message.
+
+* Key Imports:
+  * useUploadUrl – Fetches the upload- and fileurl after dragging in an attachment.
+
+* Functionality: 
+  * When an attachment is dropped, it uses the function getUploadUrl to create an uploadurl.
+  * Uploads the file using the uploadurl.
+  * When the file has succesfully been uploaded to the bucket, it returns the fileurl.
 
 ## /hooks
 The /hooks folder mostly contains custom hooks that interact with AWS Lambda functions.
@@ -140,7 +149,6 @@ This hook is responsible for fetching the message history between the current us
 
   * addNewMessage: Adds a new message to the messages state if it doesn't already exist in the list. This is used to update the chat with new incoming messages (e.g., from WebSocket connections).
 
-
 ### useFetchConnectionId.js
 
 This hook is responsible for fetching the Connection Id of the selected contact.
@@ -151,7 +159,6 @@ This hook is responsible for fetching the Connection Id of the selected contact.
 * Functionality:
 
   * fetchConnectionId: Fetches the connectionId from the backend lambda function using a userId. Gives value to 'connectionId' using setConnectionId.
-
 
 ### useSendMessage.js
 
@@ -185,10 +192,22 @@ this hook is responsible for updating contact request by accepting or denying th
 
 ### useUploadURL.js 
 
-This hook is responsible for 
+This hook is responsible for creating an uploadurl and a fileurl. 
 
+* Lambda functions used:
+  * **General-Messaging-Production-Create-UploadUrl**
 
+* Functionality
+  * getUploadUrl: Gives the filetype to the lambda function, and gets the uploadurl and fileurl. The uploadurl is used to upload the attachment to the bucket and the fileurl is put in the message array to display the file in the chat history.
 
+## /context
+The context folder is used for managing the authentication and the websocketconnection.
+
+### AuthContext.js
+This file gets the current user and gives the userId value to use within -Messages.js.
+
+### WebSocketContext.js
+This is file is to connect to the websocket.
 
 ## State Variables
 
