@@ -35,11 +35,11 @@ The Chat component is a React functional component that serves as a chat interfa
 This section will go into detail about the structure of the front-end messaging tab, breaking down each folder and its files.
 
 
-## /pages
+## Pages folder
 > The /pages folder contains the main files for the messaging tab. The core functionality is handled within Messages.js, which integrates key components like the contact list and chat screen.
 
 
-### -Messages.js: 
+### 1. -Messages.js: 
 
 This file is _**the main entry point**_ for the messaging interface. It handles authentication, WebSocket connections, contact selection, and responsive UI behavior.
 
@@ -58,11 +58,11 @@ _**Components Used:**_
   * -ChatScreen (chat interface)
 
 
-## /components
+## Components folder
 > The /components folder contains the UI components that make up the messaging interface. These components are responsible for rendering and managing different parts of the chat system.
 
 
-### -ContactList.jsx
+### 1. -ContactList.jsx
 
 **__Key Imports:__**
 
@@ -76,7 +76,7 @@ _**Components Used:**_
  * Handles Contact Selection: Calls handleContactClick(contactId, contactName) when a user selects a contact.
  * Sorting: Contacts are sorted based on the latest message timestamp to keep recent chats at the top.
 
-### -ChatScreen.jsx
+### 2. -ChatScreen.jsx
 
 This component manages the chat interface, displaying messages and allowing users to send texts and attachments.
 
@@ -94,32 +94,32 @@ _**Functionality:**_
   * Shows Contact & Booking Details: Displays guest info like name, stay dates, and guest count.
   * Real-Time Updates: Adds new messages to the list dynamically.
 
-### chatUploadAttachments.js
+### 3. chatUploadAttachments.js
 This Component is used for uploading attachments and being able to send it in a message.
 
 **_Key Imports:_**
   * useUploadUrl – Fetches the upload- and fileurl after dragging in an attachment.
 
-_**Functionality: **_
+_**Functionality:**_
   * When an attachment is dropped, it uses the function getUploadUrl to create an uploadurl.
   * Uploads the file using the uploadurl.
   * When the file has succesfully been uploaded to the bucket, it returns the fileurl.
 
-### ChatMessage.js
+### 4. ChatMessage.js
 
 This component is the foundation of each message in the chat. It defines how a message appears by displaying the sender, timestamp, text, and any attached images.
 
-### -ContactItem.js
+### 5. -ContactItem.js
 This component is the foundation of each contact in the list. It defines how a contact appears and behaves by displaying the contact’s details.
 
-## /hooks
+## Hooks folder
 > The /hooks folder mostly contains custom hooks that interact with AWS Lambda functions.
 
-### useAuth.js
+### 1. useAuth.js
 
 This hook provides authentication details by retrieving the userId and token from the AuthContext. It ensures components can access the current user's authentication data easily.
 
-### useFetchContacts.js
+### 2. useFetchContacts.js
 
 This hook retrieves the user's accepted and pending contacts. 
 
@@ -135,72 +135,77 @@ _**Lambda functions used:**_
 
   * It returns the contacts and pending contacts
 
-### useFetchMessages.js
+### 3. useFetchMessages.js
 
 This hook is responsible for fetching the message history between the current user (userId) and a recipient (recipientId). It also allows adding new messages to the state.
 
-* Lambda functions used:
+**_Lambda functions used:_**
 
   * **General-Messaging-Production-Read-MessagesHistory**(fetches the history of messages between the user and a recipient)
 
-* Functionality:
+**_Functionality:_**
 
   * fetchMessages: Fetches the message history from the backend Lambda function for a given recipient. It sorts the messages by the creation date in descending order and updates the messages state.
 
   * addNewMessage: Adds a new message to the messages state if it doesn't already exist in the list. This is used to update the chat with new incoming messages (e.g., from WebSocket connections).
 
-### useFetchConnectionId.js
+### 4. useFetchConnectionId.js
 
 This hook is responsible for fetching the Connection Id of the selected contact.
 
-* Lambda functions used: 
+**_Lambda functions used:_**
     * **General-Messaging-Production-Read-ConnectionId** (fetches the connectionId with the given userId)
 
-* Functionality:
+_**Functionality:**_
 
   * fetchConnectionId: Fetches the connectionId from the backend lambda function using a userId. Gives value to 'connectionId' using setConnectionId.
 
-### useSendMessage.js
+### 5. useSendMessage.js
 
 This hook is responsible for sending messages.
 
-* Lambda functions used:
-    * **General-Messaging-Production-Create-WebSocketMessage** (If connectionId has a value it sends the message to the websocket and the 'Chat-7b4aavvsdrgqvkodjms6gypac4-develop' Table, else if there is no connectionId it only sends it to the table.)
+_**Lambda functions used:**_
 
-* Functionality: 
+* **General-Messaging-Production-Create-WebSocketMessage** (If connectionId has a value it sends the message to the websocket and the 'Chat-7b4aavvsdrgqvkodjms6gypac4-develop' Table, else if there is no connectionId it only sends it to the table.)
+
+_**Functionality:**_
   * sendMessageHandler: Creates a channelId using userId and recipientId, creates the message array and sends the array using sendMessage(message)(which is imported from websocket.js)
 
-### useFetchBookingDetails.js
+### 6. useFetchBookingDetails.js
 
 This hook is responsible for fetching the booking details of the user.
 
-* Lambda functions used:
-    * **General-Messaging-Production-Read-GuestBookingDetails**
+_**Lambda functions used:**_
 
-* Functionality: 
+  * **General-Messaging-Production-Read-GuestBookingDetails**
+
+_**Functionality:**_
+
   * fetchBookingDetails: Fetches the booking details and formats start date and end date, gives bookingDetails value using setBookingDetails(data).
 
-### useUpdateContactRequest.js
+### 7. useUpdateContactRequest.js
 
 this hook is responsible for updating contact request by accepting or denying the request.
 
-* Lambda functions used:
-  * **General-Messaging-Production-Update-ContactRequests** (Updates the contact request using status and the contact Id)
+_**Lambda functions used:**_
+  
+* **General-Messaging-Production-Update-ContactRequests** (Updates the contact request using status and the contact Id)
  
-* Functionality: 
-  * updateContactRequest: Uses PUT method to update the status of the contact, using status and Id (which is the Id of the contact in the contactlist table)
+_**Functionality:**_
+  
+* updateContactRequest: Uses PUT method to update the status of the contact, using status and Id (which is the Id of the contact in the contactlist table)
 
-### useUploadURL.js 
+### 8. useUploadURL.js 
 
 This hook is responsible for creating an uploadurl and a fileurl. 
 
-* Lambda functions used:
+**_Lambda functions used:_**
   * **General-Messaging-Production-Create-UploadUrl**
 
-* Functionality
+_**Functionality**_
   * getUploadUrl: Gives the filetype to the lambda function, and gets the uploadurl and fileurl. The uploadurl is used to upload the attachment to the bucket and the fileurl is put in the message array to display the file in the chat history.
 
-## /context
+## Context folder
 > The context folder is used for managing the authentication and the websocketconnection.
 
 ### AuthContext.js
@@ -222,62 +227,62 @@ This section will go into detail about the structure of the back-end messaging t
 
 > The default naming for functions that are related to messaging are General-Messaging-Production-(create, read, update or delete).
 
-### FetchContacts and FetchContacts_Guest
+### 1. FetchContacts and FetchContacts_Guest
   * Receives the userId of the user.
   * Querys the contacts of the given userId.
   * Sorts it between accepted contacts and pending contacts.
   * Returns accepted contacts and pending contacts in format of {accepted":[{"AccoId","Status", "hostId","ID", userId"}]}
 
-### GetUserInfo
+### 2. GetUserInfo
   * Receives userId of the recipient.
   * Uses cognito to fetch the user information.
   * Returns user information.
 
-### General-Messaging-Production-Read-NewMessages
+### 3. General-Messaging-Production-Read-NewMessages
   * Receives userId and recipientId.
   * Querys for sent and received chats between userId and recipientId.
   * Checks latest message based on time.
   * Returns the latest message 
 
-### General-Messaging-Production-Read-MessagesHistory
+### 4. General-Messaging-Production-Read-MessagesHistory
   * Receives userId and recipientID.
   * Querys sent and received chat between userId and recipientId.
   * Sorts message based on time.
   * Returns each message in an array.
 
-### General-Messaging-Production-Read-ConnectionId
+### 5. General-Messaging-Production-Read-ConnectionId
   * Receives userid of the recipient.
   * Querys connectionId from General-Messaging-Production-WebSocketConnections table
   * Returns connectionId (This is used to send messages over the websocket).
 
-### General-Messaging-Production-Create-WebSocketMessage
+### 6. General-Messaging-Production-Create-WebSocketMessage
   * Receives message array that contains "recipientConnectionId, text and/or fileUrls, recipientId, channelId, userId, fileUrls"
   * Puts message array in Table 'Chat-7b4aavvsdrgqvkodjms6gypac4-develop'
   * If the connectionId has a value it sends it over the websocket, else it 'returns Invalid recipient connection ID'
 
-### General-Messaging-Production-Create-WebSocketConnection
+### 7. General-Messaging-Production-Create-WebSocketConnection
   * Receives userId and connectionId(Which is automatically generated by API gateway).
   * adds connectedAt which is the timestamp.
   * Inserts it into 'General-Messaging-Production-WebSocketConnections'.
 
-### General-Messaging-Production-Delete-WebSocketConnection
+### 8. General-Messaging-Production-Delete-WebSocketConnection
   * Receives connectionId
   * Deletes connection out of 'General-Messaging-Production-WebSocketConnections'
   
 
-### General-Messaging-Production-Create-UploadUrl
+### 9. General-Messaging-Production-Create-UploadUrl
   * Receives file type.
   * Sorts based on file type in which folder it is placed.
   * Creates the file key (which is later used to make the fileUrl).
   * Generates Upload url with s3.createPresignedPost.
   * Returns Fileurl and Uploadurl
 
-### General-Messaging-Production-Read-GuestBookingDetails
+### 10. General-Messaging-Production-Read-GuestBookingDetails
   * Receives hostID and guestID
   * Fetches data out of booking table 
   * Return booking data
 
-### General-Messaging-Production-Update-ContactRequests
+### 11. General-Messaging-Production-Update-ContactRequests
   * Receives Status and contactId(Id of the contact between host and guest)
   * Updates data in 'ContactList' table.
   * Returns Status
@@ -298,20 +303,6 @@ This section will go into detail about the structure of the back-end messaging t
 
 ## S3
 Web chat only has 1 bucket which is _**general-messaging-production-attachments**_
-
-## State Variables
-
-  *   chats: Stores the list of chat messages.
-  *   newMessage: Holds the value of the new message input.
-  *   showDate: Tracks whether to show the date of the last message.
-  *   unreadMessages: Stores unread message counts for each user.
-  *   lastMessageDate: Keeps track of the last message date.
-  *   selectedImage and imageUrl: For handling image uploads.
-  *   recipientId: The ID of the current chat recipient.
-  *   selectedUser: Stores data about the selected user.
-  *   chatUsers: List of users in the chat.
-  *   channelUUID: Unique identifier for the chat channel.
-
 
 ## Main JSX Structure
 
