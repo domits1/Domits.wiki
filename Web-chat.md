@@ -141,6 +141,55 @@ This hook is responsible for fetching the message history between the current us
   * addNewMessage: Adds a new message to the messages state if it doesn't already exist in the list. This is used to update the chat with new incoming messages (e.g., from WebSocket connections).
 
 
+### useFetchConnectionId.js
+
+This hook is responsible for fetching the Connection Id of the selected contact.
+
+* Lambda functions used: 
+    * **General-Messaging-Production-Read-ConnectionId** (fetches the connectionId with the given userId)
+
+* Functionality:
+
+  * fetchConnectionId: Fetches the connectionId from the backend lambda function using a userId. Gives value to 'connectionId' using setConnectionId.
+
+
+### useSendMessage.js
+
+This hook is responsible for sending messages.
+
+* Lambda functions used:
+    * **General-Messaging-Production-Create-WebSocketMessage** (If connectionId has a value it sends the message to the websocket and the 'Chat-7b4aavvsdrgqvkodjms6gypac4-develop' Table, else if there is no connectionId it only sends it to the table.)
+
+* Functionality: 
+  * sendMessageHandler: Creates a channelId using userId and recipientId, creates the message array and sends the array using sendMessage(message)(which is imported from websocket.js)
+
+### useFetchBookingDetails.js
+
+This hook is responsible for fetching the booking details of the user.
+
+* Lambda functions used:
+    * **General-Messaging-Production-Read-GuestBookingDetails**
+
+* Functionality: 
+  * fetchBookingDetails: Fetches the booking details and formats start date and end date, gives bookingDetails value using setBookingDetails(data).
+
+### useUpdateContactRequest.js
+
+this hook is responsible for updating contact request by accepting or denying the request.
+
+* Lambda functions used:
+  * **General-Messaging-Production-Update-ContactRequests** (Updates the contact request using status and the contact Id)
+ 
+* Functionality: 
+  * updateContactRequest: Uses PUT method to update the status of the contact, using status and Id (which is the Id of the contact in the contactlist table)
+
+### useUploadURL.js 
+
+This hook is responsible for 
+
+
+
+
 ## State Variables
 
   *   chats: Stores the list of chat messages.
