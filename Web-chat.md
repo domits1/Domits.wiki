@@ -26,9 +26,9 @@ The Chat component is a React functional component that serves as a chat interfa
 [Sequence diagram edit link](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Sequence%20diagram%20Web%20messaging.drawio&dark=auto#R%3Cmxfile%3E%3Cdiagram%20name%3D%22Page-1%22%20id%3D%22YVmFtqAlZWMOuMCPK-ok%22%3E7R1Zc5s4%2BNd4pn1YD0Kcj4l77rTbzmZm%2B4xBsZlilAW5SffXrzCHjT75IkYIJ31IsQwf%2BLtPMcGz1dPHLHhYfqURSSamET1N8LuJaZqOafP%2FipXf5QrCPi5XFlkcVWvbhbv4P1ItGtXqOo5I3jqRUZqw%2BKG9GNI0JSFrrQVZRh%2Fbp93TpH3Xh2BBwMJdGCRw9UccsWW56pnudv0TiRfL%2Bs7I8ctvVkF9cvVL8mUQ0cedJfx%2BgmcZpaw8Wj3NSFJgr8ZLed2HPd82D5aRlJ1yAU7zP29%2FfHuP%2Fv6Qezhc%2FfP01frDrKjxK0jW1S%2Bunpb9rlGQ0XUakQKKMcG3j8uYkbuHICy%2BfeRU52tLtkr4J8QPK3AkY%2BRp74Oi5udzxiF0RVj2m59SXeBUCKtZpv78uMW%2FXSN1uYP7BtNBRfNFA3qLFn5QYeYMLCGApI9rkjOAKU7ih%2BJwvUpuQkYzjo8CEzFnpy%2FBnCTfaR6zmKb8lDlljK52TrhJ4kXxBaMCRumaJXFKZg2DG5dBMxLwbEI0YwmWnb6Q7BznRJJGN4VM808pTfnibRTkyw1rojbS2jybs4z%2BbOTXbPBHIiD8R7G3y4US9NRrGUkCFv9qg5fhrLrDdxrzG2%2BJ49ot4liWgPacrrOQVFftSv0RQAgJgFiQLQgDgDYkbH52d6q6r1TdEgM71tS3TR9xw4iw7aM2aUT9dSqNsWNPjWHJ7OlIZn77DQYPsac3JD%2FYtmDqkN2RBSAktfT3z6J%2FmAR5HoeHqK67KCPPaiO8q4LG9hFAPVOuZpQd0t1S%2BjMvniAM6YpGwcZlEcnJHQ%2FWJmBQeTAhpxDJJK7NKo6i4nKpDykj%2F%2FP8G3%2BPSOwwCJJxCO7NjTQvLSUtDaq7yGDctlGm19Wn8Y4A6ltkYND0JVjNowBQU3XohHFbmdiQ5T2lHG9JlUucLiabkP0%2BzlaVeuGP4ASrAiXl3%2BZjOs%2Brz0mhcKL4Fz9cFIc8JGJByDaxdRHom8b6oXiitARefZfERaRWXsx%2FxM71I9RpgjdvWhKdppbC9kuz%2FNgXaCC6Wif7bKI%2BVOyzIRhxvwtYMA9yMrgis1HbeA%2BuyGAcO8tIwEje0jVzwh4JKfRPlSAygjTifz9RSbZIe22DRQ%2FKHdyD6jHOvI%2BTZEaTImvHweB7LyRh2MSfO9%2FMPduyx5mAEO0HNrrqLusIoL51lyzgLG38Pd086JYjnH%2FXRY79NixJeFOgcTF%2Fwx%2BY39tAhlkeGG9LL6M6u3YS3ny%2BLwS78VrydRgSwtnm7Y5TUd5zrF6FmAjGEjGXJdx7E%2FP6Zs%2Bg7pasB6lLksLYXQkdBXWNJQGvo5SMsG5ySFtfg28opOGwWC05OcQVaSkC6lm%2F1pTaId1ftOXqxIXnswoi6CtqLyemkCzHktKXYoUHo6ibhKMqLZlxvzeOdKnI%2BhJ09VaP9SB3HlIsysoNpVAeeHC9yg2di4pDVxvcE8IA5RGr4BHLhARJaItEz%2FlyUqJhbwcWVYlM9cpUSW9tBx6MJMpo3eDuZBPHC2gbVaOHq1mjR20q9NLeQyllVwjJ7a4uo%2BtaU9uRS5eqKjB0%2BH%2BQeU7DnwTKkGrVg5r0lSY5RV9TL%2BZo00TZwjlYDgsWdmvTe3aUBUAZAqS%2BBUZDE42Q57bthSwfJBOU%2FiQFlhEPScoVJBJcgTE5wqd18vtcLvdtAEstk8Pg9tsDSTf5A5LnwWJTRGHBHNBU%2B0yCSKam9jpYhcSHRT1NehN83czvWHsWfX9IzeTXeHt2zyKEpFgvndC0qFxIxOYC4zTbC1qgLldyrZ%2Fg5RhfZJiCxbS7W1%2FU2IQtMKVsjgwYlVU5ho3dLdL6j3ujNO1NMCSWLKWktkvBgG69Np01CGtmh5uYa3SGGBnOoGrKMkQD2nlKCIBS3c9hnDD%2BpVxULKFQaJ6Y0%2B9xEtE4b6DqGqyxKfQCmv4zrLHY09YULpUxOgw7bjiJFpt4mC25gTDWOber%2FIkmzVhzTNPP0QhtMyCdbUMBUmxtoNd%2FR5LKGapQXrY4jA3bruBoYlnsoNYRkgwXXbm2coXZFIwvl7gDCda%2BdRV6cQ1cIJrAnYeUREsDIPVOPRNQ728OMya%2FNgnX2TIoHncZ54xWsj4qdcfjWncqCJtsHEZpyyOSzIY9U2RGNeMHuN7qmh0Ekggg9S4%2FsOp0ZfIjIFiWOFEsPRefJhuX9IAWBRHVJzeD%2BEcA9S48MJ7nwrPO0lp0EroYn8x4VnvLDlvmYltqRQYmBK6sfw3ZYsw%2BcAMb6nMMbXwdbNxGtN0wp%2BtGNhzS4D1sSDJadseJudOuMD69xRErNCrIPGVXqeKSDnldd3DpCC4tx3j3TKaY7mnIp0pQJONdmrSaIOD%2BDF3jqnlbL4txSo3LHLbZ00OXajeRgFItMC%2BujRF5luC6dd0swwRlfuXUg7HpB8LCpbAFxLZiU0IE29iMzncQaci169Tf%2FecC5Ypk44A9aleNdzIBjDu8LdJyT86TbNGg45OmYV%2Bq3wKCUt1vYWrY%2FMg92D2tcjsEdqUZSdH3vZy01HKo6Wg2x5l5FGdKh7MRllUNe9ybZda2uNezLwuUB9l4gdKNChA%2BL5C5tgw958m24samP6116fkRieBZyYD1vpclLFjWVa7J6PuPPLGDQpavx45SAXoNAq3OQaBYHwOQepcWGASC5HC5AWlGggIci1djzBd7guXBEstjqs0XY1mH8OumYMedCFvYYEAyzqu2yo97DEBfxC6OnphS6Fpw28r1Pki9K9TzSqlXaQ49f4pRRwKCLinV%2FexYUi5lNCMSkxjty8npr0RFe2hJJkEU28Oai14W4m1J4Vo14l9eV7Sosmwx39ZZXwFIfesr64UnMEzR%2BnTdb2obfO2D1DspYerirnoRhKAAw7E2HG7pfrBJFyvVf1rO6%2BrjjHd%2FrY0ISbVA6fg2UOQhYWNN2VsIJPQF8wIXrKBquP%2Boadh7XidyDE9iDu2CmgLiSZ%2F9AAvOaovb0IV564SarJ6F%2BRJ1w%2Fk0RpuS3XcEhKAU7wjYtLdppVuQsFWTdaJuAS12lxMW%2B7wo7Mq9kCKwalGocw8%2BgKQ8JWjDCG22ZyZ%2FVHMspoXb%2Ft3gcyz2ecOq1y5DlmVMLavN%2FF27jbeb6w%2FVbVy%2FV%2FaVuBscORd6oXrxDm%2BnPaJ0ucl%2B%2FjGjRS1yezq358uvNCLFGf8D%3C%2Fdiagram%3E%3C%2Fmxfile%3E)
 
 
-# Front-end Architecture
-
 ***
+
+# Front-end Architecture
 
 ## Overview
 
@@ -211,9 +211,10 @@ This file gets the current user and gives the userId value to use within -Messag
 ### WebSocketContext.js
 This is file is to connect to the websocket.
 
-# Back-end Architecture
 
 ***
+
+# Back-end Architecture
 
 ## Overview
 
@@ -224,30 +225,23 @@ This section will go into detail about the structure of the back-end messaging t
 The default naming for functions that are related to messaging are General-Messaging-Production-(create, read, update or delete).
 
 ### FetchContacts and FetchContacts_Guest
-
-* Functionality
   * Receives the userId of the user.
   * Querys the contacts of the given userId.
   * Sorts it between accepted contacts and pending contacts.
   * Returns accepted contacts and pending contacts in format of {accepted":[{"AccoId","Status", "hostId","ID", userId"}]}
 
-
 ### GetUserInfo
-
-* Functionality
   * Receives userId of the recipient.
   * Uses cognito to fetch the user information.
   * Returns user information.
 
 ### General-Messaging-Production-Read-NewMessages
-
   * Receives userId and recipientId.
   * Querys for sent and received chats between userId and recipientId.
   * Checks latest message based on time.
   * Returns the latest message 
 
 ### General-Messaging-Production-Read-MessagesHistory
-
   * Receives userId and recipientID.
   * Querys sent and received chat between userId and recipientId.
   * Sorts message based on time.
@@ -268,8 +262,27 @@ The default naming for functions that are related to messaging are General-Messa
   * adds connectedAt which is the timestamp.
   * Inserts it into 'General-Messaging-Production-WebSocketConnections'.
 
-### 
+### General-Messaging-Production-Delete-WebSocketConnection
+  * Receives connectionId
+  * Deletes connection out of 'General-Messaging-Production-WebSocketConnections'
+  
 
+### General-Messaging-Production-Create-UploadUrl
+  * Receives file type.
+  * Sorts based on file type in which folder it is placed.
+  * Creates the file key (which is later used to make the fileUrl).
+  * Generates Upload url with s3.createPresignedPost.
+  * Returns Fileurl and Uploadurl
+
+### General-Messaging-Production-Read-GuestBookingDetails
+  * Receives hostID and guestID
+  * Fetches data out of booking table 
+  * Return booking data
+
+### General-Messaging-Production-Update-ContactRequests
+  * Receives Status and contactId(Id of the contact between host and guest)
+  * Updates data in 'ContactList' table.
+  * Returns Status
 
 ## State Variables
 
