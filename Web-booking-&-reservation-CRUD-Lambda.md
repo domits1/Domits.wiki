@@ -28,6 +28,10 @@ Authorization will be implemented, and there will be an check to see if data is 
 # Architectural pattern
 ...
 
+# API Information
+The API used is an REST api called: Booking-API-Develop
+...
+
 # Class diagram
 ![ReservationsCRUD drawio](https://github.com/user-attachments/assets/a2d0b969-836d-4ee3-8931-6aedc80742be)
 
