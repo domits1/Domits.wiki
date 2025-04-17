@@ -75,26 +75,17 @@ POST Request example: (Updated, 16-4)
 ```
 GET Request example:
 > [!NOTE]
-> The readType has three known values, `property`, `guest` and `createdAt`. It runs querys based on GSI's.
+> The readType has four known values, `property`, `guest`, `createdAt` and `paymentId` It runs querys based on GSI's.
 >  The query works like this:
 ```
 		property: property_id (partition key)
 		guest: guest_id (partition key)
 		createdAt: createdAt (partition key), property_id (sort key)
+                paymentId: paymentID (partition key)
 ```
-
+GET requests use querystringparameters
 ```
-{
-  "httpMethod": "GET",
-  "readType": "guest",
-  "headers": {
-    "Authorization": "token!"
-  },
-  "identifiers": {
-    "property_Id": "ABCDEF",
-    "guest_Id": "1"
-  }
-}
+query on paymentID: readType=paymentId&paymentID=223cea5a-41d3-48cd-8578-184f14e6b47c
 ```
 
 ## Todo Wiki:
