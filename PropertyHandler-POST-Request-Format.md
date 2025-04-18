@@ -31,14 +31,6 @@
                 "availableEndDate": "Number"
             }
         ],
-        "propertyAvailabilityRestrictions": [
-            {
-                "id": "String",
-                "property_id": "String",
-                "restriction": "String",
-                "value": "Number"
-            }
-        ],
         "propertyCheckIn": {
             "property_id": "String",
             "checkIn": {
@@ -88,7 +80,8 @@
         "propertyImages": [
             {
                 "property_id": "String",
-                "key": "String"
+                "key": "String",
+                "image": "String"
             }
         ],
         "propertyTechnicalDetails": {
