@@ -91,5 +91,4 @@ query on paymentID: readType=paymentId&paymentID=223cea5a-41d3-48cd-8578-184f14e
 ## Todo Wiki:
 - [ ] Update sequence/class diagram to current code for create/read
 - [ ] Show proper flow for creating a booking (flowchart) in Domits
-- [ ] Update GET requests examples
 - [ ] ...
