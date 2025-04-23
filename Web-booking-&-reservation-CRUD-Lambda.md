@@ -51,21 +51,21 @@ Flow of the Create booking [(Code)](https://raw.githubusercontent.com/Bambaclad1
 ![mermaid-flow-1x](https://github.com/user-attachments/assets/9e65e49b-c9d5-49e2-90a3-d461a162e092)
 ...
 # Request formats
-POST Request example: (Updated, 16-4)
+POST Request example: (Updated, 23-4)
 ```
 {
     "body": {
         "identifiers": {
             "property_Id": "606519ba-89a4-4e52-a940-3e4f79dabdd7",
             "guest_Id": "0f5cc159-c8b2-48f3-bf75-114a10a1d6b3",
-            "payment_Id": "674a60f5-c2e5-43f9-bae7-38ed8f59cc20"
+            "payment_Id": "0000"
         },
         "general": {
             "guests": 1,
             "latePayment": false,
             "status": "Accepted",
             "arrivalDate": 1744848000000,
-            "departureDate": 1745452800000
+            "departureDate": 1744934400000
         },
         "tax": {
             "tourism": 1.09
