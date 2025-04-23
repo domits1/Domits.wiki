@@ -13,7 +13,6 @@
 
 When paginating add the following query string parameters to the url.
 
-`lastEvaluatedKeyStatus=ACTIVE`.
 `lastEvaluatedKeyCreatedAt="Number"`.
 `lastEvaluatedKeyId="String"`.
 
@@ -21,7 +20,7 @@ Replace the 'Number' and 'String' with the actual createdAt- and id attributes o
 
 Example of a paginated request url:
 
-`URL: https://wkmwpwurbc.execute-api.eu-north-1.amazonaws.com/default/property/bookingEngine/all?lastEvaluatedKeyStatus=ACTIVE&lastEvaluatedKeyCreatedAt=1&lastEvaluatedKeyId=1`
+`URL: https://wkmwpwurbc.execute-api.eu-north-1.amazonaws.com/default/property/bookingEngine/all?lastEvaluatedKeyCreatedAt=1&lastEvaluatedKeyId=1`
 
 ```json
 {
