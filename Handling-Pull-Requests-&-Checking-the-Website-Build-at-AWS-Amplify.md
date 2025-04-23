@@ -90,4 +90,14 @@ Go back to the AWS Amplify Console to ensure the new build succeeds.
 
 If issues persist, repeat the troubleshooting steps.
 
+## Important things to know:
+
+### For reviewers:
+Make sure that if changes are made by the developer who created the pull request, the pull request is reviewed again. Also, make sure to check at least a few times a day to see if any changes have been made by the developer.
+
+### For developers creating pull requests:
+Make sure to read the review carefully, and if changes are requested, make sure to apply them to your pull request. I've noticed that when reviews are made and changes are requested, nothing ends up being adjusted.
+
+Pull requests that are not responded to within 1 week will be closed. I will give developers this week to make the necessary changes to their pull requests and for new reviews to be done once those changes are made.
+
 By following these guidelines, you can efficiently handle pull requests and ensure the stability and reliability of your web application builds using AWS Amplify.
