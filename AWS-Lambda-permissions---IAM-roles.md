@@ -1,6 +1,4 @@
-Know the difference between .mjs and .js. The code is a tiny bit different between eachother.
-
-# Lambda
+# AWS Lambda permissions / IAM roles and policies
 
 Know the difference between .mjs and .js. The code is a tiny bit different between eachother.
 
