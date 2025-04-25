@@ -1,8 +1,5 @@
 # AWS Lambda permissions / IAM roles and policies
 
-Know the difference between .mjs and .js. The code is a tiny bit different between eachother.
-
-
 ## Lambda Premissions
 
 ### Step 1: Giving your lambda function an role
