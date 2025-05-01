@@ -4,8 +4,7 @@ To achieve this, get the current year, month and day. Next call `Date.UTC(year, 
 
 When retrieving data from the backend, you have to convert the timestamp to the users' own timezone. You can achieve this by doing the following:
 
-`
-const utcString = 123456789; (This field is the one from the database)
+`const utcString = 123456789; (This field is the one from the database)
 
 const date = new Date(utcString);
 
@@ -33,5 +32,4 @@ const formatter = new Intl.DateTimeFormat(language, {
 });
 
 
-const newDate = new Date(formatter.format(date)).getTime();
-`
+const newDate = new Date(formatter.format(date)).getTime();`
