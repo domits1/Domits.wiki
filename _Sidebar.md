@@ -131,4 +131,5 @@
 * [Tax and taxtech](https://github.com/domits1/Domits/wiki/Tax-and-Taxtech)
 
 ## ℹ️  **Other**
-* ...
+* Standards
+  * [Timezones](https://github.com/domits1/Domits/wiki/Timezone-conversion)
