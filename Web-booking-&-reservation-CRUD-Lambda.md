@@ -1,5 +1,3 @@
-
-
 # Core information
 For naming concerns, we refer to reservations in the front-end and booking in the back-end. In the lambda function, both keywords booking and reservations are used, but that has to be one name to ensure naming consistency. This is planned to be changed to that.
 
@@ -22,14 +20,14 @@ All API requests will go through this lambda function (General-Bookings-CRUD-Boo
 ...
 
 # Security
-Soon to be implemented Authorization will use your access_token. 
+Authorization will use your access_token. 
 *How to grab your access token?*
+
 1. Head to domits.com
 2. Open the Dev console (CTRL+SHIFT+I)
 3. Click the application tab, copy the token from **CognitoIdentityServiceProvider**.xxxxxxxxxxxxxxxx...**accessToken**
 4. Copy and paste this into your request as header (If you're using Postman or any API application to invoke the request, be aware that the accessToken resets every hour.)
 
-Authorization will be implemented, and there will be an check to see if data is being handled correctly, incorrect data will return a 400.
 ...
 
 # Architectural pattern
@@ -54,18 +52,22 @@ Flow of the Create booking [(Code)](https://raw.githubusercontent.com/Bambaclad1
 POST Request example: (Updated, 23-4)
 ```
 {
+    "httpMethod" : "POST",
+    "headers": {
+        "Authorization": "null"
+    },
     "body": {
         "identifiers": {
             "property_Id": "606519ba-89a4-4e52-a940-3e4f79dabdd7",
             "guest_Id": "0f5cc159-c8b2-48f3-bf75-114a10a1d6b3",
-            "payment_Id": "0000"
+            "payment_Id": "223cea5a-41d3-48cd-8578-184f14e6b47c"
         },
         "general": {
             "guests": 1,
             "latePayment": false,
             "status": "Accepted",
-            "arrivalDate": 1744848000000,
-            "departureDate": 1744934400000
+            "arrivalDate": 1744934400000,
+            "departureDate": 1745020800000
         },
         "tax": {
             "tourism": 1.09
@@ -75,18 +77,20 @@ POST Request example: (Updated, 23-4)
 ```
 GET Request example:
 > [!NOTE]
-> The readType has four known values, `property`, `guest`, `createdAt` and `paymentId` It runs querys based on GSI's.
->  The query works like this:
-```
-		property: property_id (partition key)
-		guest: guest_id (partition key)
-		createdAt: createdAt (partition key), property_id (sort key)
-                paymentId: paymentID (partition key)
-```
-GET requests use querystringparameters
-```
-query on paymentID: readType=paymentId&paymentID=223cea5a-41d3-48cd-8578-184f14e6b47c
-```
+> The readType has six known values, `property`, `guest`, `createdAt`, `paymentId`, `hostId` and `departureDate` It runs querys based on GSI's.
+
+### get by PropertyID [Token Needed]
+***Usecase: Get bookings based on Property ID.***
+***Returns: Every item in a table***
+https://92a7z9y2m5.execute-api.eu-north-1.amazonaws.com/development/bookings?property_Id=606519ba-89a4-4e52-a940-3e4f79dabdd7&readType=property
+
+### get by GuestID [token Needed[
+***Usecase: Get bookings based on GuestID.***
+***Returns: Every item in a table***
+https://92a7z9y2m5.execute-api.eu-north-1.amazonaws.com/development/bookings?readType=guest&guest_Id=0f5cc159-c8b2-48f3-bf75-114a10a1d6b3
+
+### get by createdAt
+to be updated...
 
 ## Todo Wiki:
 - [ ] Update sequence/class diagram to current code for create/read
