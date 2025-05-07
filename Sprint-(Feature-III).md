@@ -1,4 +1,4 @@
-**Domits Sprint (Open API/Marketplace)**
+**Domits Sprint (Feature III)**
 
 **Sprint goal:**
 * [API’s research](https://github.com/domits1/Domits/milestone/34)
