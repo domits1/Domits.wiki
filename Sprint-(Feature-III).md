@@ -1,4 +1,4 @@
-**Domits Sprint (Short Term Rental (STR) Data)**
+**Domits Sprint (Feature III)**
 
 **Sprint goal:**
 * [Short Term Rental (STR) Data](https://github.com/domits1/Domits/milestone/52)
