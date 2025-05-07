@@ -32,6 +32,7 @@ Team Red
 * Sem - Red. UX/UI design/frontend, Profile management, Reservations, Finance
 * Yusuf - Red. [QA testing](https://github.com/domits1/Domits/issues/88), Cypress, [Pages](https://github.com/domits1/Domits/issues/162)
 * Alessander - Red. [Messaging](https://github.com/domits1/Domits/milestone/16), Notifications, Unified inbox, Support & AI
+* Glinshi - Red. Frontend. UX/UI Design.
 
 -
 
