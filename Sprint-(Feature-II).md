@@ -1,4 +1,4 @@
-**Domits Sprint (Housekeeping (Mostpros))**
+**Domits Sprint (Feature II)**
 
 **Sprint goal:**
 * [Housekeeping (Mostpros) Milestone](https://github.com/domits1/Domits/milestone/41)
