@@ -1,21 +1,23 @@
-**Domits Sprint (App Host/Guest Experience)**
+**Domits Sprint (Host/Guest Experience 2)**
 
 **Sprint goal:**
+* [Web: Host Experience (Onboarding + Dashboard)](https://github.com/domits1/Domits/milestone/23)
+* [Web: Guest Experience (Booking Engine + Dashboard)](https://github.com/domits1/Domits/milestone/22)
 * [App: Host Experience (Onboarding + Dashboard)](https://github.com/domits1/Domits/milestone/25)
 * [App: Guest Experience (Booking Engine + Dashboard)](https://github.com/domits1/Domits/milestone/26)
 
 **Sprint duration:**
-* x-month-year until x-month-year (2 weeks)
+* 7 may until 21 may (2 weeks)
 
 **Sprint planning meeting & goal:**
-* Monday x-month-year
+* Monday 7 may
 * Introduce sprint goal
 * Determine together which backlog items are included (issues)
 * Division of tasks based on issues (Github Projects)
 * Define definition of done
 
 **Sprint review:**
-* Monday x-month-year
+* Monday 21 may
 * Duration review = 60 to 120 minutes
 * All stakeholders present
 * ++ Here we demonstrate what's done, what's not, why, major blockers, risks and determine future adaptations++
