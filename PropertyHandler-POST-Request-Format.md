@@ -63,7 +63,6 @@
             "property_id": "String",
             "roomRate": "Number",
             "cleaning": "Number",
-            "service": "Number"
         },
         "propertyRules": [
             {
