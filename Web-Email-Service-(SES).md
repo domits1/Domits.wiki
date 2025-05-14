@@ -55,9 +55,9 @@ In this case, it must contain a body object that includes:
 
     - `toEmail`: The recipient's email address
 
-- `subject`: The email subject line
+    - `subject`: The email subject line
 
-- `body`: The email content (plain text or HTML)
+    - `body`: The email content (plain text or HTML)
 
 - `JSON.stringify(payload)`: The payload must be a string when sending it via InvokeCommand. This ensures it’s correctly formatted for the receiving Lambda.
 
