@@ -53,7 +53,7 @@ await lambdaClient.send(new InvokeCommand({
 - `Payload`: This is the input data sent to the target Lambda function.
 In this case, it must contain a body object that includes:
 
-- `toEmail`: The recipient's email address
+    - `toEmail`: The recipient's email address
 
 - `subject`: The email subject line
 
