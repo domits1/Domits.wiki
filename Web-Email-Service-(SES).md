@@ -26,6 +26,25 @@ The Lambda expects a JSON `body` with the following structure:
 All fields are required. If one or more fields are missing, the function returns an HTTP 400 error.
 
 ## **Example Usage from Another Lambda**
+```
+import { LambdaClient, InvokeCommand } from "@aws-sdk/client-lambda";
+
+const lambdaClient = new LambdaClient({ region: "eu-north-1" });
+
+const payload = {
+  body: {
+    toEmail: "user@example.com",
+    subject: "Booking Confirmation",
+    body: "Your booking has been confirmed!"
+  }
+};
+
+await lambdaClient.send(new InvokeCommand({
+  FunctionName: "EmailNotificationService",
+  Payload: JSON.stringify(payload),
+}));
+
+```
 
 ✅ Amazon SES Production Access
 Our application now has production access for Amazon Simple Email Service (SES). This means:
