@@ -4,7 +4,7 @@ Web Email System – SES Usage Guidelines
 The EmailNotificationService is an AWS Lambda function designed to handle email delivery using AWS Simple Email Service (SES). It serves as a centralized, reusable service that can be invoked by other Lambda functions, eliminating the need to duplicate email logic across the codebase.
 
 ## **Name**
-The name of the lambda function is :"EmailNotificationService".
+The name of the lambda function is : "EmailNotificationService".
 
 ✅ Amazon SES Production Access
 Our application now has production access for Amazon Simple Email Service (SES). This means:
