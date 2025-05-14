@@ -17,6 +17,11 @@ The Lambda expects a JSON `body` with the following structure:
   "body": "Plain text content of the email"
 }
 ```
+### Description of parameters:
+
+- `toEmail` (string): The recipient’s email address (e.g., "user@example.com")
+- `subject` (string): The subject of the email (e.g., "Booking Confirmation")
+- `body` (string): The message content, in plain text
 All fields are required. If one or more fields are missing, the function returns an HTTP 400 error.
 
 ✅ Amazon SES Production Access
