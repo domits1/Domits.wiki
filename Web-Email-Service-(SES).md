@@ -61,7 +61,7 @@ In this case, it must contain a body object that includes:
 
 - `JSON.stringify(payload)`: The payload must be a string when sending it via InvokeCommand. This ensures it’s correctly formatted for the receiving Lambda.
 
-- `await lambdaClient.send(...)`: This sends the actual request to the EmailNotificationService Lambda. You can optionally handle or log the response afterward.
+- `await lambdaClient.send(...)`: This sends the actual request to the EmailNotificationService Lambda.
 
 ✅ Amazon SES Production Access
 Our application now has production access for Amazon Simple Email Service (SES). This means:
