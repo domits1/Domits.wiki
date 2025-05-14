@@ -8,15 +8,13 @@ The name of the lambda function is : "EmailNotificationService".
 
 ## **Input Parameters**
 
-The Lambda expects a JSON with the following structure:
+The Lambda expects a JSON `body` with the following structure:
 
 ```json
-body {
-    {
-      "toEmail": "recipient@example.com",
-      "subject": "Email Subject",
-      "body": "Plain text content of the email"
-    }
+{
+  "toEmail": "recipient@example.com",
+  "subject": "Email Subject",
+  "body": "Plain text content of the email"
 }
 ```
 
