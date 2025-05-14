@@ -48,20 +48,20 @@ await lambdaClient.send(new InvokeCommand({
 ### Explanation:
 - `LambdaClient`: This is the AWS SDK client used to call one Lambda function from another. You need to specify the AWS region where the target Lambda is deployed (in this case, "eu-north-1").
 
-InvokeCommand: This command is used to invoke a specific Lambda function. You pass in the name of the function and the payload (the data you want to send).
+- `InvokeCommand`: This command is used to invoke a specific Lambda function. You pass in the name of the function and the payload (the data you want to send).
 
-Payload: This is the input data sent to the target Lambda function.
+- `Payload`: This is the input data sent to the target Lambda function.
 In this case, it must contain a body object that includes:
 
-toEmail: The recipient's email address
+- `toEmail`: The recipient's email address
 
-subject: The email subject line
+- `subject`: The email subject line
 
-body: The email content (plain text or HTML)
+- `body`: The email content (plain text or HTML)
 
-JSON.stringify(payload): The payload must be a string when sending it via InvokeCommand. This ensures it’s correctly formatted for the receiving Lambda.
+- `JSON.stringify(payload)`: The payload must be a string when sending it via InvokeCommand. This ensures it’s correctly formatted for the receiving Lambda.
 
-await lambdaClient.send(...): This sends the actual request to the EmailNotificationService Lambda. You can optionally handle or log the response afterward.
+- `await lambdaClient.send(...)`: This sends the actual request to the EmailNotificationService Lambda. You can optionally handle or log the response afterward.
 
 ✅ Amazon SES Production Access
 Our application now has production access for Amazon Simple Email Service (SES). This means:
