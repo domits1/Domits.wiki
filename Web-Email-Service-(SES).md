@@ -63,6 +63,8 @@ In this case, it must contain a body object that includes:
 
 - `await lambdaClient.send(...)`: This sends the actual request to the EmailNotificationService Lambda.
 
+## **Amazon SES Production Usage Guidelines**
+
 ✅ Amazon SES Production Access
 Our application now has production access for Amazon Simple Email Service (SES). This means:
 
