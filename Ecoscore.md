@@ -1,7 +1,20 @@
+# Ecoscore 
 ## Introduction
 
-As a base for our ecoscoring system, we have thought up a simple formula.
+Every property has amenities.
+See the underlying class diagrams 
+
+* [Amenity class diagram](https://github.com/domits1/Domits/wiki/Amenity)
+
+* [Property class diagram](https://github.com/domits1/Domits/wiki/Property-Class-Diagram-MermaidFlow)
+
+
+###
+At the core of our ecoscoring system, we have thought up a simple formula.
 The idea is that every amenity has a certain amount of points, and that these together build up the score. 
+
+Every amenity-category line has a base score, with the number 5 being the highest score for an amenity.
+Most amenities will be scored based on their category, for simplicity.
 
 example:
 
@@ -21,10 +34,6 @@ example:
   }
 }
 ```
-
-The number 5 being the highest score for an amenity.
-Most amenities will be scored based on their category, for simplicity.
-
 
 | Category                | Default Score | Based on entries...                                                                |
 |-------------------------|---------------|------------------------------------------------------------------------------------|
