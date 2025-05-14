@@ -72,6 +72,17 @@ After installing all packages, press the shift key two times to open a search po
 Press ctrl + f and lookup: "ViewPropTypes", it will show you a console.error. Comment out the entire getter. (You will have to do this step everytime you run "npm install")
 
 
+## Testing environment setup
+In order to setup your project environment to testing add an .env file in Domits/app/Domits with the following lines:
+```
+REACT_APP_EXAMPLE=This is an example. Copy + Paste this file in the same directory and remove .example from the file name
+REACT_APP_EXAMPLE_EXPLANATION=In React-Native, you need REACT_APP in front of your variables.
+REACT_APP_EXAMPLE_RENDERING=Whenever you make changes to .env files. You must run "npx react-native start --reset-cache"
+REACT_APP_TESTING=true
+```
+
+When you're done testing or experience issues with using the right repositories, ensure `REACT_APP_TESTING` is set to `false` and restart your application using `npx react-native start --reset-cache`.
+
 ## Final build setup
 In Android Studio, go to your 'Device Manager' tab. Click on the '+' followed by 'Create Virtual Device'. 
 
@@ -86,3 +97,29 @@ Click the Start button on your emulator and your emulator will start in the 'Run
 In your terminal, type `npx react-native start`. Wait for Metro to start, once you see an option in your terminal saying: "a - run on Android", press: "a".
 
 Now wait for Android Studio to prepare a build and download it on your emulator. This can take quite some time.
+
+## Alternatives to Android Studio
+You can also start an AVD (Android Virtual Device) manually in the cmd terminal and use your preferred IDE to start the application.
+
+Open the cmd terminal and go to your following file location by running the following line:
+```
+cd AppData\Local\Android\Sdk\emulator
+```
+
+Check the available emulators with:
+```
+emulator -list-avds
+```
+
+Start your desired emulator with:
+```
+emulator -writable-system -avd [emulator-name]
+```
+and replace [emulator-name] with an emulator from the available list.
+
+---
+
+In your IDE, start your application by running the following in Domits/app/Domits:
+```
+npx react-native run-android
+```
