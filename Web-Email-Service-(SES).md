@@ -15,7 +15,7 @@ The Lambda expects a JSON `body` with the following structure:
   "toEmail": "recipient@example.com",
   "subject": "Email Subject",
   "body": "Plain text content of the email"
-}```
+} \`\`\`
 
 ✅ Amazon SES Production Access
 Our application now has production access for Amazon Simple Email Service (SES). This means:
