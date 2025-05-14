@@ -1,0 +1,56 @@
+## Introduction
+
+As a base for our ecoscoring system, we have thought up a simple formula.
+The idea is that every amenity has a certain amount of points, and that these together build up the score. 
+
+example:
+
+```json
+{
+  "id": {
+    "S": "76"
+  },
+  "amenity": {
+    "S": "Solar panels"
+  },
+  "category": {
+    "S": "EcoFriendly"
+  },
+  "eco-score": {
+    "N": "5"
+  }
+}
+```
+
+The number 5 being the highest score for an amenity.
+Most amenities will be scored based on their category, for simplicity.
+
+
+| Category                | Default Score | Based on entries...                                                                |
+|-------------------------|---------------|------------------------------------------------------------------------------------|
+| Travelyst certification | 60            | If receiving the travelyst certification, the accommodation gets a minimum pass.)  |
+| Accessibility           | 1             | (Scores 1 for accessibility and sustainability of the property)                    |
+| EcoFriendly             | 3             | (Scores range from 2–5, with 3 being average)                                      |
+| Essentials              | 1             | (All scored 1 where set, based on the premise it would limit extra trips to shops) |
+| Convenience             | 3             | (EV charger = 4, others blank — 3 as compromise)                                   |
+| LivingArea              | 1             | (All 1, neutral amenities)                                                         |
+| FamilyFriendly          | 1             | (All 1, neutral amenities)                                                         |
+| Kitchen                 | 1             | (All 1 neutral amenities)                                                          |
+| Laundry                 | 2             | (Detergent = blank, washer/dryer = blank, drying rack = blank — estimated 2)       |
+| Outdoor                 | 2             | (Grill, garden, fire pit, patio — neutral to moderately positive)                  |
+| Technology              | 1             | (All blank, mildly neutral/negative for eco)                                       |
+| Bathroom                | 1             | (All blank — neutral hygiene items)                                                |
+| Bedroom                 | 1             | (All blank — standard furnishings)                                                 |
+| Safety                  | 1             | (Smoke detector, fire extinguisher — important but eco-neutral)                    |
+| ExtraServices           | 0             | (Services like housekeeping, chef, etc. — often negative or neutral)               |
+
+The formula ultimately will be as follows:
+
+1. gather the **sum of property amenity eco-scores** 
+2. calculate the max score
+3. the result will be a fraction between 0-1
+4. multiply by 5 to make it a 5 star rating
+
+$$
+\text{eco-score} = \frac{\sum \text{property amenity eco-scores}}{\text{max score}} \times 5
+$$
