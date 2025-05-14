@@ -46,7 +46,7 @@ await lambdaClient.send(new InvokeCommand({
 
 ```
 ### Explanation:
-LambdaClient: This is the AWS SDK client used to call one Lambda function from another. You need to specify the AWS region where the target Lambda is deployed (in this case, "eu-north-1").
+- `LambdaClient`: This is the AWS SDK client used to call one Lambda function from another. You need to specify the AWS region where the target Lambda is deployed (in this case, "eu-north-1").
 
 InvokeCommand: This command is used to invoke a specific Lambda function. You pass in the name of the function and the payload (the data you want to send).
 
