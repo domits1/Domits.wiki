@@ -17,6 +17,7 @@ The Lambda expects a JSON `body` with the following structure:
   "body": "Plain text content of the email"
 }
 ```
+All fields are required. If one or more fields are missing, the function returns an HTTP 400 error.
 
 ✅ Amazon SES Production Access
 Our application now has production access for Amazon Simple Email Service (SES). This means:
