@@ -52,13 +52,13 @@ example:
 | LivingArea              | 1             | (All 1, neutral amenities)                                                         |
 | FamilyFriendly          | 1             | (All 1, neutral amenities)                                                         |
 | Kitchen                 | 1             | (All 1 neutral amenities)                                                          |
-| Laundry                 | 2             | (Detergent = blank, washer/dryer = blank, drying rack = blank — estimated 2)       |
-| Outdoor                 | 2             | (Grill, garden, fire pit, patio — neutral to moderately positive)                  |
-| Technology              | 1             | (All blank, mildly neutral/negative for eco)                                       |
-| Bathroom                | 1             | (All blank — neutral hygiene items)                                                |
-| Bedroom                 | 1             | (All blank — standard furnishings)                                                 |
-| Safety                  | 1             | (Smoke detector, fire extinguisher — important but eco-neutral)                    |
-| ExtraServices           | 0             | (Services like housekeeping, chef, etc. — often negative or neutral)               |
+| Laundry                 | 0-2             | (Detergent = 0, ecodetergent = 4, washer/dryer = 0, drying rack = 2)       |
+| Outdoor                 | 0-2             | (Grill, garden, fire pit, patio — 0 to 2 (for e.g. local veggies)                  |
+| Technology              | 1             | (All 0, mildly neutral/negative for eco)                                       |
+| Bathroom                | 1             | (All 0 — 3 ecological soaps)                                                |
+| Bedroom                 | 1             | (All 0 — standard furnishings)                                                 |
+| Safety                  | 1             | (All 0 Smoke detector, fire extinguisher — important but eco-neutral)                    |
+| ExtraServices           | 0             | (Services like housekeeping, chef, etc. — negative for staff (travel)- 0 (live-in staff)               |
 
 The formula ultimately will be as follows:
 
