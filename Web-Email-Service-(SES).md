@@ -6,6 +6,17 @@ The EmailNotificationService is an AWS Lambda function designed to handle email 
 ## **Name**
 The name of the lambda function is : "EmailNotificationService".
 
+## **Input Parameters**
+
+The Lambda expects a JSON `body` with the following structure:
+
+```json
+{
+  "toEmail": "recipient@example.com",
+  "subject": "Email Subject",
+  "body": "Plain text content of the email"
+}
+
 ✅ Amazon SES Production Access
 Our application now has production access for Amazon Simple Email Service (SES). This means:
 
