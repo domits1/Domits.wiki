@@ -1,6 +1,7 @@
 **Domits Intro Sprint**
 
 **Sprint goal:**
+* Learn and improve [programming](https://github.com/domits1/Domits/wiki/Programming)
 * Read through [Handbook](https://docs.google.com/document/d/1VxkKQtqS_B9NvDvtcBZ7BUZCSGPUG-PHEkayGi3D6mU/)
 * Understand the [Wiki](https://github.com/domits1/Domits/wiki/) for web/app setup
 * Understand [product backlog, roadmap and vision](https://github.com/domits1/Domits/wiki/Product-Backlog,-Roadmap-and-Vision)
@@ -13,7 +14,6 @@
 * Familiarize yourself with our [code-conventions.](https://github.com/domits1/Domits/wiki/Code-conventions)
 * Set up [code convention-checkers prettier&ESLint](https://github.com/domits1/Domits/wiki/Setting-up-code-conventions-checks-(automatic-IDE)) in your IDE. 
 * Understand the code pipeline
-* Improve [programming](https://github.com/domits1/Domits/wiki/Programming)
 
 Other subjects to understand:
 * [Domain Driven Design (DDD)](https://en.wikipedia.org/wiki/Domain-driven_design)
