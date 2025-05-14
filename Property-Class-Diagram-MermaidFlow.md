@@ -1,4 +1,3 @@
-Copy + paste the code below into: https://www.mermaidflow.app/editor
 
 ```mermaid
     classDiagram
@@ -143,6 +142,7 @@ Copy + paste the code below into: https://www.mermaidflow.app/editor
     property_amenity_and_category --> "has1" property_amenities
     property_amenity_and_category --> "has1" property_amenity_categories
 ```
+Copy + paste the code below into: https://www.mermaidflow.app/editor
 
 ```
 
