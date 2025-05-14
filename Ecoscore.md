@@ -42,23 +42,23 @@ example:
 }
 ```
 
-| Category                | Default Score | Based on entries...                                                                |
-|-------------------------|---------------|------------------------------------------------------------------------------------|
-| Travelyst certification | 60            | If receiving the travelyst certification, the accommodation gets a minimum pass.)  |
-| Accessibility           | 1             | (Scores 1 for accessibility and sustainability of the property)                    |
-| EcoFriendly             | 3             | (Scores range from 2–5, with 3 being average)                                      |
-| Essentials              | 1             | (All scored 1 where set, based on the premise it would limit extra trips to shops) |
-| Convenience             | 3             | (EV charger = 4, others blank — 3 as compromise)                                   |
-| LivingArea              | 1             | (All 1, neutral amenities)                                                         |
-| FamilyFriendly          | 1             | (All 1, neutral amenities)                                                         |
-| Kitchen                 | 1             | (All 1 neutral amenities)                                                          |
-| Laundry                 | 0-2             | (Detergent = 0, ecodetergent = 4, washer/dryer = 0, drying rack = 2)       |
-| Outdoor                 | 0-2             | (Grill, garden, fire pit, patio — 0 to 2 (for e.g. local veggies)                  |
-| Technology              | 1             | (All 0, mildly neutral/negative for eco)                                       |
-| Bathroom                | 1             | (All 0 — 3 ecological soaps)                                                |
-| Bedroom                 | 1             | (All 0 — standard furnishings)                                                 |
+| Category                | Default Score | Based on entries...                                                                      |
+|-------------------------|---------------|------------------------------------------------------------------------------------------|
+| Travelyst certification | 60            | If receiving the travelyst certification, the accommodation gets a minimum pass.)        |
+| Accessibility           | 1             | (Scores 1 for accessibility and sustainability of the property)                          |
+| EcoFriendly             | 3             | (Scores range from 2–5, with 3 being average)                                            |
+| Essentials              | 1             | (All scored 1 where set, based on the premise it would limit extra trips to shops)       |
+| Convenience             | 3             | (EV charger = 4, others blank — 3 as compromise)                                         |
+| LivingArea              | 1             | (All 1, neutral amenities)                                                               |
+| FamilyFriendly          | 1             | (All 1, neutral amenities)                                                               |
+| Kitchen                 | 1             | (All 1 neutral amenities)                                                                |
+| Laundry                 | 0-2           | (Detergent = 0, ecodetergent = 4, washer/dryer = 0, drying rack = 2)                     |
+| Outdoor                 | 0-2           | (Grill, garden, fire pit, patio — 0 to 2 (for e.g. local veggies)                        |
+| Technology              | 1             | (All 0, mildly neutral/negative for eco)                                                 |
+| Bathroom                | 1             | (All 0 — 3 ecological soaps)                                                             |
+| Bedroom                 | 1             | (All 0 — standard furnishings)                                                           |
 | Safety                  | 1             | (All 0 Smoke detector, fire extinguisher — important but eco-neutral)                    |
-| ExtraServices           | 0             | (Services like housekeeping, chef, etc. — negative for staff (travel)- 0 (live-in staff)               |
+| ExtraServices           | 0             | (Services like housekeeping, chef, etc. — negative for staff (travel)- 0 (live-in staff) |
 
 The formula ultimately will be as follows:
 
