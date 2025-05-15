@@ -14,3 +14,17 @@ npm install @aws-sdk/client-lambda
 ```
 
 If you're editing your Lambda directly in the AWS Console (inline editor), you don’t need to (and can't) install this package, since the environment doesn't support adding external dependencies.
+
+## 📘 Simple Example
+Imagine you have a Lambda function called HelloService that simply returns a greeting. You want to call this function from another Lambda.
+
+## HelloService:
+```js
+export const handler = async (event) => {
+  const name = event.name || "Guest";
+  return {
+    statusCode: 200,
+    body: `Hello, ${name}!`
+  };
+};
+```
