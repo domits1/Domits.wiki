@@ -32,20 +32,26 @@ export const handler = async (event) => {
 ```js
 import { LambdaClient, InvokeCommand } from "@aws-sdk/client-lambda";
 
+// 1. Create a LambdaClient with the correct region
 const lambdaClient = new LambdaClient({ region: "eu-north-1" });
 
 export const handler = async (event) => {
+  // 2. Define the payload you want to send to the other Lambda
   const payload = {
     name: "Jack"
   };
 
+  // 3. Create the command with the function name and payload
   const command = new InvokeCommand({
-    FunctionName: "HelloService",
-    Payload: Buffer.from(JSON.stringify(payload))
+    FunctionName: "HelloService", // the name of the Lambda you want to call
+    Payload: Buffer.from(JSON.stringify(payload)) // must be a Buffer
   });
 
   try {
+    // 4. Send the command
     const response = await lambdaClient.send(command);
+
+    // 5. Convert the returned payload back to JSON
     const responsePayload = JSON.parse(Buffer.from(response.Payload).toString());
 
     return {
@@ -60,3 +66,19 @@ export const handler = async (event) => {
     };
   }
 };
+```
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Step | Explanation
+-- | --
+1. LambdaClient | You create a client that can send requests to other Lambda functions.
+2. Payload | This is the input you're sending to the target Lambda function. It's similar to the event object every Lambda receives.
+3. InvokeCommand | This constructs the "request" to invoke another Lambda, including the function name and the payload.
+4. send() | This sends the request and waits for the response from the other Lambda.
+5. response.Payload | You read the response. Note: this comes back as a Buffer, so you must convert it to a string and then parse it as JSON.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
