@@ -77,7 +77,7 @@ export const handler = async (event) => {
 | 4. `send()`         | This sends the request and waits for the response from the other Lambda.     |
 | 5. `response.Payload` | You read the response. Note: this comes back as a `Buffer`, so you must convert it to a string and then parse it as JSON. |
 
-### 🛑 Important Notes
+## 🛑 Important Notes
 
 - Make sure the **Lambda function you’re invoking actually exists**, and that the **function name** is spelled correctly.
 
