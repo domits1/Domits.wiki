@@ -7,7 +7,9 @@ This is useful when you want to reuse logic (like email sending) across multiple
 
 ## 📦 Prerequisites
 
-Make sure you have installed the Lambda client package:
+If you're building your Lambda function locally, make sure to install the Lambda client SDK:
 
 ```bash
 npm install @aws-sdk/client-lambda
+
+If you're editing your Lambda directly in the AWS Console (inline editor), you don’t need to (and can't) install this package, since the environment doesn't support adding external dependencies.
