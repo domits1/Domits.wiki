@@ -17,7 +17,7 @@
   * [Agile Scrum](https://github.com/domits1/Domits/wiki/Agile-Scrum)
   * [Developer Experience (DX)](https://github.com/domits1/Domits/wiki/Developer-Experience-(DX))
   * [Domain model](https://github.com/domits1/Domits/wiki/Domain-model)
-  * [Lambda-to-Lambda Invocation](https://github.com/domits1/Domits/wiki/Lambda-to-Lambda Invocation)
+  * [Lambda-to-Lambda Invocation](https://github.com/domits1/Domits/wiki/Lambda-to-Lambda-Invocation)
  
 * **Tools**
   * [Database schema design](https://github.com/domits1/Domits/wiki/Database-schema-design)
