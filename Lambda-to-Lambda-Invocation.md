@@ -67,18 +67,14 @@ export const handler = async (event) => {
   }
 };
 ```
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Step | Explanation
--- | --
-1. LambdaClient | You create a client that can send requests to other Lambda functions.
-2. Payload | This is the input you're sending to the target Lambda function. It's similar to the event object every Lambda receives.
-3. InvokeCommand | This constructs the "request" to invoke another Lambda, including the function name and the payload.
-4. send() | This sends the request and waits for the response from the other Lambda.
-5. response.Payload | You read the response. Note: this comes back as a Buffer, so you must convert it to a string and then parse it as JSON.
+## 🧠 What’s Happening?
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+| Step                | Explanation                                                                 |
+|---------------------|------------------------------------------------------------------------------|
+| 1. `LambdaClient`   | You create a client that can send requests to other Lambda functions.        |
+| 2. `Payload`        | This is the input you're sending to the target Lambda function. It's similar to the `event` object every Lambda receives. |
+| 3. `InvokeCommand`  | This constructs the "request" to invoke another Lambda, including the function name and the payload. |
+| 4. `send()`         | This sends the request and waits for the response from the other Lambda.     |
+| 5. `response.Payload` | You read the response. Note: this comes back as a `Buffer`, so you must convert it to a string and then parse it as JSON. |
+
 
