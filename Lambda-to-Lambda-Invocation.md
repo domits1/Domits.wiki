@@ -21,10 +21,42 @@ Imagine you have a Lambda function called HelloService that simply returns a gre
 ## HelloService:
 ```js
 export const handler = async (event) => {
-  const name = event.name || "Guest";
+  const name = event.name;
   return {
     statusCode: 200,
     body: `Hello, ${name}!`
   };
 };
 ```
+## Caller Lambda
+```js
+import { LambdaClient, InvokeCommand } from "@aws-sdk/client-lambda";
+
+const lambdaClient = new LambdaClient({ region: "eu-north-1" });
+
+export const handler = async (event) => {
+  const payload = {
+    name: "Jack"
+  };
+
+  const command = new InvokeCommand({
+    FunctionName: "HelloService",
+    Payload: Buffer.from(JSON.stringify(payload))
+  });
+
+  try {
+    const response = await lambdaClient.send(command);
+    const responsePayload = JSON.parse(Buffer.from(response.Payload).toString());
+
+    return {
+      statusCode: 200,
+      body: JSON.stringify({ message: "Success", data: responsePayload })
+    };
+  } catch (error) {
+    console.error("Error invoking HelloService:", error);
+    return {
+      statusCode: 500,
+      body: JSON.stringify({ message: "Failed to invoke function" })
+    };
+  }
+};
