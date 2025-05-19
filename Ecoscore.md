@@ -55,7 +55,7 @@ These will be bad or high energy users, or bad for local ecology.
 | Category                | Default Score | Based on entries...                                                                      |
 |-------------------------|---------------|------------------------------------------------------------------------------------------|
 | Travelyst certification | 60            | If receiving the travelyst certification, the accommodation gets a minimum pass.)        |
-| Accessibility           | 1             | (Scores 1 for accessibility and sustainability of the property)                          |
+| Accessibility           | 2             | (Scores 1 for accessibility and sustainability of the property)                          |
 | EcoFriendly             | 3             | (Scores range from 2–5, with 3 being average)                                            |
 | Essentials              | 1             | (All scored 1 where set, based on the premise it would limit extra trips to shops)       |
 | Convenience             | 3             | (EV charger = 4, others blank — 3 as compromise)                                         |
