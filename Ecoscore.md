@@ -3,6 +3,10 @@
 * [Ecoscore](#ecoscore)
   * [Introduction](#introduction)
   * [The logic](#the-logic)
+  * [Points theory](#points-theory)
+    * [High sustainability (points 3-5)](#high-sustainability-points-3-5)
+    * [Neutral sustainability (1-2)](#neutral-sustainability-1-2)
+    * [Bad sustainability (0 score (counts as a negative -1)](#bad-sustainability-0-score-counts-as-a-negative--1)
   * [The formula](#the-formula)
 <!-- TOC -->
 
@@ -44,11 +48,12 @@ example:
 
 ## Points theory
 ### High sustainability (points 3-5)
+Items that actually add to the sustainability of a property.
 
 ### Neutral sustainability (1-2)
 The neutral scores i.e. 1 or 2 is mostly for the sake of having base needs covered, they could inhibit guests from leaving the house too much and therefore using multiple properties at the same time. 
 
-### Bad sustainability 
+### Bad sustainability (0 score (counts as a negative -1)
 These will be bad or high energy users, or bad for local ecology.
 
 
