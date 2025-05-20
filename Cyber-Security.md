@@ -12,21 +12,21 @@ Cyber Security
 * [AI safety (foundational security)](https://github.com/domits1/Domits/wiki/AI-safety)
 
 **Red Team:**
-* Offensive Security
-* Exploiting Vulnerabilities
-* Penetration Tests
-* Black Box Testing
-* Social Engineering
-* Web App Scanning
+* [Offensive Security](https://github.com/domits1/Domits/issues/720)
+* [Exploiting Vulnerabilities](https://github.com/domits1/Domits/issues/721)
+* [Penetration Tests](https://github.com/domits1/Domits/issues/722)
+* [Black Box Testing](https://github.com/domits1/Domits/issues/723)
+* [Social Engineering](https://github.com/domits1/Domits/issues/724)
+* [Web App Scanning](https://github.com/domits1/Domits/issues/725)
 
 **Blue Team:**
-* Defensive Security
-* Infrastructure Protection
-* Damage Control
-* Incident Response (IR)
-* Operational Security
-* Threat Hunters
-* Digital Forensics
+* [Defensive Security](https://github.com/domits1/Domits/issues/726)
+* [Infrastructure Protection](https://github.com/domits1/Domits/issues/727)
+* [Damage Control](https://github.com/domits1/Domits/issues/728)
+* [Incident Response (IR)](https://github.com/domits1/Domits/issues/729)
+* [Operational Security](https://github.com/domits1/Domits/issues/730)
+* [Threat Hunters](https://github.com/domits1/Domits/issues/731)
+* [Digital Forensics](https://github.com/domits1/Domits/issues/732)
 
 **Purple Team:**
 * Collaborative Security
