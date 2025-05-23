@@ -39,7 +39,7 @@ This section will go into detail about the structure of the front-end messaging 
 > The /pages folder contains the main files for the messaging tab. The core functionality is handled within Messages.js, which integrates key components like the contact list and chat screen.
 
 
-### 1. -Messages.js: 
+### 1. Messages.js: 
 
 This file is _**the main entry point**_ for the messaging interface. It handles authentication, WebSocket connections, contact selection, and responsive UI behavior.
 
@@ -62,7 +62,7 @@ _**Components Used:**_
 > The /components folder contains the UI components that make up the messaging interface. These components are responsible for rendering and managing different parts of the chat system.
 
 
-### 1. -ContactList.jsx
+### 1. ContactList.jsx
 
 **__Key Imports:__**
 
@@ -76,7 +76,7 @@ _**Components Used:**_
  * Handles Contact Selection: Calls handleContactClick(contactId, contactName) when a user selects a contact.
  * Sorting: Contacts are sorted based on the latest message timestamp to keep recent chats at the top.
 
-### 2. -ChatScreen.jsx
+### 2. ChatScreen.jsx
 
 This component manages the chat interface, displaying messages and allowing users to send texts and attachments.
 
@@ -109,8 +109,21 @@ _**Functionality:**_
 
 This component is the foundation of each message in the chat. It defines how a message appears by displaying the sender, timestamp, text, and any attached images.
 
-### 5. -ContactItem.js
+### 5. ContactItem.js
 This component is the foundation of each contact in the list. It defines how a contact appears and behaves by displaying the contact’s details.
+
+
+### 6 BookingTab
+
+**_Key Imports:_**
+    * UseFetchBookingDetails - Custom hook to retrieve booking and accommodation details based on host and guest IDs
+
+
+_**Functionality:**_
+    * Fetches booking details based on the dashboard type.
+    * Displays key booking information such as property details, check-in/out, guest count, and rules.
+    * If the user is a host, also shows a detailed earnings breakdown including room rate, cleaning, and service fees.
+
 
 ## Hooks folder
 > The /hooks folder mostly contains custom hooks that interact with AWS Lambda functions.
@@ -204,6 +217,19 @@ This hook is responsible for creating an uploadurl and a fileurl.
 
 _**Functionality**_
   * getUploadUrl: Gives the filetype to the lambda function, and gets the uploadurl and fileurl. The uploadurl is used to upload the attachment to the bucket and the fileurl is put in the message array to display the file in the chat history.
+
+### 9. useFetchBookingDetails.js
+
+**_Lambda functions used:_**
+    * **General-Messaging-Production-Read-GuestBookingDetails**
+    * For guests **bookingEngine/listingDetails**
+    * For Hosts **hostDashboard/single** but requires authorization token
+
+_**Functionality**_
+    * Fetches bookingDetails based on the guest and host
+    * If the booking exists, then will fetch the property data
+    * retrieves accommodation- and booking data
+
 
 ## Context folder
 > The context folder is used for managing the authentication and the websocketconnection.
