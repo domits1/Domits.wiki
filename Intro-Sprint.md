@@ -6,10 +6,10 @@
 * Understand the [Wiki](https://github.com/domits1/Domits/wiki/) for web/app setup
 * Understand [product backlog, roadmap and vision](https://github.com/domits1/Domits/wiki/Product-Backlog,-Roadmap-and-Vision)
 * Understand the [sprints](https://github.com/domits1/Domits/wiki/Domits-Sprints),  [milestones](https://github.com/domits1/Domits/milestones?direction=asc&sort=title&state=open) and [issues](https://github.com/domits1/Domits/issues)
-* Understand [vacation rentals market](https://bookdomits.com/)
 * Follow intro courses AWS. [AWS Cloud Practitioner Essentials (4 hours)](https://explore.skillbuilder.aws/learn/course/external/view/elearning/134/aws-cloud-practitioner-essentials)and [AWS Technical Essentials (4 hours)](https://explore.skillbuilder.aws/learn/course/external/view/elearning/1851/aws-technical-essentials?saa=sec&sec=prep)
+* Understand [vacation rentals market](https://bookdomits.com/)
 * Understand the product www.domits.com
-* Get access to tooling (AWS, Github, Slack, Discord, Figma, ...)
+* Get access to tooling (AWS, Github, Discord, Figma, ...)
 * Get the code locally
 * Familiarize yourself with our [code-conventions.](https://github.com/domits1/Domits/wiki/Code-conventions)
 * Set up [code convention-checkers prettier&ESLint](https://github.com/domits1/Domits/wiki/Setting-up-code-conventions-checks-(automatic-IDE)) in your IDE. 
