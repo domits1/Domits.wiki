@@ -7,8 +7,8 @@
 * [App customer journey](https://github.com/domits1/Domits/issues/64) onboardings, dashboards, search, book, chat, pay, review, API
 
 **Design Sprints**
-[* Sprint 1 Web
-](https://github.com/domits1/Domits/wiki/Web-Sprint-%231)* Sprint 2 App
+* Sprint 1 Web
+* Sprint 2 App
 * Sprint 3 Web/App
 * Sprint 4 Property Management System (PMS)
 * Sprint 5 Central Reservation Management (CRS)
