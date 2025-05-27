@@ -21,6 +21,7 @@ In your functionality, you might need some utility functions that don't really f
 
 ### Sequence
 ![image](https://github.com/user-attachments/assets/317301f2-9f58-4cfc-a0bc-ba1394d1b3d7)
+Zie: [https://github.com/domits1/Domits/wiki/Backend-development-workflow-Sequence-Diagram](https://github.com/domits1/Domits/wiki/Backend-development-workflow-Sequence-Diagram)
 
 ## Setting up your backend development environment
 To develop a backend functionality, there are a few things you must do first to get set up. The first is to install and setup the AWS CLI, next is to understand the architecture listed above and understand why it's important for each layer to have its own responsibility. And finally, you can use a script to create your functionality.
