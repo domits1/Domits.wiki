@@ -1,3 +1,4 @@
+`
 sequenceDiagram
 participant index.js
 participant controller
@@ -44,3 +45,4 @@ activate controller
 
 controller -->> index.js: Responds with status code 200 and Property[]
 deactivate controller
+`
