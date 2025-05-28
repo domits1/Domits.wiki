@@ -9,26 +9,25 @@
   * [Social proof](https://github.com/domits1/Domits/wiki/Social-Proof-To-Win)
 * **General workflow**
   * [Backend Development](https://github.com/domits1/Domits/wiki/Backend-Development-Workflow)
-  * [Programming](https://github.com/domits1/Domits/wiki/Programming)
   * [Code Conventions](https://github.com/domits1/Domits/wiki/Code-conventions)
   * [SASS / SCSS Standard](https://github.com/domits1/Domits/wiki/SASS---SCSS-Standard)
-  * [AWS Cloud Engineering](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
-  * [DevOps](https://github.com/domits1/Domits/wiki/DevOps)
-  * [Observability](https://github.com/domits1/Domits/wiki/Observability)
-  * [Site Reliability Engineering (SRE)](https://github.com/domits1/Domits/wiki/Site-Reliability-Engineering-(SRE))
   * [Scripting](https://github.com/domits1/Domits/wiki/Scripting)
-  * [Agile Scrum](https://github.com/domits1/Domits/wiki/Agile-Scrum)
-  * [Developer Experience (DX)](https://github.com/domits1/Domits/wiki/Developer-Experience-(DX))
   * [Domain model](https://github.com/domits1/Domits/wiki/Domain-model)
   * [Lambda-to-Lambda Invocation](https://github.com/domits1/Domits/wiki/Lambda-to-Lambda-Invocation)
- 
 * **Tools**
+  * [Programming](https://github.com/domits1/Domits/wiki/Programming)
   * [Database schema design](https://github.com/domits1/Domits/wiki/Database-schema-design)
   * [Daily summaries](https://github.com/domits1/Domits/wiki/Guide-for-Writing-Daily-Activity-Summaries)
   * [Technical leadership](https://github.com/domits1/Domits/wiki/Technical-Leadership)
   * [FAQ](https://github.com/domits1/Domits/wiki/Frequently-Asked-Questions-(FAQ))
   * [Debugging](https://github.com/domits1/Domits/wiki/Debugging)
   * [Disaster recovery](https://github.com/domits1/Domits/wiki/Disaster-Recovery)
+  * [AWS Cloud Engineering](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
+  * [DevOps](https://github.com/domits1/Domits/wiki/DevOps)
+  * [Observability](https://github.com/domits1/Domits/wiki/Observability)
+  * [Site Reliability Engineering (SRE)](https://github.com/domits1/Domits/wiki/Site-Reliability-Engineering-(SRE)) * [Agile Scrum](https://github.com/domits1/Domits/wiki/Agile-Scrum)
+  * [Developer Experience (DX)](https://github.com/domits1/Domits/wiki/Developer-Experience-(DX))
+
 
 ## 📱  **App**
 * **App General**
