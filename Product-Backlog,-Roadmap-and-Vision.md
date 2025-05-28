@@ -7,7 +7,7 @@
 "Empower short-term rental operators to grow, automate, and scale their businesses through an intuitive, all-in-one property management platform."
 
 **Target Users**
-* Vacation rental managers (5–500+ units)
+* Vacation rental managers (1–500+ units)
 * Independent property owners
 * Boutique hospitality brands
 * Co-hosting agencies
@@ -19,7 +19,7 @@
 * Seamless integration with Airbnb, Booking.com, Vrbo, and others
 * Custom workflows for operations, guest experience, and team collaboration
 
-**Product Roadmap **
+**Product Roadmap**
 * _How will you implement the strategy over the coming 12 months?_
 * Product goals
 * Dates or timeframes
@@ -32,30 +32,30 @@
 * Business goals
 
 **Foundation & Stability**
-Improve multi-calendar speed and performance
-Launch revamped inbox with automation triggers
-Deepen Airbnb and Booking.com API sync (reviews, promotions)
-Stripe and PayPal payment integrations
+* Improve multi-calendar speed and performance
+* Launch revamped inbox with automation triggers
+* Deepen Airbnb and Booking.com API sync (reviews, promotions)
+* Stripe and PayPal payment integrations
 
-Automation & Workflow
-Smart guest messaging templates with language detection
-Auto-assignment of tasks to cleaning and maintenance staff
-Dynamic pricing integration with Wheelhouse and PriceLabs
-Zapier & Make (Integromat) integration launch
+**Automation & Workflow**
+* Smart guest messaging templates with language detection
+* Auto-assignment of tasks to cleaning and maintenance staff
+* Dynamic pricing integration with Wheelhouse and PriceLabs
+* Zapier & Make (Integromat) integration launch
 
-Expansion & Customization
-Owner portal for visibility on bookings, income, and calendar
-Multi-language support for guest communications
-API access for enterprise users
-OTA rate parity checker
+**Expansion & Customization**
+* Owner portal for visibility on bookings, income, and calendar
+* Multi-language support for guest communications
+* API access for enterprise users
+* OTA rate parity checker
 
-Intelligence & Optimization
-AI-based revenue forecasting dashboard
-Reputation management (review response suggestions)
-Workflow builder (drag-and-drop automation tool)
-Loyalty and upsell module (extended stays, tours, etc.)
+**Intelligence & Optimization**
+* AI-based revenue forecasting dashboard
+* Reputation management (review response suggestions)
+* Workflow builder (drag-and-drop automation tool)
+* Loyalty and upsell module (extended stays, tours, etc.)
 
-Product Backlog (Sample Items)
+**Product Backlog**
 * _Which UX/UI design and features are required to achieve the next product goal?_
 * Epics, user stories
 * Workflow diagrams
@@ -63,10 +63,8 @@ Product Backlog (Sample Items)
 * Non-functional requirements (NFRs)
 
 **Epics**
-Property Operations
-Channel Management
-Automation Engine
-Guest Experience
-Analytics & Reporting
-* Booking trends and occupancy reports
-* Owner payout statement exports
+* Property Operations
+* Channel Management
+* Automation Engine
+* Guest Experience
+* Analytics & Reporting
