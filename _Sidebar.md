@@ -1,5 +1,6 @@
 ## 📝  **General**
 * * [Intro sprint](https://github.com/domits1/Domits/wiki/intro-sprint)
+
 * **Commercial**
   * [Product backlog, roadmap & vision](https://github.com/domits1/Domits/wiki/Product-Backlog,-Roadmap-and-Vision)
   * [Sprints](https://github.com/domits1/Domits/wiki/Domits-Sprints)
@@ -7,6 +8,7 @@
   * [Issues](https://github.com/domits1/Domits/issues)
   * [Design sprints](https://github.com/domits1/Domits/wiki/UX-UI-Design-Sprints)
   * [Social proof](https://github.com/domits1/Domits/wiki/Social-Proof-To-Win)
+
 * **General workflow**
   * [Backend Development](https://github.com/domits1/Domits/wiki/Backend-Development-Workflow)
   * [Code Conventions](https://github.com/domits1/Domits/wiki/Code-conventions)
@@ -14,6 +16,7 @@
   * [Scripting](https://github.com/domits1/Domits/wiki/Scripting)
   * [Domain model](https://github.com/domits1/Domits/wiki/Domain-model)
   * [Lambda-to-Lambda Invocation](https://github.com/domits1/Domits/wiki/Lambda-to-Lambda-Invocation)
+
 * **Tools**
   * [Programming](https://github.com/domits1/Domits/wiki/Programming)
   * [Database schema design](https://github.com/domits1/Domits/wiki/Database-schema-design)
