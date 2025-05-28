@@ -11,11 +11,11 @@
 
 * **General workflow**
   * [Backend Development](https://github.com/domits1/Domits/wiki/Backend-Development-Workflow)
+
+* **Code Standards**
+  * [Clean Code](https://github.com/domits1/Domits/wiki/Clean-Code:-Quick-Reference-Guide)
   * [Code Conventions](https://github.com/domits1/Domits/wiki/Code-conventions)
   * [SASS / SCSS Standard](https://github.com/domits1/Domits/wiki/SASS---SCSS-Standard)
-  * [Scripting](https://github.com/domits1/Domits/wiki/Scripting)
-  * [Domain model](https://github.com/domits1/Domits/wiki/Domain-model)
-  * [Lambda-to-Lambda Invocation](https://github.com/domits1/Domits/wiki/Lambda-to-Lambda-Invocation)
 
 * **Tools**
   * [Programming](https://github.com/domits1/Domits/wiki/Programming)
@@ -140,3 +140,7 @@
 ## ℹ️  **Other**
 * Standards
   * [Timezones](https://github.com/domits1/Domits/wiki/Timezone-conversion)
+* Other
+  * https://github.com/domits1/Domits/wiki/Domain-model
+  * [Lambda-to-Lambda Invocation](https://github.com/domits1/Domits/wiki/Lambda-to-Lambda-Invocation)
+  * [Scripting](https://github.com/domits1/Domits/wiki/Scripting)
