@@ -18,10 +18,10 @@ Open your terminal and run the following command to clone the develop branch of 
 
 `git clone https://github.com/domits1/Domits.git`
 
-## Pre Backend Setup
+## Pre Amplify Setup
 Before you start the backend setup make sure you `delete` the `amplify` map in the Domits folder inside your code editor (VsCode/Intellij). After you have deleted this folder enter the web folder (through your code editor terminal): `cd web`. Inside your web folder there is also an amplify map you can `delete` this one too (just to be sure). 
 
-## Backend Setup
+## Amplify Setup
 ### Our backend is cloud-based and uses AWS Amplify. To get the backend up and running on your system, follow these instructions:
 
 Install the Amplify CLI globally with the following command (In your code editor terminal inside web folder):
