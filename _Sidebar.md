@@ -4,7 +4,7 @@
   * [Product backlog, roadmap & vision](https://github.com/domits1/Domits/wiki/Product-Backlog,-Roadmap-and-Vision)
   * [Sprints](https://github.com/domits1/Domits/wiki/Domits-Sprints)
   * [Milestones](https://github.com/domits1/Domits/milestones?direction=asc&sort=title&state=open)
-  * [[Issues](https://github.com/domits1/Domits/issues)
+  * [Issues](https://github.com/domits1/Domits/issues)
   * [Design sprints](https://github.com/domits1/Domits/wiki/UX-UI-Design-Sprints)
   * [Social proof](https://github.com/domits1/Domits/wiki/Social-Proof-To-Win)
 * **General workflow**
