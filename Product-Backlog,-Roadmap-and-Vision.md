@@ -1,7 +1,5 @@
 * **[Visual onboarding roadmap product manager](https://roadmap.sh/product-manager)**
 
-Hereby a quick overview.
-
 **Product Vision**
 * _What's the product's purpose, the positive change it should bring about?_
 
