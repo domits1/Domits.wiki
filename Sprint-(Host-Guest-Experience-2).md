@@ -7,7 +7,7 @@
 * [App: Guest Experience (Booking Engine + Dashboard)](https://github.com/domits1/Domits/milestone/26)
 
 **Sprint duration:**
-* 7 may until 21 may (2 weeks)
+* 7 may until 4 june (4 weeks)
 
 **Sprint planning meeting & goal:**
 * Monday 7 may
@@ -17,7 +17,7 @@
 * Define definition of done
 
 **Sprint review:**
-* Monday 21 may
+* Monday 4 june
 * Duration review = 60 to 120 minutes
 * All stakeholders present
 * ++ Here we demonstrate what's done, what's not, why, major blockers, risks and determine future adaptations++
