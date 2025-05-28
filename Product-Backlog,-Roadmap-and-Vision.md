@@ -1,12 +1,25 @@
 * **[Visual onboarding roadmap product manager](https://roadmap.sh/product-manager)**
-* **Product Backlog**
-* _Which UX/UI design and features are required to achieve the next product goal?_
-* Epics, user stories
-* Workflow diagrams
-* Sketches, mock-ups
-* Non-functional requirements (NFRs)
 
-**Product Roadmap**
+**Product Vision**
+* _What's the product's purpose, the positive change it should bring about?_
+
+**Vision Statement**
+"Empower short-term rental operators to grow, automate, and scale their businesses through an intuitive, all-in-one property management platform."
+
+**Target Users**
+* Vacation rental managers (5–500+ units)
+* Independent property owners
+* Boutique hospitality brands
+* Co-hosting agencies
+
+**Core Value Propositions**
+* Centralized reservation and channel management
+* Automation of guest communication, cleaning, and pricing
+* Real-time performance analytics
+* Seamless integration with Airbnb, Booking.com, Vrbo, and others
+* Custom workflows for operations, guest experience, and team collaboration
+
+**Product Roadmap **
 * _How will you implement the strategy over the coming 12 months?_
 * Product goals
 * Dates or timeframes
@@ -18,29 +31,7 @@
 * Stand-out features
 * Business goals
 
-**Product Vision**
-* _What's the product's purpose, the positive change it should bring about?_
-
-Product Vision
-Vision Statement
-"Empower short-term rental operators to grow, automate, and scale their businesses through an intuitive, all-in-one property management platform."
-
-Target Users
-* Vacation rental managers (5–500+ units)
-* Independent property owners
-* Boutique hospitality brands
-* Co-hosting agencies
-
-Core Value Propositions
-* Centralized reservation and channel management
-* Automation of guest communication, cleaning, and pricing
-* Real-time performance analytics
-* Seamless integration with Airbnb, Booking.com, Vrbo, and others
-* Custom workflows for operations, guest experience, and team collaboration
-
-Product Roadmap 
-
-Foundation & Stability
+**Foundation & Stability**
 Improve multi-calendar speed and performance
 Launch revamped inbox with automation triggers
 Deepen Airbnb and Booking.com API sync (reviews, promotions)
@@ -65,24 +56,17 @@ Workflow builder (drag-and-drop automation tool)
 Loyalty and upsell module (extended stays, tours, etc.)
 
 Product Backlog (Sample Items)
+* _Which UX/UI design and features are required to achieve the next product goal?_
+* Epics, user stories
+* Workflow diagrams
+* Sketches, mock-ups
+* Non-functional requirements (NFRs)
 
-Epics
-Channel Management
-* Airbnb sync for discounts and reviews
-* Two-way sync for Google Vacation Rentals
-
-Automation Engine
-* Trigger-based messaging by booking source
-* Workflow builder UI
-
-Guest Experience
-* Unified guest inbox (Airbnb, Vrbo, direct)
-* Automated pre-check-in instructions
-
+**Epics**
 Property Operations
-* Calendar-based task scheduler for cleaning teams
-* Auto-notification for late check-outs
-
+Channel Management
+Automation Engine
+Guest Experience
 Analytics & Reporting
 * Booking trends and occupancy reports
 * Owner payout statement exports
