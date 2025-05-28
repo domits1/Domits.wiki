@@ -28,7 +28,8 @@
   * [AWS Cloud Engineering](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
   * [DevOps](https://github.com/domits1/Domits/wiki/DevOps)
   * [Observability](https://github.com/domits1/Domits/wiki/Observability)
-  * [Site Reliability Engineering (SRE)](https://github.com/domits1/Domits/wiki/Site-Reliability-Engineering-(SRE)) * [Agile Scrum](https://github.com/domits1/Domits/wiki/Agile-Scrum)
+  * [Site Reliability Engineering (SRE)](https://github.com/domits1/Domits/wiki/Site-Reliability-Engineering-(SRE)) 
+  * [Agile Scrum](https://github.com/domits1/Domits/wiki/Agile-Scrum)
   * [Developer Experience (DX)](https://github.com/domits1/Domits/wiki/Developer-Experience-(DX))
 
 
