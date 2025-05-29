@@ -1,7 +1,14 @@
 # Lambda Template
 
 ## js vs mjs
-Know the difference between .mjs and .js. The code-syntax and import/exports differ slightly between the two.
+In lambda functions the default is js not module JS.
+You should be aware of the difference between .mjs and .js. The code-syntax and import/exports differ slightly between the two.
+
+MJS vs Js | Syntax | Works in Lambda? | Requirements
+| -- | -- | -- | --
+CommonJS | require() / module.exports | ✅ Always | None — default (CommonJS)
+MJS | import / export | ✅ Yes | "type": "module" or .mjs file
+
 
 ## Layered logic explained
   ### Typical flow:
