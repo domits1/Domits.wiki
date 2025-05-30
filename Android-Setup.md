@@ -19,7 +19,7 @@ Create a variable called: "ANDROID_SDK_ROOT", the value will be the same path yo
 
 
 ## JDK-17 setup
-Download and run the OpenJDK-17 installer: `https://learn.microsoft.com/en-us/java/openjdk/download#openjdk-17`
+Download and run the OpenJDK-17 installer: https://learn.microsoft.com/en-us/java/openjdk/download#openjdk-17
 
 Open Control Panel and lookup: `environment variables`. Press: "Edit the system environment variables" and click on the "Environment Variables..." button.
 
@@ -31,7 +31,7 @@ Now reboot your device for the changes to take effect.
 
 
 ## Project folder setup
-Open explorer and go to your SSD drive (Root). Create a folder where you will be storing the files for your projects (You can attempt to store the project where you usually would but React-Native has a library which checks for the length of file paths which means you need it to be as short as possible.). 
+Open explorer and go to your SSD drive (Root). Create a folder where you will be storing the files for your projects (You can attempt to store the project where you usually would but React-Native has a library which checks for the length of file paths which means you need the file path to be as short as possible.). 
 
 Open the folder and click the file-path bar, type cmd to open cmd in the current directory.
 
@@ -39,6 +39,9 @@ In your cmd, type `git clone git@github.com:domits1/Domits.git` if you have SSH 
 
 Open your project in Android Studio and, if Android Studio automatically generates .idea/misc.xml, type `git stash` in your android studio terminal followed by `git checkout acceptance`. If it doesn't create .idea/misc.xml, no extra action is needed.
 
+---
+
+Alternatively you can use tools such as [git Fork](https://git-fork.com/) to help with cloning and other git actions.
 
 ## NodeJs Setup
 Download and run the NodeJs installer: `https://nodejs.org/en/download`
@@ -49,7 +52,7 @@ Download and run the NodeJs installer: `https://nodejs.org/en/download`
 
 ### You have to do these steps everytime you switch branch or git pull.
 
-Type `cd app/Domits`
+Type `cd frontend/app/Domits`
 
 Type `npm install -g @aws-amplify/cli`
 
@@ -67,13 +70,13 @@ Use your arrow keys to select the following options. (None (Press enter) -> Java
 ## Node_Modules setup
 Type `npm install`
 
-After installing all packages, press the shift key two times to open a search pop-up window. Type `app\Domits\node_modules\react-native\index.js` and open the first result. 
+After installing all packages, press the shift key two times to open a search pop-up window. Type `frontend\app\Domits\node_modules\react-native\index.js` and open the first result. 
 
 Press ctrl + f and lookup: "ViewPropTypes", it will show you a console.error. Comment out the entire getter. (You will have to do this step everytime you run "npm install")
 
 
 ## Testing environment setup
-In order to setup your project environment to testing add an .env file in Domits/app/Domits with the following lines:
+In order to setup your project environment to testing add an .env file in frontend/app/Domits with the following lines:
 ```
 REACT_APP_EXAMPLE=This is an example. Copy + Paste this file in the same directory and remove .example from the file name
 REACT_APP_EXAMPLE_EXPLANATION=In React-Native, you need REACT_APP in front of your variables.
@@ -81,7 +84,7 @@ REACT_APP_EXAMPLE_RENDERING=Whenever you make changes to .env files. You must ru
 REACT_APP_TESTING=true
 ```
 
-When you're done testing or experience issues with using the right repositories, ensure `REACT_APP_TESTING` is set to `false` and restart your application using `npx react-native start --reset-cache`.
+When you're done testing or **experience issues** with using the right repositories, ensure `REACT_APP_TESTING` is set to `false` and restart your application using `npx react-native start --reset-cache`.
 
 ## Final build setup
 In Android Studio, go to your 'Device Manager' tab. Click on the '+' followed by 'Create Virtual Device'. 
