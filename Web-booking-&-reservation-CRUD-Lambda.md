@@ -80,11 +80,13 @@ GET Request example:
 > The readType has six known values, `property`, `guest`, `createdAt`, `paymentId`, `hostId` and `departureDate` It runs querys based on GSI's.
 
 ### get by PropertyID [Token Needed]
+
 ***Usecase: Get bookings based on Property ID.***
 ***Returns: Every item in a table***
 https://92a7z9y2m5.execute-api.eu-north-1.amazonaws.com/development/bookings?property_Id=606519ba-89a4-4e52-a940-3e4f79dabdd7&readType=property
 
-### get by GuestID [token Needed[
+### get by GuestID [token Needed[]
+
 ***Usecase: Get bookings based on GuestID.***
 ***Returns: Every item in a table***
 https://92a7z9y2m5.execute-api.eu-north-1.amazonaws.com/development/bookings?readType=guest&guest_Id=0f5cc159-c8b2-48f3-bf75-114a10a1d6b3
