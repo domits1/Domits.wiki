@@ -26,7 +26,7 @@
     * [Example](#example-1)
   * [Cascading Style Sheets (CSS)](#cascading-style-sheets-css-1)
   * [Conclusion](#conclusion)
-  * [ESLINT OR PRETTIER](#eslint-or-prettier)
+  * [ESLINT and PRETTIER](#eslint-and-prettier)
 <!-- TOC -->
 
 ## Introduction
