@@ -40,7 +40,7 @@ There are a multiple components to work with, as listed below:
 
 # Payment Formula:
 The current formula for calculating total costs is:
-roomrate * 1.15 + cleaning * nights
+`roomrate * 1.15 + cleaning * nights`
 This is not the defined version, and can be changed at any moment.
 # Stripe Connect
 
