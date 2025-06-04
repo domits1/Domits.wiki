@@ -38,7 +38,10 @@ There are a multiple components to work with, as listed below:
 
 ![afbeelding](https://github.com/user-attachments/assets/e5883665-d67e-4f07-bdfa-8357502de5bc)
 
-
+# Payment Formula:
+The current formula for calculating total costs is:
+roomrate * 1.15 + cleaning * nights
+This is not the defined version, and can be changed at any moment.
 # Stripe Connect
 
 Hosts that want to list their accommodations on Domits will need to create a Stripe Connect account that is connected to our Domits Business Stripe account. 
