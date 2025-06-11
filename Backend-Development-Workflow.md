@@ -20,8 +20,7 @@ In your data layer, you only communicate with data sources. This could be a diff
 In your functionality, you might need some utility functions that don't really fit in your business- or data-layers. For this we have a util directory, in this directory, you can write mapping functions which rewrite data to readable objects. In AWS for example, most data sources return values like this: { "id": { "S": "123456789" } }. This is not as readable and easy to work with, so we write a mapping function that rewrites it to: { "id": "123456789" }. Other things like custom exceptions, HTTP headers and extra parsing methods would also fit in this directory but use your own discretion for what fits in this directory.
 
 ### Sequence
-![image](https://github.com/user-attachments/assets/317301f2-9f58-4cfc-a0bc-ba1394d1b3d7)
-Zie: [https://github.com/domits1/Domits/wiki/Backend-development-workflow-Sequence-Diagram](https://github.com/domits1/Domits/wiki/Backend-development-workflow-Sequence-Diagram)
+![sequence-diagram-with-background](https://github.com/user-attachments/assets/f763ef96-f8b0-4354-a7ce-71fea5beecec)
 
 ## Setting up your backend development environment
 To develop a backend functionality, there are a few things you must do first to get set up. The first is to install and setup the AWS CLI, next is to understand the architecture listed above and understand why it's important for each layer to have its own responsibility. And finally, you can use a script to create your functionality.
