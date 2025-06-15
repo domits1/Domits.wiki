@@ -2,28 +2,28 @@
 
 ## level 1
 ### Technical Skills
-JavaScript fundamentals (ES6+): let/const, arrow functions, promises, async/await
-[] JavaScript Proof of Skills (link to source)
-HTML/CSS: Flexbox, Grid, responsive design, basic accessibility
-[] HTML/CSS Proof of Skills (link to source)
-Git basics: clone, commit, push, pull, branches, merge conflicts
-[] Git Proof of Skills (link to source of clone, commit, push, pull, branches, merge conflicts)
-Basic debugging in browser dev tools
-[] Debugging Proof of Skills (link to source)
-Frontend framework basics: React (hooks, JSX, components, props/state)
-[] Frontend Proof of Skills (link to source)
-Basic Node.js: Express, REST APIs, async/await
-[] Node.js Proof of Skills (link to source)
-Basic SQL and/or NoSQL
-[] Proof of Skills (link to source)
+* JavaScript fundamentals (ES6+): let/const, arrow functions, promises, async/await
+* [] JavaScript Proof of Skills (link to source)
+* HTML/CSS: Flexbox, Grid, responsive design, basic accessibility
+* [] HTML/CSS Proof of Skills (link to source)
+* Git basics: clone, commit, push, pull, branches, merge conflicts
+* [] Git Proof of Skills (link to source of clone, commit, push, pull, branches, merge conflicts)
+* Basic debugging in browser dev tools
+* [] Debugging Proof of Skills (link to source)
+* Frontend framework basics: React (hooks, JSX, components, props/state)
+* [] Frontend Proof of Skills (link to source)
+* Basic Node.js: Express, REST APIs, async/await
+* [] Node.js Proof of Skills (link to source)
+* Basic SQL and/or NoSQL
+* [] Proof of Skills (link to source)
 
-Cloud/AWS
+### Cloud/AWS
 Understand what AWS is
 Basics of EC2, S3
 Use AWS CLI to interact with services
 [] Show Proof of AWS skills (link to source)
 
-Mindset / Soft Skills
+### Mindset / Soft Skills
 Learn how to ask good questions
 Learn how to Search/debug
 Communicate clearly in standups and PRs
@@ -32,7 +32,7 @@ Read books (e.g., Clean Code, The Pragmatic Programmer)
 [] Proof (Show photo with books)
 
 ## level 2
-Technical Skills
+### Technical Skills
 Solid React skills: useEffect, custom hooks, context API
 [] Proof of Skills (link to source)
 TypeScript basics
@@ -47,8 +47,8 @@ Create fullstack apps (Node.js backend + React frontend)
 [] Proof of Skills (link to source)
 Understand performance basics: lazy loading, debouncing, etc.
 [] Proof of Skills (link to source)
-AWS / DevOps
 
+### AWS / DevOps
 Use AWS services like Lambda, API Gateway, RDS / DynamoDB
 [] Proof of Skills (link to source)
 Understand IAM roles and permissions
@@ -58,7 +58,7 @@ Write infrastructure as code with CloudFormation or Terraform
 CI/CD basics (GitHub Actions, CodePipeline)
 [] Proof of Skills (link to source)
 
-Professional Skills
+### Professional Skills
 Participate in code reviews
 Break down features into tasks
 Estimate work time effectively
@@ -67,7 +67,7 @@ Contribute to team discussions
 [] Proof of Skills (link to source)
 
 ## level 3
-Technical Skills
+### Technical Skills
 Expert in JavaScript/TypeScript
 [] Proof of Skills (link to source)
 Design scalable architecture (e.g. microservices, serverless)
@@ -81,14 +81,14 @@ Set up advanced testing strategies (mocking, coverage reports)
 Review system design with trade-offs
 [] Proof of Skills (link to source)
 
-AWS / DevOps
+### AWS / DevOps
 Design end-to-end systems using AWS services (S3, Lambda, RDS, DynamoDB, API Gateway, SNS/SQS, CloudWatch)
 Create secure, cost-efficient, and scalable cloud architectures
 Monitor and optimize production workloads (CloudWatch, X-Ray, etc.)
 Mentor others on cloud usage and DevOps practices
 [] Proof of Skills (link to source)
 
-Leadership & Impact
+### Leadership & Impact
 Lead projects from design to deployment
 Own components/services
 Influence architectural decisions
