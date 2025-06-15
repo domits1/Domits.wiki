@@ -1,5 +1,3 @@
-Programming
-
 # Levels to complete
 
 ## level 1
