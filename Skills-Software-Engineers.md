@@ -4,7 +4,7 @@
 ### Technical Skills (links to proof skills)
 * [ ] JavaScript fundamentals (ES6+): let/const, arrow functions, promises, async/await 
 * [ ] HTML/CSS: Flexbox, Grid, responsive design, basic accessibility 
-* [ ] Git basics: clone, commit, push, pull, branches, merge conflicts (link to source of clone, commit, push, pull, branches, merge conflicts)
+* [ ] Git basics: (link to proof skills of clone, commit, push, pull, branches, merge conflicts)
 * [ ] Basic debugging in browser dev tools 
 * [ ] Frontend framework basics: React (hooks, JSX, components, props/state)
 * [ ] Basic Node.js: Express, REST APIs, async/await
