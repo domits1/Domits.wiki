@@ -3,7 +3,7 @@
 ## level 1
 ### Technical Skills
 * JavaScript fundamentals (ES6+): let/const, arrow functions, promises, async/await
-* [] JavaScript Proof of Skills (link to source)
+* [ ] JavaScript Proof of Skills (link to source)
 * HTML/CSS: Flexbox, Grid, responsive design, basic accessibility
 * [] HTML/CSS Proof of Skills (link to source)
 * Git basics: clone, commit, push, pull, branches, merge conflicts
