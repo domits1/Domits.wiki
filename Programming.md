@@ -1,7 +1,7 @@
 Programming
 
 * [Skills Software engineer](https://github.com/domits1/Domits/wiki/Skills-Software-Engineers)
-Visual onboarding [software design architecture](https://roadmap.sh/software-design-architecture), [system design](https://roadmap.sh/system-design)
+* Visual onboarding [software design architecture](https://roadmap.sh/software-design-architecture), [system design](https://roadmap.sh/system-design)
 * [frontend](https://roadmap.sh/frontend), [backend](https://roadmap.sh/backend), [fullstack](https://roadmap.sh/full-stack), [engineering manager](https://roadmap.sh/engineering-manager)
 * [Javascript](https://roadmap.sh/javascript), [React](https://roadmap.sh/react), [Node.js](https://roadmap.sh/nodejs), [React Native](https://roadmap.sh/react-native), [AWS](https://roadmap.sh/aws)
 * [Visual role-based and skill-based roadmaps for onboarding engineers](https://roadmap.sh/roadmaps)
