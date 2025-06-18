@@ -10,7 +10,8 @@
   * [Social proof](https://github.com/domits1/Domits/wiki/Social-Proof-To-Win)
 
 * **General workflow**
-  * [Backend Development](https://github.com/domits1/Domits/wiki/Backend-Development-Workflow)
+  * [Backend Development](https://github.com/domits1/Domits/wiki/Backend-Development-Workflow)\
+  * [Aurora DSQL Transitioning Docs](https://github.com/domits1/Domits/wiki/Aurora-DSQL-Transitioning-Docs)
 
 * **Code Standards**
   * [Clean Code](https://github.com/domits1/Domits/wiki/Clean-Code:-Quick-Reference-Guide)
