@@ -9,6 +9,7 @@ Since 17-6 we've been starting to integrate our current database into Aurora's D
 6. Press Connect, and click _**open in CloudShell**_
 7. Press Connect as admin, and click Launch CloudShell
 8. Now click Run command to run the command
+
 You are now connected in the Database. It's important to keep in mind that postgres uses forward slashes and not backward slashes.
 
 > [!WARNING]  
