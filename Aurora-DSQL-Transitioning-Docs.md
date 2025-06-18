@@ -1,6 +1,6 @@
 Since 17-6 we've been starting to integrate our current database into Aurora's DSQL database. (see issue [1983](https://github.com/domits1/Domits/issues/1983)) This is because DynamoDB can't make complex queries to add things like filters. Its not possible to index a query which compares multiple tables. For our current dev team, it is important to know how to use this new way of our Database to know how to work with it. We use a ORM to connect to the database in the Lambda functions.
 
-**This documentation page assumes that you have basic SQL knowledge. If not, make yourself familiar by vising the [DBA Roadmap](https://roadmap.sh/postgresql-dba)
+**This documentation page assumes that you have basic SQL knowledge. If not, make yourself familiar by vising the [DBA Roadmap](https://roadmap.sh/postgresql-dba)**
 
 # How to connect to the Database?
 1. Login your AWS Console.
