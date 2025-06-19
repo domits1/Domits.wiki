@@ -9,7 +9,7 @@ The reason for this transition is simple:
 We connect to Aurora through an **ORM inside our Lambda functions**. For that reason, it's crucial for developers to understand how to work with this new setup.
 
 > [!IMPORTANT]
-> 🧠 **Heads up:** This guide assumes **basic SQL knowledge**.  
+> This guide assumes **basic SQL knowledge**.  
 > If you’re new to SQL or PostgreSQL, we **strongly recommend** going through the [PostgreSQL DBA Roadmap](https://roadmap.sh/postgresql-dba).
 
 ---
@@ -44,3 +44,9 @@ Once connected in CloudShell:
 3. Set your session to that schema by running:  
    ```sql
    set search_path to test;
+```
+4. Now type `\d` to get a overview of all the tables in the database. For this example, we are using the booking table.
+5. Type this command: `select * from booking;`, and it will show everything in our booking table.
+
+>[!NOTE]
+> You can always get information about a specific command by using the wildcard \h
