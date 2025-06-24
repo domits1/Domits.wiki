@@ -41,9 +41,9 @@ Once connected in CloudShell:
 
 1. Type `\dn` to list all available schemas.
 2. Pick a schema you'd like to work in. For example, `test`.
-3. Set your session to that schema by running: `set search_path to test;`
+3. Set your session to that schema by running: `SET search_path TO test;`
 4. Now type `\d` to get a overview of all the tables in the database. For this example, we are using the booking table.
-5. Type this command: `select * from booking;`, and it will show everything in our booking table.
+5. Type this command: `SELECT * FROM booking;`, and it will show everything in our booking table.
 
 >[!NOTE]
 > You can always get information about a specific command by using the wildcard \h
