@@ -11,6 +11,7 @@ We connect to Aurora through an **ORM inside our Lambda functions**. For that re
 > [!IMPORTANT]
 > This guide assumes **basic SQL knowledge**.  
 > If you’re new to SQL or PostgreSQL, we **strongly recommend** going through the [PostgreSQL DBA Roadmap](https://roadmap.sh/postgresql-dba).
+> Otherwise, personally, I followed this [course](https://www.youtube.com/watch?v=HXV3zeQKqGY) on Youtube to get a grasp of the fundamentals.
 
 ---
 
