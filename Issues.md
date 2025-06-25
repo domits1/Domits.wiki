@@ -71,14 +71,3 @@ This issue is related to #
 
 # Additional Notes
 ```
-
-## Bug issue
-```
-# Scenario
-
-# Expected result
-
-# Actual result
-
-# References
-```
