@@ -49,3 +49,26 @@ Once connected in CloudShell:
 
 >[!NOTE]
 > You can always get information about a specific command by using the wildcard \h
+
+## 🛢️ Connecting your Lambda function to the Database
+Before continuing, ensure that your Lambda function has this IAM role. `LambdaDSQLConnectAdminAccess`
+If it doesn't, add a role to your Lambda function that gives `dsql:DbConnectAdmin` permissons.
+![image](https://github.com/user-attachments/assets/a167f369-d3f7-4c7a-b069-4bd9c9cf3094)
+
+> [!Note]
+> We use [TypeORM](https://typeorm.io/) to make writing queries to the database easier from our functions. For that, we use it's [QueryBuilder](https://typeorm.io/docs/query-builder/select-query-builder/). I'd advice you to take a look a the query builder before continuing to get a basic grasp of the functionality.
+
+## Putting data in your table using the QueryBuilder
+...
+
+## Getting data in your table using the QueryBuilder
+...
+
+## Updating data in your table using the QueryBuilder
+...
+
+## Removing data in your table using the QueryBuilder
+...
+
+
+
