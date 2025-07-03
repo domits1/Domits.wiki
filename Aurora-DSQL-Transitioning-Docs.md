@@ -16,7 +16,7 @@ We connect to Aurora through an **ORM inside our Lambda functions**. For that re
 
 ---
 
-## 🚀 How to Connect to the Database
+## 🚀 How to Connect to the Database through Cloudshell
 
 1. Go to the [**AWS Console**](https://console.aws.amazon.com/).
 2. Navigate to **Amazon RDS > Aurora DSQL**.
@@ -30,10 +30,16 @@ We connect to Aurora through an **ORM inside our Lambda functions**. For that re
 
 You are now connected to the database and can begin executing SQL commands.
 
-> [!CAUTION]
-> Never connect using a **token**.  
-> Tokens do **not expire**, and **whoever holds the token gets full control** over the database — **with no way to revoke it**.  
-> Use **CloudShell as admin only**, as described above.
+## 🚀 How to connect to the Database through Datagrip 
+> [!NOTE]
+> Jetbrains DataGrip gives you a better overview of the DB allowing you to write queries easier, and is more userfriendly.
+> Do keep in mind you have to input a new token every hour, otherwise you'll lose connection with the DB
+
+[This](https://github.com/user-attachments/assets/97521754-dd94-4755-91ef-50c6cf4590db) is how Datagrip would look like and work compared to CloudShell 
+
+### Setting up the Cluster in Datagrip
+
+...
 
 ---
 
