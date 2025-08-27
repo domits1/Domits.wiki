@@ -19,7 +19,7 @@ We connect to Aurora through an **ORM inside our Lambda functions**. For that re
 ## 🚀 How to Connect to the Database through Cloudshell
 
 1. Go to the [**AWS Console**](https://console.aws.amazon.com/).
-2. Navigate to **Amazon RDS > Aurora DSQL**.
+2. Navigate to **Aurora DSQL** using the search bar.
 3. Select the region: `eu-west-2 (London)`.
 4. Go to the **Clusters** section.
 5. Choose the cluster:  
