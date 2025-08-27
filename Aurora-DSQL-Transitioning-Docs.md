@@ -65,8 +65,7 @@ If it doesn't, add a role to your Lambda function that gives `dsql:DbConnectAdmi
 > We use [TypeORM](https://typeorm.io/) to make writing queries to the database easier from our functions. For that, we use it's [QueryBuilder](https://typeorm.io/docs/query-builder/select-query-builder/). I'd advice you to take a look a the query builder before continuing to get a basic grasp of the functionality.
 
 ## Putting data in your table using the QueryBuilder
-...
-
+... (to be filled in.. refer to [typeORM] (https://typeorm.io/docs/query-builder/select-query-builder/)docs..)
 ## Getting data in your table using the QueryBuilder
 ...
 
