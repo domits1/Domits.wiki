@@ -63,7 +63,8 @@ Password – Provide this by generating an authentication token. Copy the result
 You should be connected to your cluster and can start running SQL statements:
 [This](https://github.com/user-attachments/assets/97521754-dd94-4755-91ef-50c6cf4590db) is how Datagrip would look like and work compared to CloudShell 
 
-Source: (AWS Docs)[https://docs.aws.amazon.com/aurora-dsql/latest/userguide/getting-started.html]
+Source: [AWS Docs](https://docs.aws.amazon.com/aurora-dsql/latest/userguide/getting-started.html)
+
 ---
 
 ## 🗂️ How to Work With a Specific Schema
