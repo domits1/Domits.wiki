@@ -35,8 +35,8 @@ You are now connected to the database and can begin executing SQL commands.
 > JetBrains DataGrip is a cross-platform IDE for working with SQL and databases, including PostgreSQL. DataGrip includes a robust GUI with an intelligent SQL editor. 
 > Do keep in mind you have to input a new token every hour, because the tokens time out in a hour.
 
-**To set up a new Aurora DSQL connection in JetBrains DataGrip
-**
+**To set up a new Aurora DSQL connection in JetBrains DataGrip**
+
 Choose New Data Source and choose PostgreSQL.
 
 In the Data Sources/General tab, enter the following information:
