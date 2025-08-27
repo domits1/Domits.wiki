@@ -32,9 +32,35 @@ You are now connected to the database and can begin executing SQL commands.
 
 ## 🚀 How to connect to the Database through Datagrip 
 > [!NOTE]
-> Jetbrains DataGrip gives you a better overview of the DB allowing you to write queries easier, and is more userfriendly.
-> Do keep in mind you have to input a new token every hour, otherwise you'll lose connection with the DB
+> JetBrains DataGrip is a cross-platform IDE for working with SQL and databases, including PostgreSQL. DataGrip includes a robust GUI with an intelligent SQL editor. 
+> Do keep in mind you have to input a new token every hour, because the tokens time out in a hour.
 
+**To set up a new Aurora DSQL connection in JetBrains DataGrip
+**
+Choose New Data Source and choose PostgreSQL.
+
+In the Data Sources/General tab, enter the following information:
+
+Host – Use your cluster endpoint.
+
+Port – Aurora DSQL uses the PostgreSQL default: 5432
+
+Database – Aurora DSQL uses the PostgreSQL default of postgres
+
+Authentication – Choose User & Password .
+
+Username – Enter admin.
+
+Password – [Generate a token](https://docs.aws.amazon.com/aurora-dsql/latest/userguide/SECTION_authentication-token.html) and paste it into this field.
+
+URL – Don't modify this field. It will be auto-populated based on the other fields.
+
+Password – Provide this by generating an authentication token. Copy the resulting output of the token generator and paste it into the password field.
+
+> [!Note]
+> You must set SSL mode in the client connections. Aurora DSQL supports PGSSLMODE=require. Aurora DSQL enforces SSL communication on the server side and will reject non-SSL connections.
+
+You should be connected to your cluster and can start running SQL statements:
 [This](https://github.com/user-attachments/assets/97521754-dd94-4755-91ef-50c6cf4590db) is how Datagrip would look like and work compared to CloudShell 
 
 ### Setting up the Cluster in Datagrip
