@@ -1,7 +1,8 @@
 **Domits Sprint (Feature II)**
 
 **Sprint goal:**
-* [Housekeeping (Mostpros) Milestone](https://github.com/domits1/Domits/milestone/41)
+* [Web: Host Experience (Onboarding + Dashboard)](https://github.com/domits1/Domits/milestone/23)
+* [Web: Guest Experience (Booking Engine + Dashboard)](https://github.com/domits1/Domits/milestone/22)
 
 **Sprint duration:**
 * x-month-year until x-month-year (2 weeks)
