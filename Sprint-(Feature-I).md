@@ -1,22 +1,21 @@
 **Domits Sprint (Feature I)**
 
 **Sprint goal:**
-* [API’s research](https://github.com/domits1/Domits/milestone/34)
-* [Marketplace for integrations](https://github.com/domits1/Domits/milestone/35)
-* [Open API](https://github.com/domits1/Domits/milestone/36)
+* [Web: Host Experience (Onboarding + Dashboard)](https://github.com/domits1/Domits/milestone/23)
+* [Web: Guest Experience (Booking Engine + Dashboard)](https://github.com/domits1/Domits/milestone/22)
 
 **Sprint duration:**
-* x-month-year until x-month-year (2 weeks)
+* 1-sept-2025 until 28-sept-2025 (2-4 weeks)
 
 **Sprint planning meeting & goal:**
-* Monday x-month-year
+* Monday 1-sept-2025
 * Introduce sprint goal
 * Determine together which backlog items are included (issues)
 * Division of tasks based on issues (Github Projects)
 * Define definition of done
 
 **Sprint review:**
-* Monday x-month-year
+* Monday 29-sept-2025
 * Duration review = 60 to 120 minutes
 * All stakeholders present
 * ++ Here we demonstrate what's done, what's not, why, major blockers, risks and determine future adaptations++
