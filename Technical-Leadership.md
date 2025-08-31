@@ -18,24 +18,36 @@ Current technical leadership that can ensure technical excellence, foster innova
 * - QA Testing Engineer
 
 ---
-Dev talent pool from 02/2025
+Dev talent pool from 09/2025
+* Raman - Red. Web/App, [PMS](https://github.com/domits1/Domits/issues/149)), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [Pricing](https://github.com/domits1/Domits/issues/505)
+* Stephanie - Red. [App Android/iOS](https://github.com/domits1/Domits/milestone/11)
+* Sem - Red. UX/UI design/frontend
+* Ken - Blue. UX/UI Designer, Frontend engineer
+* Tom van den Braak
+* Gurpreet
+* Alessio
+* Moncef
+* Yusuf
+* Ahsanul 
+* Asif
+* Ho Ting Tang (Cyber)
+* Robin
+* Ken
 -
 
+Dev talent pool support
+-
 Team Red
 * Sander - Red. Web/Android App, Technical vision, Team alignment, SysAdmin, [Host Onboarding](https://github.com/domits1/Domits/issues/182), [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440)
 * Bekir - Red. Web, [PMS](https://github.com/domits1/Domits/issues/149)), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [Pricing](https://github.com/domits1/Domits/issues/505), [Marketplace](https://github.com/domits1/Domits/issues/433), [Open API](https://github.com/domits1/Domits/issues/434)
-* Raman - Red. Web/App, [PMS](https://github.com/domits1/Domits/issues/149)), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [Pricing](https://github.com/domits1/Domits/issues/505)
 * Damien - Red. Web, [Host finance & Guest payments ](https://github.com/domits1/Domits/issues/163)
-* Stephanie - Red. [App Android/iOS](https://github.com/domits1/Domits/milestone/11)
 * Muhammed - Red. [Host finance & Guest payments ](https://github.com/domits1/Domits/issues/163), [Reservations](https://github.com/domits1/Domits/issues/501), [Check-in](https://github.com/domits1/Domits/issues/1476), [Housekeeping](https://github.com/domits1/Domits/issues/446)
 * Etka - Red. [QA testing](https://github.com/domits1/Domits/issues/88), Cypress, [Pages](https://github.com/domits1/Domits/issues/162), [Reservations](https://github.com/domits1/Domits/issues/501), [Check-in](https://github.com/domits1/Domits/issues/1476)
-* Sem - Red. UX/UI design/frontend, Profile management, Reservations, Finance
+
 * Yusuf - Red. [QA testing](https://github.com/domits1/Domits/issues/88), Cypress, [Pages](https://github.com/domits1/Domits/issues/162)
 * Alessander - Red. [Messaging](https://github.com/domits1/Domits/milestone/16), Notifications, Unified inbox, Support & AI
 * Glinshi - Red. Frontend. UX/UI Design.
-
 -
-
 Team Blue
 * Ryan - Blue. [DevOps](https://github.com/domits1/Domits/wiki/DevOps), [Sustainabilty](https://github.com/domits1/Domits/issues/1311), [Reviews](https://github.com/domits1/Domits/issues/90), [Support](https://github.com/domits1/Domits/issues/1500), 
 * Marijn - Blue. Host Experience ([Onboarding](https://github.com/domits1/Domits/issues/182), [PMS](https://github.com/domits1/Domits/issues/149)), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), Reporting, BI
@@ -45,10 +57,8 @@ Team Blue
 * Maria - Blue. [QA testing](https://github.com/domits1/Domits/issues/88), Cypress, [Pages](https://github.com/domits1/Domits/issues/162), Features, Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142))
 * Karim - Blue. [Security](https://github.com/domits1/Domits/wiki/Cyber-Security), Identity, [Compliance](https://github.com/domits1/Domits/issues/761)
 * Tim H. - Blue. UX/UI Design, Product Owner Guest/Host Experience
-* Ken - Blue. UX/UI Designer, Frontend engineer, Reservations, Profile management, 
 * Jasper - Blue. Technical Client Onboarding. [QA testing](https://github.com/domits1/Domits/issues/88), Cypress, [Pages](https://github.com/domits1/Domits/issues/162), [Check-in](https://github.com/domits1/Domits/issues/1476), [Housekeeping](https://github.com/domits1/Domits/issues/446)
-
-Dev talent pool support
+-
 * Chant - SysAdmin and Dev Host Experience
 * Sam - Red. Dev Guest/Host Experience.
 * Santosh - Dev Guest Experience
