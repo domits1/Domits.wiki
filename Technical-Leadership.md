@@ -31,7 +31,7 @@ Team Red
 -
 
 Team Blue
-* Ahsanul - Blue. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501),[DevOps](https://github.com/domits1/Domits/wiki/DevOps), [Dynamic Pricing](https://github.com/domits1/Domits/issues/505), [Channel management](https://github.com/domits1/Domits/issues/440)
+* Ahsanul - Blue. Web/App, Technical vision, Team alignment, SysAdmin, [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501),[DevOps](https://github.com/domits1/Domits/wiki/DevOps), [Dynamic Pricing](https://github.com/domits1/Domits/issues/505), [Channel management](https://github.com/domits1/Domits/issues/440)
 * Alessio - Blue. [Search & filters](https://github.com/domits1/Domits/issues/18), QA, Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142)),
 * Tom van den Braak - Blue. [Messaging (Unified Inbox)](https://github.com/domits1/Domits/milestone/16)
 * Ken - Blue. UX/UI Designer, Frontend engineer, [QA testing](https://github.com/domits1/Domits/issues/88)
