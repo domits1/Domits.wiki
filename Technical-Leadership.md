@@ -27,8 +27,6 @@ Dev talent pool from 09/2025
 * Tom van den Braak
 * Gurpreet
 * Alessio
-
-* Yusuf
 * Ahsanul 
 * Asif
 * Ho Ting Tang (Cyber)
