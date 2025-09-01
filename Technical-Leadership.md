@@ -20,17 +20,17 @@ Current technical leadership that can ensure technical excellence, foster innova
 ---
 Dev talent pool from 09/2025
 Team Red
-* Raman - Red. Web/App, Technical vision, Team alignment, SysAdmin, [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [Pricing](https://github.com/domits1/Domits/issues/505)
+* Raman - Red. Web/App, Technical vision, Team alignment, SysAdmin, [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Multi-Calendar & Prices](https://github.com/domits1/Domits/issues/154)
 * Gurpreet - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Revenues](https://github.com/domits1/Domits/issues/436), [Host finance & Guest payments ](https://github.com/domits1/Domits/issues/163)
-* Yusuf - Red. [Host Onboarding](https://github.com/domits1/Domits/issues/182), [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501)
+* Yusuf - Red. [Host Onboarding](https://github.com/domits1/Domits/issues/182), [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Multi-Calendar & Prices](https://github.com/domits1/Domits/issues/154)
 * Moncef - Red. [App Android/iOS](https://github.com/domits1/Domits/milestone/11)
 * Stephanie - Red. [App Android/iOS](https://github.com/domits1/Domits/milestone/11)
-* Asif - Red. [Messaging](https://github.com/domits1/Domits/milestone/16)
+* Asif - Red. [Channel management](https://github.com/domits1/Domits/issues/440), [Messaging (Unified Inbox)](https://github.com/domits1/Domits/milestone/16), [Client Tech Support](https://github.com/domits1/Domits/issues/1500)
 
 Team Blue
-* Ahsanul - Blue. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501),[DevOps](https://github.com/domits1/Domits/wiki/DevOps)
+* Ahsanul - Blue. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501),[DevOps](https://github.com/domits1/Domits/wiki/DevOps), [Dynamic Pricing](https://github.com/domits1/Domits/issues/505), [Channel management](https://github.com/domits1/Domits/issues/440)
 * Alessio - Blue. [Search & filters](https://github.com/domits1/Domits/issues/18), QA, Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142)),
-* Tom van den Braak - Blue. [Messaging](https://github.com/domits1/Domits/milestone/16)
+* Tom van den Braak - Blue. [Messaging (Unified Inbox)](https://github.com/domits1/Domits/milestone/16)
 * Ken - Blue. UX/UI Designer, Frontend engineer, [QA testing](https://github.com/domits1/Domits/issues/88)
 * Sem - Blue. UX/UI design/frontend, [QA testing](https://github.com/domits1/Domits/issues/88)
 * Ho Ting Tang - Blue. [Cybersecurity](https://github.com/domits1/Domits/issues/733)
@@ -41,7 +41,7 @@ Dev talent pool support
 -
 Team Red
 * Sander - Red. Web/Android App, Technical vision, Team alignment, SysAdmin, [Host Onboarding](https://github.com/domits1/Domits/issues/182), [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440)
-* Bekir - Red. Web, [PMS](https://github.com/domits1/Domits/issues/149)), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [Pricing](https://github.com/domits1/Domits/issues/505), [Marketplace](https://github.com/domits1/Domits/issues/433), [Open API](https://github.com/domits1/Domits/issues/434)
+* Bekir - Red. Web, [PMS](https://github.com/domits1/Domits/issues/149)), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [Dynamic Pricing](https://github.com/domits1/Domits/issues/505), [Marketplace](https://github.com/domits1/Domits/issues/433), [Open API](https://github.com/domits1/Domits/issues/434)
 * Damien - Red. Web, [Host finance & Guest payments ](https://github.com/domits1/Domits/issues/163)
 * Muhammed - Red. [Host finance & Guest payments ](https://github.com/domits1/Domits/issues/163), [Reservations](https://github.com/domits1/Domits/issues/501), [Check-in](https://github.com/domits1/Domits/issues/1476), [Housekeeping](https://github.com/domits1/Domits/issues/446)
 * Etka - Red. [QA testing](https://github.com/domits1/Domits/issues/88), Cypress, [Pages](https://github.com/domits1/Domits/issues/162), [Reservations](https://github.com/domits1/Domits/issues/501), [Check-in](https://github.com/domits1/Domits/issues/1476)
