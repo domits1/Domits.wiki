@@ -30,7 +30,7 @@ Dev talent pool from 09/2025
 * Alessio
 * Ahsanul 
 * Asif
-* Ho Ting Tang (Cybersecurity)
+* Ho Ting Tang - [Cybersecurity](https://github.com/domits1/Domits/issues/733)
 * Robin
 ---
 
