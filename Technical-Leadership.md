@@ -20,7 +20,8 @@ Current technical leadership that can ensure technical excellence, foster innova
 ---
 Dev talent pool from 09/2025
 * Raman - Red. Web/App, [PMS](https://github.com/domits1/Domits/issues/149)), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [Pricing](https://github.com/domits1/Domits/issues/505)
-* Moncef - [Host Onboarding](https://github.com/domits1/Domits/issues/182), [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501)
+* Yusuf - [Host Onboarding](https://github.com/domits1/Domits/issues/182), [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501)
+* Moncef - 
 * Stephanie - Red. [App Android/iOS](https://github.com/domits1/Domits/milestone/11)
 * Sem - Red. UX/UI design/frontend
 * Ken - Blue. UX/UI Designer, Frontend engineer
