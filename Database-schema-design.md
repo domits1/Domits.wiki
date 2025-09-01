@@ -1,3 +1,7 @@
+* Aurora DSQL (PostgreSQL): https://github.com/domits1/Domits/wiki/Aurora-DSQL-Transitioning-Docs
+
+
+Previously we used DynamoDB:
 * DynamoDB: https://aws.amazon.com/dynamodb/
 * DynamoDB schema design: https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/bp-general-nosql-design.html
 * Amazon DynamoDB Deep Dive: https://www.youtube.com/watch?v=HaEPXoXVf2k
