@@ -34,7 +34,6 @@ Dev talent pool from 09/2025
 * Ho Ting Tang (Cyber)
 * Robin
 * Ken
--
 
 Dev talent pool support
 -
@@ -48,7 +47,7 @@ Team Red
 * Yusuf - Red. [QA testing](https://github.com/domits1/Domits/issues/88), Cypress, [Pages](https://github.com/domits1/Domits/issues/162)
 * Alessander - Red. [Messaging](https://github.com/domits1/Domits/milestone/16), Notifications, Unified inbox, Support & AI
 * Glinshi - Red. Frontend. UX/UI Design.
--
+
 Team Blue
 * Ryan - Blue. [DevOps](https://github.com/domits1/Domits/wiki/DevOps), [Sustainabilty](https://github.com/domits1/Domits/issues/1311), [Reviews](https://github.com/domits1/Domits/issues/90), [Support](https://github.com/domits1/Domits/issues/1500), 
 * Marijn - Blue. Host Experience ([Onboarding](https://github.com/domits1/Domits/issues/182), [PMS](https://github.com/domits1/Domits/issues/149)), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), Reporting, BI
