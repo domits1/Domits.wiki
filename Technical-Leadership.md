@@ -25,8 +25,8 @@ Dev talent pool from 09/2025
 * Yusuf - [Host Onboarding](https://github.com/domits1/Domits/issues/182), [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501)
 * Moncef - [App Android/iOS](https://github.com/domits1/Domits/milestone/11)
 * Stephanie - Red. [App Android/iOS](https://github.com/domits1/Domits/milestone/11)
-* Sem - Red. UX/UI design/frontend
-* Ken - Blue. UX/UI Designer, Frontend engineer
+* Sem - Red. UX/UI design/frontend, [QA testing](https://github.com/domits1/Domits/issues/88)
+* Ken - Blue. UX/UI Designer, Frontend engineer, [QA testing](https://github.com/domits1/Domits/issues/88)
 * Tom van den Braak - 
 * Alessio - [Search & filters](https://github.com/domits1/Domits/issues/18), QA, Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142)),
 * Asif
