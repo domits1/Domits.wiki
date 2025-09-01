@@ -26,7 +26,6 @@ Team Red
 * Moncef - Red. [App Android/iOS](https://github.com/domits1/Domits/milestone/11)
 * Stephanie - Red. [App Android/iOS](https://github.com/domits1/Domits/milestone/11)
 * Asif - Red. [Messaging](https://github.com/domits1/Domits/milestone/16)
-* Robin
 
 Team Blue
 * Ahsanul - Blue. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501),[DevOps](https://github.com/domits1/Domits/wiki/DevOps)
