@@ -32,7 +32,6 @@ Dev talent pool from 09/2025
 * Asif
 * Ho Ting Tang (Cyber)
 * Robin
-* Ken
 ---
 
 Dev talent pool support
