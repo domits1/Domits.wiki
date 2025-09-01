@@ -30,7 +30,7 @@ Dev talent pool from 09/2025
 * Alessio
 * Ahsanul 
 * Asif
-* Ho Ting Tang (Cyber)
+* Ho Ting Tang (Cybersecurity)
 * Robin
 ---
 
