@@ -34,8 +34,8 @@ Team Blue
 * Ahsanul - Blue. Scrum Master. Web/App, Technical vision, Team alignment, SysAdmin, [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501),[DevOps](https://github.com/domits1/Domits/wiki/DevOps), [Dynamic Pricing](https://github.com/domits1/Domits/issues/505), [Channel management](https://github.com/domits1/Domits/issues/440)
 * Alessio - Blue. [Search & filters](https://github.com/domits1/Domits/issues/18), QA, Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142)),
 * Tom van den Braak - Blue. [Messaging (Unified Inbox)](https://github.com/domits1/Domits/milestone/16)
-* Ken - Blue. UX/UI Designer, Frontend engineer, [QA testing](https://github.com/domits1/Domits/issues/88)
-* Sem - Blue. UX/UI design/frontend, [QA testing](https://github.com/domits1/Domits/issues/88)
+* Ken - Blue. UX/UI Designer, Frontend engineer, [QA testing](https://github.com/domits1/Domits/issues/88), [Pages](https://github.com/domits1/Domits/issues/162)
+* Sem - Blue. UX/UI design/frontend, [QA testing](https://github.com/domits1/Domits/issues/88), [Pages](https://github.com/domits1/Domits/issues/162)
 * Ho Ting Tang - Blue. [Cybersecurity](https://github.com/domits1/Domits/issues/733)
 
 ---
