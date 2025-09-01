@@ -27,7 +27,7 @@ Dev talent pool from 09/2025
 * Sem - Red. UX/UI design/frontend
 * Ken - Blue. UX/UI Designer, Frontend engineer
 * Tom van den Braak - 
-* Alessio
+* Alessio - [Search & filters](https://github.com/domits1/Domits/issues/18), QA, Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142)),
 * Ahsanul 
 * Asif
 * Ho Ting Tang - [Cybersecurity](https://github.com/domits1/Domits/issues/733)
