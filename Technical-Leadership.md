@@ -28,8 +28,6 @@ Team Red
 * Stephanie - Red. [App Android/iOS](https://github.com/domits1/Domits/milestone/11)
 * Asif - Red. [Channel management](https://github.com/domits1/Domits/issues/440), [Messaging (Unified Inbox)](https://github.com/domits1/Domits/milestone/16), [Tech Customer Success](https://github.com/domits1/Domits/issues/1500)
 
--
-
 Team Blue
 * Ahsanul - Blue. Scrum Master. Web/App, Technical vision, Team alignment, SysAdmin, [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501),[DevOps](https://github.com/domits1/Domits/wiki/DevOps), [Dynamic Pricing](https://github.com/domits1/Domits/issues/505), [Channel management](https://github.com/domits1/Domits/issues/440), [Revenues](https://github.com/domits1/Domits/issues/436)
 * Alessio - Blue. [Search & filters](https://github.com/domits1/Domits/issues/18), QA, Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142)),
