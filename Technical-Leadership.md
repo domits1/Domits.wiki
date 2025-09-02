@@ -36,7 +36,7 @@ Team Blue
 * Tom van den Braak - Blue. [Messaging (Unified Inbox)](https://github.com/domits1/Domits/milestone/16)
 * Ken - Blue. UX/UI Designer, Frontend engineer, [QA testing](https://github.com/domits1/Domits/issues/88), [Pages](https://github.com/domits1/Domits/issues/162)
 * Sem - Blue. UX/UI design/frontend, [QA testing](https://github.com/domits1/Domits/issues/88), [Pages](https://github.com/domits1/Domits/issues/162)
-* Ho Ting Tang - Blue. [Cybersecurity](https://github.com/domits1/Domits/issues/733)
+* Ho Tin Tang - Blue. [Cybersecurity](https://github.com/domits1/Domits/issues/733)
 
 ---
 
