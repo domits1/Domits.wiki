@@ -4,7 +4,7 @@
 
 **Most used AWS Cloud Infrastructure products:**
 
-* Database ([AWS DynamoDB](https://aws.amazon.com/dynamodb/))
+* Database [Aurora DSQL (PostgreSQL)](https://github.com/domits1/Domits/wiki/Database-schema-design)
 * Build/test/deploy ([AWS Amplify](https://aws.amazon.com/amplify/))  
 * User mgmt ([AWS Cognito](https://aws.amazon.com/cognito/))
 * Secrets mgmt ([AWS Secrets Manager](https://aws.amazon.com/secrets-manager/))
