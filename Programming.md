@@ -33,7 +33,7 @@
 * [ ] Understand performance basics: lazy loading, debouncing, etc.
 
 ### AWS / DevOps (links to proof AWS skills)
-* [ ] Use AWS services like Lambda, API Gateway, RDS / DynamoDB
+* [ ] Use AWS services like Lambda, API Gateway, RDS / Aurora DSQL (PostgreSQL) / DynamoDB
 * [ ] Understand IAM roles and permissions
 * [ ] Write infrastructure as code with CloudFormation or Terraform
 * [ ] CI/CD basics (GitHub Actions, CodePipeline)
@@ -55,7 +55,7 @@
 * [ ] Review system design with trade-offs
 
 ### AWS / DevOps (links to proof AWS skills)
-* [ ] Design end-to-end systems using AWS services (S3, Lambda, RDS, DynamoDB, API Gateway, SNS/SQS, CloudWatch)
+* [ ] Design end-to-end systems using AWS services (S3, Lambda, RDS, Aurora DSQL (PostgreSQL), DynamoDB, API Gateway, SNS/SQS, CloudWatch)
 * [ ] Create secure, cost-efficient, and scalable cloud architectures
 * [ ] Monitor and optimize production workloads (CloudWatch, X-Ray, etc.)
 * [ ] Mentor others on cloud usage and DevOps practices
@@ -88,7 +88,7 @@ Tech Stack
 2. Backend: [Node.js](https://nodejs.org/en/), Python
 3. Client platforms: iOS, Android, Web (Desktop-Mobile)
 4. Technologies: IoT
-5. Datastores: [DynamoDB](https://aws.amazon.com/dynamodb/)
+5. Datastores: [Aurora DSQL (PostgreSQL)](https://github.com/domits1/Domits/wiki/Database-schema-design)
 6. Error monitoring: AWS Cloudwatch
 7. [AWS Infrastructure - Cloud](https://github.com/domits1/Domits/wiki/AWS-Business-Logic)
 8. Version control: Git (Github)
