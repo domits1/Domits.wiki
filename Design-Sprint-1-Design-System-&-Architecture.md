@@ -1,7 +1,8 @@
 **Domits Design Sprint (Design System & Architecture)**
 
 **Sprint goal:**
-* Improve Design System & Architecture
+* [UX/UI Design wiki](https://github.com/domits1/Domits/wiki/UX-UI-Design-Sprints)
+* [Improve Design System & Architecture main issue](https://github.com/domits1/Domits/issues/2089)
 
 **Sprint duration:**
 * 8-sept-2025 until XX-month-2025 (4+ weeks)
