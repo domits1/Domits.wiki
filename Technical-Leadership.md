@@ -22,7 +22,7 @@ Dev talent pool from 09/2025
 -
 Team Red
 * Raman - Red. Scrum Master. Web/App, Technical vision, Team alignment, SysAdmin, [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501)
-* Gurpreet - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Revenues](https://github.com/domits1/Domits/issues/436), [Host finance & Guest payments ](https://github.com/domits1/Domits/issues/163)
+* Gurpreet - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Host finance & Guest payments ](https://github.com/domits1/Domits/issues/163), [Revenues](https://github.com/domits1/Domits/issues/436)
 * Yusuf - Red. [Host Onboarding](https://github.com/domits1/Domits/issues/182), [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501)
 * Moncef - Red. [App Android/iOS](https://github.com/domits1/Domits/milestone/11)
 * Stephanie - Red. [App Android/iOS](https://github.com/domits1/Domits/milestone/11)
