@@ -1,3 +1,13 @@
+Resources
+* Visual onboarding [software design architecture](https://roadmap.sh/software-design-architecture), [system design](https://roadmap.sh/system-design)
+* [frontend](https://roadmap.sh/frontend), [backend](https://roadmap.sh/backend), [fullstack](https://roadmap.sh/full-stack), [engineering manager](https://roadmap.sh/engineering-manager)
+* [Javascript](https://roadmap.sh/javascript), [React](https://roadmap.sh/react), [Node.js](https://roadmap.sh/nodejs), [React Native](https://roadmap.sh/react-native), [AWS](https://roadmap.sh/aws)
+* [Visual role-based and skill-based roadmaps for onboarding engineers](https://roadmap.sh/roadmaps)
+* [Git and Github](https://roadmap.sh/git-github)
+* [Code conventions](https://github.com/domits1/Domits/wiki/Code-conventions)
+* [Documentation standards](https://github.com/domits1/Domits/wiki/Documentation-standards)
+* [SASS / SCSS Guide](https://github.com/domits1/Domits/wiki/SASS---SCSS-Standard) 
+
 # Levels to complete
 
 ## level 1
@@ -68,16 +78,7 @@
 * [ ] Set coding standards and best practices
 * [ ] Communicate with non-technical stakeholders
 
-Other resources
-* Visual onboarding [software design architecture](https://roadmap.sh/software-design-architecture), [system design](https://roadmap.sh/system-design)
-* [frontend](https://roadmap.sh/frontend), [backend](https://roadmap.sh/backend), [fullstack](https://roadmap.sh/full-stack), [engineering manager](https://roadmap.sh/engineering-manager)
-* [Javascript](https://roadmap.sh/javascript), [React](https://roadmap.sh/react), [Node.js](https://roadmap.sh/nodejs), [React Native](https://roadmap.sh/react-native), [AWS](https://roadmap.sh/aws)
-* [Visual role-based and skill-based roadmaps for onboarding engineers](https://roadmap.sh/roadmaps)
-* [Git and Github](https://roadmap.sh/git-github)
-* [Code conventions](https://github.com/domits1/Domits/wiki/Code-conventions)
-* [Documentation standards](https://github.com/domits1/Domits/wiki/Documentation-standards)
-* [CSS Guide](https://github.com/domits1/Domits/wiki/CSS-Guide)
-
+Other resources:
 Laws of engineering
 1. Make it work
 2. If you really need to, make it beautiful
