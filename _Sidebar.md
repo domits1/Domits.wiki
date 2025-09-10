@@ -71,7 +71,7 @@
   * [Web Search](https://github.com/domits1/Domits/wiki/Web-Search)
   * Web Marketplace for integrations
   * [Web Open APIs](https://github.com/domits1/Domits/wiki/APIs)
-  * [HTTPS Status Codes](https://github.com/domits1/Domits/wiki/Web-404-Not-Found)
+  * [HTTPS Status Codes](https://github.com/domits1/Domits/issues/834)
   * [Web Admin panel](https://github.com/domits1/Domits/wiki/Web-admin-panel)
   * [Web Email Service (SES)](https://github.com/domits1/Domits/wiki/Web-Email-Service-(SES))
 * **Web Guest experience**
