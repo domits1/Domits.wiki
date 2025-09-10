@@ -3,6 +3,8 @@
 **Sprint goal:**
 * [UX/UI Design wiki](https://github.com/domits1/Domits/wiki/UX-UI-Design-Sprints)
 * [Improve Design System, Architecture & Components main issue](https://github.com/domits1/Domits/issues/2089)
+* Commercial pages for features, reservation system and channel manager. Also create a marketplace for integration
+* Product demo video
 
 **Sprint duration:**
 * 8-sept-2025 until XX-month-2025 (4+ weeks)
