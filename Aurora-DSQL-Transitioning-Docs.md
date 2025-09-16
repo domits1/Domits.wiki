@@ -52,6 +52,8 @@ Authentication – Choose User & Password .
 Username – Enter admin.
 
 Password – [Generate a token](https://docs.aws.amazon.com/aurora-dsql/latest/userguide/SECTION_authentication-token.html) and paste it into this field.
+Generating a token for Datagrip:
+![manually-create-authtoken-cloudshell](https://github.com/user-attachments/assets/9d27d799-f838-4836-84dc-726c07f9a90f)
 
 URL – Don't modify this field. It will be auto-populated based on the other fields.
 
