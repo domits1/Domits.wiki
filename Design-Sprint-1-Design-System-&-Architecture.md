@@ -3,7 +3,7 @@
 **Sprint goal:**
 * [UX/UI Design wiki](https://github.com/domits1/Domits/wiki/UX-UI-Design-Sprints)
 * [Improve Design System, Architecture & Components main issue](https://github.com/domits1/Domits/issues/2089)
-* Commercial pages for features, [reservation system](https://github.com/domits1/Domits/issues/501) and [channel manager](https://github.com/domits1/Domits/issues/440). Also create a [marketplace for integration](https://github.com/domits1/Domits/issues/433)
+* Commercial pages for features, [reservation system](https://github.com/domits1/Domits/issues/501), inbox and [channel manager](https://github.com/domits1/Domits/issues/440). Also create a [marketplace for integration](https://github.com/domits1/Domits/issues/433)
 * Product demo video
 
 **Sprint duration:**
