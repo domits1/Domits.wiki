@@ -5,12 +5,11 @@
 
 
 ## Standard
-Om er voor te zorgen dat je niet ander mans styling verprutst wanneer jij je eigen styling toevoegt is het gebruik van SASS / SCSS belangrijk.
+To ensure you don't mess up other people's styling when you add your own, using SASS/SCSS is important.
 
-De tutorial hier boven is goed om te kijken voor een basis begrip van sass maar het is niet essentieel om te weten, wat wel belangrijk is om te toepassen in jouw code is Class name nesting.
+The tutorial above is a good resource for a basic understanding of SASS, but it's not essential. What is important to implement in your code is class name nesting.
 
-
-Dit is hoe momenteel styling wordt toegepast op componenten 
+This is how styling is currently applied to components.
 
 CSS code
 ```
@@ -29,9 +28,9 @@ CSS code
     display: flex;
 }
 ```
-Maar dit is niet goed omdat je momenteel eigenlijk alle elementen met de classname date de color green wordt gezet terwijl je alleen de element met de classname date wilt aanroepen die in de calender-component zit.
+However, this isn't ideal because you're currently setting all elements with the class name "date" to green, while you only want to call the element with the class name "date" that's in the calendar component.
 
-Om dit op te lossen moet er gebruik worden gemaakt van Class name nesting dat is makkelijk te doen met SASS / SCSS.
+To solve this, you need to use class name nesting, which is easily done with SASS/SCSS.
 
 SASS / SCSS code
 ```
@@ -51,15 +50,15 @@ SASS / SCSS code
 }
 ```
 
-De calendar-component class is in dit geval de root element met de classname calendar-component in het object.
-Als jij nu een component maakt verzorg er dan voor dat alle styling die jij toepast op het element zich bevind in de root class van het component. Zodat je niet de styling van andere componenten overschrijft.
+In this case, the calendar-component class is the root element with the class name calendar-component in the object.
+When you create a component, make sure that all styling you apply to the element is contained in the component's root class. This way, you don't overwrite the styling of other components.
 
 
 ## Starting SASS / SCSS
 
-Om SASS / SCSS te starten moet je een eigen command aanmaken in de package.json. Omdat wij React gebruiken is dat niet nodig, omdat React automatisch de .scss files automatisch pakt. Mocht je toch een command ervoor willen gebruiken, heb je twee opties:
+To start SASS/SCSS, you need to create a custom command in the package.json. Because we're using React, this isn't necessary, as React automatically grabs the .scss files. If you do want to use a command, you have two options:
 
-De eerste optie is ```npm run watch``` in de terminal te zetten. Deze command zorgt ervoor dat de app.scss wordt gecontroleerd op veranderingen, en compiled het naar de index.css.
+The first option is ```npm run watch``` into the terminal. This command will check the app.scss for changes and compile it to the index.css.
 
 Command Breakdown:
 
@@ -69,7 +68,7 @@ src/styles/sass/app.scss: The input SCSS file to watch.
 src/index.css: The output CSS file that will be generated.
 ```
 
-De tweede optie is om ```npm run build-sass``` te gebruiken. Dit zorgt ervoor dat alles wat in de app.scss staat maar een keer wordt gecompiled naar de index.css. Je gebruikt deze command bijna nooit, behalve bij de build in Amplify. Daar willen wij niet dat de server constant naar veranderingen loopt te kijken in de app.scss, want dat zorgt ervoor dat de build niet afgemaakt kan worden. Alleen in de build gebruiken wij dus deze command.
+The second option is to ```npm run build-sass``` this ensures that everything in app.scss is compiled into index.css only once. You rarely use this command, except during the build in Amplify. We don't want the server constantly checking for changes in app.scss, as that would prevent the build from completing. Therefore, we only use this command during the build.
 
 Command Breakdown:
 
@@ -79,7 +78,7 @@ src/index.css: The output CSS file that will be generated.
 ```
 
 ## SCSS folder
-Om alles overzichtelijk te houden, is er een folder aangemaakt waarin je alle .scss files stopt. In deze folder zet je een nieuwe folder met de naam van het onderdeel waarbij de files horen, zoals hiers:
+To keep everything organized, a folder has been created where you put all the .scss files. Inside this folder, create a new folder with the name of the component to which the files belong, as shown here:
 
 ```
 web
