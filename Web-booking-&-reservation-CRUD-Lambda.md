@@ -1,3 +1,4 @@
+Doc moved to repo, `/docs`
 **Main issue: [#501](https://github.com/domits1/Domits/issues/501)**
 
 # Core information
