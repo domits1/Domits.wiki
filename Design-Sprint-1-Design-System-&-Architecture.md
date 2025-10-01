@@ -4,7 +4,7 @@
 * [UX/UI Design wiki](https://github.com/domits1/Domits/wiki/UX-UI-Design-Sprints)
 * [Improve Design System, Architecture & Components main issue](https://github.com/domits1/Domits/issues/2089)
 * Commercial pages for features, [reservation system](https://github.com/domits1/Domits/issues/501), inbox and [channel manager](https://github.com/domits1/Domits/issues/440). Also create a [marketplace for integration](https://github.com/domits1/Domits/issues/433)
-* Product demo video
+* [Product demo video](https://www.storylane.io/)
 
 **Sprint duration:**
 * 8-sept-2025 until XX-month-2025 (4+ weeks)
