@@ -28,6 +28,7 @@ Team Red
 * Stephanie - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [App Android/iOS](https://github.com/domits1/Domits/milestone/11)
 * Asif - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142)), [Messaging (Unified Inbox)](https://github.com/domits1/Domits/milestone/16)
 * Karim - Red. [Cybersecurity](https://github.com/domits1/Domits/wiki/Cyber-Security)
+* Burak - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501)
 
 Team Blue
 * Ahsanul - Blue. Scrum Master. Web/App, Technical vision, Team alignment, SysAdmin, [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501),[Multi-Calendar & Prices](https://github.com/domits1/Domits/issues/154) , [Dynamic Pricing](https://github.com/domits1/Domits/issues/505), 
@@ -36,6 +37,7 @@ Team Blue
 * Ken - Blue. UX/UI Design/frontend, [QA testing](https://github.com/domits1/Domits/issues/88), [Pages](https://github.com/domits1/Domits/issues/162)
 * Sem - Blue. UX/UI design/frontend, [QA testing](https://github.com/domits1/Domits/issues/88), [Pages](https://github.com/domits1/Domits/issues/162)
 * Ho Tin Tang - Blue. [Cybersecurity](https://github.com/domits1/Domits/wiki/Cyber-Security)
+* Mark - Blue. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501)
 * Open - [Tech Customer Success](https://github.com/domits1/Domits/issues/1500)
 
 ---
