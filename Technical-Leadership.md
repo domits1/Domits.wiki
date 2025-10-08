@@ -38,6 +38,7 @@ Team Blue
 * Sem - Blue. UX/UI design/frontend, [QA testing](https://github.com/domits1/Domits/issues/88), [Pages](https://github.com/domits1/Domits/issues/162)
 * Ho Tin Tang - Blue. [Cybersecurity](https://github.com/domits1/Domits/wiki/Cyber-Security)
 * Mark - Blue. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [QA testing](https://github.com/domits1/Domits/issues/88)
+* Dawid - Blue. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [QA testing](https://github.com/domits1/Domits/issues/88)
 * Open - [Tech Customer Success](https://github.com/domits1/Domits/issues/1500)
 
 ---
