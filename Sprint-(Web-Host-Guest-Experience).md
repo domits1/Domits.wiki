@@ -7,7 +7,7 @@
 * [App: Guest Experience (Booking Engine + Dashboard)](https://github.com/domits1/Domits/milestone/26)
 
 **Sprint duration:**
-* 1 oktober until x-month-2025 (3 - 6 weeks)
+* 1 oktober until 29 oktober 2025 (3 - 6 weeks)
 
 **Sprint planning meeting & goal:**
 * Wednesday 2 april
