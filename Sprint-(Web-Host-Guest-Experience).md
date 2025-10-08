@@ -3,6 +3,8 @@
 **Sprint goal:**
 * [Web: Host Experience (Onboarding + Dashboard)](https://github.com/domits1/Domits/milestone/23)
 * [Web: Guest Experience (Booking Engine + Dashboard)](https://github.com/domits1/Domits/milestone/22)
+* [App: Host Experience (Onboarding + Dashboard)](https://github.com/domits1/Domits/milestone/25)
+* [App: Guest Experience (Booking Engine + Dashboard)](https://github.com/domits1/Domits/milestone/26)
 
 **Sprint duration:**
 * 1 oktober until x-month-2025 (3 - 6 weeks)
