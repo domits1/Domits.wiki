@@ -5,7 +5,7 @@
 * [Web: Guest Experience (Booking Engine + Dashboard)](https://github.com/domits1/Domits/milestone/22)
 
 **Sprint duration:**
-* 1-sept-2025 until 28-sept-2025 (2-4 weeks)
+* x-month-2025 until x-month-2025 (2-4 weeks)
 
 **Sprint planning meeting & goal:**
 * Monday 1-sept-2025
