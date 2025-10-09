@@ -11,6 +11,7 @@
 
 * **General workflow**
   * [Backend Development](https://github.com/domits1/Domits/tree/acceptance/docs/backend)
+  * [Technical documentation moved to /docs](https://github.com/domits1/Domits/tree/acceptance/docs)
   * [Aurora DSQL Transitioning Docs](https://github.com/domits1/Domits/wiki/Aurora-DSQL-Transitioning-Docs)
 
 * **Code Standards**
@@ -67,18 +68,18 @@
 ## 💻  **Web**
 * **Web General**
   * [Web Authentication](https://github.com/domits1/Domits/wiki/Web-user-profile-management)
-  * [Web Payments](https://github.com/domits1/Domits/wiki/Web-payments)
+  * [Web Payments](https://github.com/domits1/Domits/tree/acceptance/docs/host%20%26%20guest%20payment%20logic)
   * [Web Search](https://github.com/domits1/Domits/wiki/Web-Search)
   * Web Marketplace for integrations
   * [Web Open APIs](https://github.com/domits1/Domits/wiki/APIs)
   * [HTTPS Status Codes](https://github.com/domits1/Domits/issues/834)
-  * [Web Admin panel](https://github.com/domits1/Domits/wiki/Web-admin-panel)
+  * Web Admin panel
   * [Web Email Service (SES)](https://github.com/domits1/Domits/wiki/Web-Email-Service-(SES))
 * **Web Guest experience**
-  * [Web Guest experience](https://github.com/domits1/Domits/wiki/Web-guest-experience)
-  * [Web Booking engine](https://github.com/domits1/Domits/wiki/Web-booking-engine)
-  * [Web Check-in experience](https://github.com/domits1/Domits/wiki/Web-check%E2%80%90in)
-  * [Web Guest AI Agent](https://github.com/domits1/Domits/wiki/AI-travel-Agent-and-customer-support)
+  * Web Guest experience
+  * Web Booking engine
+  * Web Check-in experience
+  * Web Travel AI Agent
 * **Web Host Operations**
   * [Web Host experience](https://github.com/domits1/Domits/wiki/Web-host-experience)
   * [Web Host property backend](https://github.com/domits1/Domits/wiki/Property-CRUD-Lambda)
