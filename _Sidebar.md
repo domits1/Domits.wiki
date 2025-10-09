@@ -142,5 +142,3 @@
 * Other
   * https://github.com/domits1/Domits/wiki/Domain-model
   * [Lambda-to-Lambda Invocation](https://github.com/domits1/Domits/wiki/Lambda-to-Lambda-Invocation)
-  * [Scripting](https://github.com/domits1/Domits/wiki/Scripting)
-  * [Developer Bookmarks](https://github.com/domits1/Domits/wiki/Developer-Bookmarks)
