@@ -10,7 +10,7 @@
   * [Social proof](https://github.com/domits1/Domits/wiki/Social-Proof-To-Win)
 
 * **General workflow**
-  * [Backend Development](https://github.com/domits1/Domits/wiki/Backend-Development-Workflow)
+  * [Backend Development](https://github.com/domits1/Domits/tree/acceptance/docs/backend)
   * [Aurora DSQL Transitioning Docs](https://github.com/domits1/Domits/wiki/Aurora-DSQL-Transitioning-Docs)
 
 * **Code Standards**
