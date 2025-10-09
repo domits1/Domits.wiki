@@ -37,24 +37,24 @@
 ## 📱  **App**
 * **App General**
   * [App Dev onboarding](https://github.com/domits1/Domits/wiki/App-Dev-Onboarding)
-  * [App Authentication](https://github.com/domits1/Domits/wiki/App-user-profile-management)
-  * [App Payments](https://github.com/domits1/Domits/wiki/App-payments)
-  * [App Search](https://github.com/domits1/Domits/wiki/App-Search)
+  * App Authentication
+  * App Payments
+  * App Search
   * App Marketplace for integrations
   * App Open API
 * **App Guest Experience**
-  * [App Guest experience](https://github.com/domits1/Domits/wiki/App-guest-experience)
+  * App Guest experience
   * App Booking engine
   * App Check-in experience
   * App Guest AI agent
 * **App Host Operations**
-  * [App Host experience](https://github.com/domits1/Domits/wiki/App-host-experience)
-  * [App Availability calendar](https://github.com/domits1/Domits/wiki/App-booking-&-availability)
+  * App Host experience
+  * App Availability calendar
   * App Bookings (Reservations)
   * App Messaging
   * App Rate management (Pricing)
   * App Housekeeping
-  * [App Reviews](https://github.com/domits1/Domits/wiki/App-reviews)
+  * App Reviews
   * App Front office
   * App Reporting
   * App Revenue management
