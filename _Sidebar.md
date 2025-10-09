@@ -11,7 +11,7 @@
 
 * **General workflow**
   * [Backend Development](https://github.com/domits1/Domits/tree/acceptance/docs/backend)
-  * [Technical documentation moved to /docs](https://github.com/domits1/Domits/tree/acceptance/docs)
+  * [Technical docs moved to /docs](https://github.com/domits1/Domits/tree/acceptance/docs)
   * [Aurora DSQL Transitioning Docs](https://github.com/domits1/Domits/wiki/Aurora-DSQL-Transitioning-Docs)
 
 * **Code Standards**
