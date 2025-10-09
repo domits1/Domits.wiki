@@ -67,6 +67,7 @@
 
 ## 💻  **Web**
 * **Web General**
+  * [[Web dev onboarding](https://github.com/domits1/Domits/wiki/)
   * [Web Authentication](https://github.com/domits1/Domits/wiki/Web-user-profile-management)
   * [Web Payments](https://github.com/domits1/Domits/tree/acceptance/docs/host%20%26%20guest%20payment%20logic)
   * [Web Search](https://github.com/domits1/Domits/wiki/Web-Search)
@@ -91,7 +92,7 @@
   * Web Front office
   * Web Reviews
   * Web Reporting
-  * Web Revenue(https://github.com/domits1/Domits/tree/acceptance/docs)
+  * [Web Revenue](https://github.com/domits1/Domits/tree/acceptance/docs)
   * [Web Channel management](https://github.com/domits1/Domits/tree/acceptance/docs)
   * [Web Finance](https://github.com/domits1/Domits/tree/acceptance/docs)
   * Web Business intelligence
@@ -116,7 +117,7 @@
 * [Network and Application Protection](https://github.com/domits1/Domits/wiki/Network-and-application-protection)
 * [Data Protection](https://github.com/domits1/Domits/wiki/Data-protection)
 * [Compliance](https://github.com/domits1/Domits/wiki/Compliance)
-* [AI Safety](https://github.com/domits1/Domits/wiki/AI-safety)
+* AI Safety
 * [OWASP Top 10](https://github.com/domits1/Domits/wiki/OWASP-testing)
 
 ## 🤖  **AI**
@@ -129,7 +130,7 @@
 ## 💳  **Finance & Fintech**
 * [Finance and fintech](https://github.com/domits1/Domits/wiki/Finance-and-fintech)
 * [Accounting and reporting](https://github.com/domits1/Domits/wiki/Accounting-and-Reporting-Automation)
-* [Payments](https://github.com/domits1/Domits/wiki/Web-payments)
+* [Payments](https://github.com/domits1/Domits/tree/acceptance/docs)
 * [Capital and credittech](https://github.com/domits1/Domits/wiki/Capital-and-Credittech)
 * [Insurance and insurtech](https://github.com/domits1/Domits/wiki/Insurance-and-Insurtech)
 * [Investing and investtech](https://github.com/domits1/Domits/wiki/Investing-and-Investtech)
