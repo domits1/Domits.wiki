@@ -67,7 +67,7 @@
 
 ## 💻  **Web**
 * **Web General**
-  * [[Web dev onboarding](https://github.com/domits1/Domits/wiki/)
+  * [Web dev onboarding](https://github.com/domits1/Domits/wiki/)
   * [Web Authentication](https://github.com/domits1/Domits/wiki/Web-user-profile-management)
   * [Web Payments](https://github.com/domits1/Domits/tree/acceptance/docs/host%20%26%20guest%20payment%20logic)
   * [Web Search](https://github.com/domits1/Domits/wiki/Web-Search)
