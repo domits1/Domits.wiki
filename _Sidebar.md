@@ -140,5 +140,5 @@
 * Standards
   * [Timezones](https://github.com/domits1/Domits/wiki/Timezone-conversion)
 * Other
-  * https://github.com/domits1/Domits/wiki/Domain-model
+  * [Domain model](https://github.com/domits1/Domits/wiki/Domain-model)
   * [Lambda-to-Lambda Invocation](https://github.com/domits1/Domits/wiki/Lambda-to-Lambda-Invocation)
