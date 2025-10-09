@@ -81,27 +81,23 @@
   * Web Check-in experience
   * Web Travel AI Agent
 * **Web Host Operations**
-  * [Web Host experience](https://github.com/domits1/Domits/wiki/Web-host-experience)
-  * [Web Host property backend](https://github.com/domits1/Domits/wiki/Property-CRUD-Lambda)
-    * [POST Request Format](https://github.com/domits1/Domits/wiki/PropertyHandler-POST-Request-Format)
-    * [GET Request Formats](https://github.com/domits1/Domits/wiki/PropertyHandler-GET-Request-Formats)
-  * [Web Availability Calendar](https://github.com/domits1/Domits/wiki/Web-booking-&-availability)
-  * [Web Booking & reservation backend](https://github.com/domits1/Domits/wiki/Web-booking-&-reservation-CRUD-Lambda)
-  * [Web Bookings (Reservations with delayed paying)](https://github.com/domits1/Domits/wiki/Web-reservations-with-delayed-paying)
-  * [Web Messaging](https://github.com/domits1/Domits/wiki/Web-chat)
-  * [Web Rate management (pricing)](https://github.com/domits1/Domits/wiki/Web-Rate-management-(pricing))
+  * Web Host experience
+  * [Web Host property backend](https://github.com/domits1/Domits/tree/acceptance/docs)
+  * [Web Availability Calendar](https://github.com/domits1/Domits/tree/acceptance/docs)
+  * [Web Booking & reservation backend](https://github.com/domits1/Domits/tree/acceptance/docs)
+  * [Web Messaging](https://github.com/domits1/Domits/tree/acceptance/docs)
+  * Web Rate management (pricing)
   * Web Housekeeping
   * Web Front office
-  * [Web Reviews](https://github.com/domits1/Domits/wiki/Web-reviews)
+  * Web Reviews
   * Web Reporting
-  * [Web Revenue](https://github.com/domits1/Domits/wiki/Web-revenue-management)
-  * [Web Channel management research](https://github.com/domits1/Domits/wiki/Research-Document-for-channel-management)
-  * [Web Channel management backend](https://github.com/domits1/Domits/wiki/Channel-Management-for-distribution-backend-CRUD-Lambda)
-  * [Web Finance](https://github.com/domits1/Domits/wiki/Web-reporting-and-accounting-automation)
+  * Web Revenue(https://github.com/domits1/Domits/tree/acceptance/docs)
+  * [Web Channel management](https://github.com/domits1/Domits/tree/acceptance/docs)
+  * [Web Finance](https://github.com/domits1/Domits/tree/acceptance/docs)
   * Web Business intelligence
   * Web Compliance
-  * [Web Help](https://github.com/domits1/Domits/wiki/Web-help)
-  * [Web Host AI Agent](https://github.com/domits1/Domits/wiki/AI-Agent-for-property-managers)
+  * Web Help
+  * Web Host AI Agent
 
 ## 🔍  **Testing**
 * [Quality Assurance (QA)](https://github.com/domits1/Domits/wiki/Testing-101)
