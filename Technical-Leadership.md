@@ -31,7 +31,7 @@ Team Red
 * Burak - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501)
 
 Team Blue
-* Ahsanul - Blue. Scrum Master. Web/App, Technical vision, Team alignment, SysAdmin, [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501),[Multi-Calendar & Prices](https://github.com/domits1/Domits/issues/154) , [Dynamic Pricing](https://github.com/domits1/Domits/issues/505), 
+* Ahasanul - Blue. Scrum Master. Web/App, Technical vision, Team alignment, SysAdmin, [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501),[Multi-Calendar & Prices](https://github.com/domits1/Domits/issues/154) , [Dynamic Pricing](https://github.com/domits1/Domits/issues/505), 
 * Alessio - Blue. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [Search & filters](https://github.com/domits1/Domits/issues/18), QA, [Revenues](https://github.com/domits1/Domits/issues/436),
 * Tom van den Braak - Blue. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440)
 * Ken - Blue. UX/UI Design/frontend, [QA testing](https://github.com/domits1/Domits/issues/88), [Pages](https://github.com/domits1/Domits/issues/162)
