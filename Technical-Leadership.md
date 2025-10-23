@@ -28,6 +28,7 @@ Team Red
 * Stephanie - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [App Android/iOS](https://github.com/domits1/Domits/milestone/11)
 * Asif - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142)), [Messaging (Unified Inbox)](https://github.com/domits1/Domits/milestone/16)
 * Karim - Red. [Cybersecurity](https://github.com/domits1/Domits/wiki/Cyber-Security)
+* Robin - Red. [Cybersecurity](https://github.com/domits1/Domits/wiki/Cyber-Security)
 * Burak - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501)
 
 Team Blue
