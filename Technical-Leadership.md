@@ -27,8 +27,6 @@ Team Red
 * Moncef - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [Messaging (Unified Inbox)](https://github.com/domits1/Domits/milestone/16), [App Android/iOS](https://github.com/domits1/Domits/milestone/11)
 * Stephanie - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [App Android/iOS](https://github.com/domits1/Domits/milestone/11)
 * Asif - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142)), [Messaging (Unified Inbox)](https://github.com/domits1/Domits/milestone/16)
-* Karim - Red. [Cybersecurity](https://github.com/domits1/Domits/wiki/Cyber-Security)
-* Robin - Red. [Cybersecurity](https://github.com/domits1/Domits/wiki/Cyber-Security)
 * Burak - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501)
 
 Team Blue
@@ -37,10 +35,14 @@ Team Blue
 * Tom van den Braak - Blue. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440)
 * Ken - Blue. UX/UI Design/frontend, [QA testing](https://github.com/domits1/Domits/issues/88), [Pages](https://github.com/domits1/Domits/issues/162)
 * Sem - Blue. UX/UI design/frontend, [QA testing](https://github.com/domits1/Domits/issues/88), [Pages](https://github.com/domits1/Domits/issues/162)
-* Ho Tin Tang - Blue. [Cybersecurity](https://github.com/domits1/Domits/wiki/Cyber-Security)
 * Mark - Blue. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [QA testing](https://github.com/domits1/Domits/issues/88)
 * Dawid - Blue. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [QA testing](https://github.com/domits1/Domits/issues/88)
 * Open - [Tech Customer Success](https://github.com/domits1/Domits/issues/1500)
+
+Team Cybersecurity
+* Robin - Red. [Cybersecurity wiki](https://github.com/domits1/Domits/wiki/Cyber-Security), Cybersecurity Domits/Niagaros docs
+* Karim - Red. [Cybersecurity wiki](https://github.com/domits1/Domits/wiki/Cyber-Security), Cybersecurity Domits/Niagaros docs
+* Ho Tin Tang - Blue. [Cybersecurity wiki](https://github.com/domits1/Domits/wiki/Cyber-Security), Cybersecurity Domits/Niagaros docs
 
 ---
 
