@@ -26,17 +26,17 @@ Team Red
 * Yusuf - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440)
 * Moncef - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [Messaging (Unified Inbox)](https://github.com/domits1/Domits/milestone/16), [App Android/iOS](https://github.com/domits1/Domits/milestone/11)
 * Stephanie - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [App Android/iOS](https://github.com/domits1/Domits/milestone/11)
-* Asif - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142)), [Messaging (Unified Inbox)](https://github.com/domits1/Domits/milestone/16)
-* Burak - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501)
+* Asif - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142)), [Messaging (Unified Inbox)](https://github.com/domits1/Domits/milestone/16), Frontend
+* Burak - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), Frontend
 
 Team Blue
 * Ahasanul - Blue. Scrum Master. Web/App, Technical vision, Team alignment, SysAdmin, [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501),[Multi-Calendar & Prices](https://github.com/domits1/Domits/issues/154) , [Dynamic Pricing](https://github.com/domits1/Domits/issues/505), 
 * Alessio - Blue. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [Search & filters](https://github.com/domits1/Domits/issues/18), QA, [Revenues](https://github.com/domits1/Domits/issues/436),
 * Tom van den Braak - Blue. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440)
-* Ken - Blue. UX/UI Design/frontend, [QA testing](https://github.com/domits1/Domits/issues/88), [Pages](https://github.com/domits1/Domits/issues/162)
-* Sem - Blue. UX/UI design/frontend, [QA testing](https://github.com/domits1/Domits/issues/88), [Pages](https://github.com/domits1/Domits/issues/162)
+* Ken - Blue. UX/UI Design/frontend, [QA testing](https://github.com/domits1/Domits/issues/88), [Pages](https://github.com/domits1/Domits/issues/162), Frontend
+* Sem - Blue. UX/UI design/frontend, [QA testing](https://github.com/domits1/Domits/issues/88), [Pages](https://github.com/domits1/Domits/issues/162), Frontend
 * Mark - Blue. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [QA testing](https://github.com/domits1/Domits/issues/88)
-* Dawid - Blue. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [QA testing](https://github.com/domits1/Domits/issues/88)
+* Dawid - Blue. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [QA testing](https://github.com/domits1/Domits/issues/88), Frontend
 * Open - [Tech Customer Success](https://github.com/domits1/Domits/issues/1500)
 
 Team Cybersecurity
