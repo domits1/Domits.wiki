@@ -1,4 +1,5 @@
 # 🔄 Transition to Aurora DSQL (PostgreSQL)
+See: [ERD Diagram](https://lucid.app/lucidchart/f68b11d7-8ea1-42eb-80a3-2a76a1da2492/edit?invitationId=inv_1c6d44ed-fb13-413b-b392-625a493c157f&page=0_0#)
 
 Since **17-06**, we’ve begun integrating our existing database into **Aurora DSQL (PostgreSQL)**.  
 See issue [#1983](https://github.com/domits1/Domits/issues/1983) for more information about this transition.
