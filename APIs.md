@@ -1,4 +1,5 @@
 * APIs
+* https://github.com/domits1/Domits/tree/main/docs/internal/apis
 * [Visual roadmap API designing](https://roadmap.sh/api-design)
 * https://aws.amazon.com/api-gateway/
 * https://aws.amazon.com/appsync/
