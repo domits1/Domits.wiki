@@ -21,7 +21,6 @@ Current technical leadership that can ensure technical excellence, foster innova
 Dev talent pool from 09/2025
 -
 Team Red
-* Raman - Red. Scrum Master. Web/App, Technical vision, Team alignment, SysAdmin, [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501)
 * Gurpreet - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Host finance & Guest payments ](https://github.com/domits1/Domits/issues/163), [Revenues](https://github.com/domits1/Domits/issues/436)
 * Yusuf - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440)
 * Moncef - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [Messaging (Unified Inbox)](https://github.com/domits1/Domits/milestone/16), [App Android/iOS](https://github.com/domits1/Domits/milestone/11)
@@ -49,6 +48,7 @@ Team Cybersecurity
 Dev talent pool support
 -
 Team Red
+* Raman - Red. Scrum Master. Web/App, Technical vision, Team alignment, SysAdmin, [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501)
 * Sander - Red. Web/Android App, Technical vision, Team alignment, SysAdmin, [Host Onboarding](https://github.com/domits1/Domits/issues/182), [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440)
 * Bekir - Red. Web, [PMS](https://github.com/domits1/Domits/issues/149)), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [Dynamic Pricing](https://github.com/domits1/Domits/issues/505), [Marketplace](https://github.com/domits1/Domits/issues/433), [Open API](https://github.com/domits1/Domits/issues/434)
 * Damien - Red. Web, [Host finance & Guest payments ](https://github.com/domits1/Domits/issues/163)
