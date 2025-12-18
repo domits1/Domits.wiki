@@ -109,6 +109,7 @@ Information Security and Best Practices
 * General idea: Handle company data as if it was your financial information. You shouldn't share it with everyone and, if you share it, you should know why they need it and what they will do with it. 
 
 # Clean Code: Quick Reference Guide
+https://github.com/jnguyen095/clean-code/blob/master/Clean.Code.A.Handbook.of.Agile.Software.Craftsmanship.pdf
 
 ## Introduction
 
