@@ -32,6 +32,11 @@ Resources
 * [ ] Be reliable with small tasks
 * [ ] Read books (e.g., Clean Code, The Pragmatic Programmer)
 
+<img width="1438" height="1120" alt="vscode-keyboard-shortcuts-macos" src="https://github.com/user-attachments/assets/ba163a7e-fc4d-497d-9242-9443d74ebe14" />
+
+<img width="1552" height="1200" alt="vscode-keyboard-shortcuts-windows" src="https://github.com/user-attachments/assets/2b17445c-cd34-425a-8188-52ec55135a4b" />
+
+
 ## level 2
 ### Technical Skills (links to proof skills)
 * [ ] Solid React skills: useEffect, custom hooks, context API
