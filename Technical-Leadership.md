@@ -6,6 +6,7 @@ Current technical leadership that can ensure technical excellence, foster innova
 
 * Stefan - CEO/Head of Product
 * Robert - Dev Advisor
+* Sander G, Bekir, Raman, Gurpreet, - Former Core Contributors/ Advisors
 * - CTO (Technical vision, Cross-functional Alignment, Leadership Development)
 * - SysOps Admin
 * - Product Owner/Manager
@@ -16,6 +17,37 @@ Current technical leadership that can ensure technical excellence, foster innova
 * - AI/ML Engineer
 * - DevOps Engineer
 * - QA Testing Engineer
+
+---
+Dev talent pool from 02/2026
+-
+Team Red
+* Joan L. - Red. Tech Product Manager & Vision. [Software planning](https://github.com/domits1/Domits/issues/2489), [onboarding clients accelerator](https://github.com/domits1/Domits/issues/2501)
+* Valentijn J. - Red. Scrum Master. Web/App, Technical vision, Team alignment, SysAdmin [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Host finance & Guest payments ](https://github.com/domits1/Domits/issues/163),[Channel management](https://github.com/domits1/Domits/issues/440), [Revenues](https://github.com/domits1/Domits/issues/436)
+* Srinath G. - Red. Developer. [Channel management](https://github.com/domits1/Domits/issues/440), [Revenues](https://github.com/domits1/Domits/issues/436)
+* Yusuf C. - Red. Developer. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [QA testing](https://github.com/domits1/Domits/issues/88), Frontend
+* Majd H. - Red. Developer. [Unified Inbox with AI](https://github.com/domits1/Domits/issues/767)
+* Okojie S. - Red. Product, Growth. [Tech Customer Success](https://github.com/domits1/Domits/issues/1500), [onboarding clients accelerator](https://github.com/domits1/Domits/issues/2501)
+
+Team Blue
+* Chiel v H. - Blue. Tech Product Manager & Vision. [Software planning](https://github.com/domits1/Domits/issues/2489), [onboarding clients accelerator](https://github.com/domits1/Domits/issues/2501)
+* Denisa M. - Blue. [UX/UI Design System Architect](https://github.com/domits1/Domits/issues/2089)
+* Aytek C. - Blue. Developer. [Channel management](https://github.com/domits1/Domits/issues/440)
+* Ameen A. - Blue. Developer. [Finance](https://github.com/domits1/Domits/issues/163), [Integrations](https://github.com/domits1/Domits/issues/433)
+* Symone Z. - Blue. Developer [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [Revenues](https://github.com/domits1/Domits/issues/436)
+* Omer U. - Blue. Tech Product Manager.[Revenues](https://github.com/domits1/Domits/issues/436)
+* Dawid - Blue. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [QA testing](https://github.com/domits1/Domits/issues/88), Frontend
+
+Team Cybersecurity
+* Robin - Red. [Cloud Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
+* Karim - Red. [Cloud Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
+
+HR
+* Dan S. - HR, Recruitment
+
+Team Finance
+* Min - Financial Forecasting
+* Mario - Financial Reporting
 
 ---
 Dev talent pool from 09/2025
