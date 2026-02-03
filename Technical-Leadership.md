@@ -23,7 +23,7 @@ Dev talent pool from 02/2026
 -
 Team Red
 * Valentijn J. - Red. Scrum Master. Web/App, Technical vision, Team alignment, SysAdmin [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Host finance & Guest payments ](https://github.com/domits1/Domits/issues/163),[Channel management](https://github.com/domits1/Domits/issues/440), [Revenues](https://github.com/domits1/Domits/issues/436)
-* Joan L. - Red. Tech Product Manager & Vision. [Software planning](https://github.com/domits1/Domits/issues/2489), [onboarding clients accelerator](https://github.com/domits1/Domits/issues/2501)
+* Joan L. - Red. Tech Product Manager & Vision. [Software planning](https://github.com/domits1/Domits/issues/2489), [onboarding clients accelerator](https://github.com/domits1/Domits/issues/2501), [Revenues](https://github.com/domits1/Domits/issues/436)
 * Srinath G. - Red. Developer. [Channel management](https://github.com/domits1/Domits/issues/440), [Revenues](https://github.com/domits1/Domits/issues/436)
 * Yusuf C. - Red. Developer. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [QA testing](https://github.com/domits1/Domits/issues/88), Frontend
 * Majd H. - Red. Developer. [Unified Inbox with AI](https://github.com/domits1/Domits/issues/767)
