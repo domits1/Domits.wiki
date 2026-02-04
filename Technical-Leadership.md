@@ -38,10 +38,13 @@ Team Blue
 * Ameen A. - Blue. Developer. [Finance](https://github.com/domits1/Domits/issues/163), [Integrations](https://github.com/domits1/Domits/issues/433)
 * Omer U. - Blue. Tech Product Manager.[Revenues](https://github.com/domits1/Domits/issues/436)
 * Dawid - Blue. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [QA testing](https://github.com/domits1/Domits/issues/88), Frontend
+* Karim - Red. [Cloud Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
 
 Team Cybersecurity
 * Robin - Red. [Cloud Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
 * Karim - Red. [Cloud Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
+* Nail - Red. [AWS Cloud Infra](https://github.com/domits1/Domits/issues/946), [Data](https://github.com/domits1/Domits/milestone/20), [Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
+* Mourad - Red. [Cloud Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
 
 HR
 * Dan S. - HR, Recruitment
