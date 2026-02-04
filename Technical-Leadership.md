@@ -28,6 +28,7 @@ Team Red
 * Yusuf C. - Red. Developer. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [QA testing](https://github.com/domits1/Domits/issues/88), Frontend
 * Majd H. - Red. Developer. [Unified Inbox with AI](https://github.com/domits1/Domits/issues/767)
 * Okojie S. - Red. Product, Growth. [Tech Customer Success](https://github.com/domits1/Domits/issues/1500), [onboarding clients accelerator](https://github.com/domits1/Domits/issues/2501)
+* Mourad - Red. [Cloud Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
 
 Team Blue
 * Chiel v H. - Blue. Tech Product Manager & Vision. [Software planning](https://github.com/domits1/Domits/issues/2489), [onboarding clients accelerator](https://github.com/domits1/Domits/issues/2501)
@@ -40,7 +41,6 @@ Team Blue
 Team Cybersecurity
 * Robin - Red. [Cloud Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
 * Karim - Red. [Cloud Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
-* Mourad - Red. [Cloud Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
 * Nail - Red. [Cloud Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
 
 HR
