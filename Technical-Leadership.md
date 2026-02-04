@@ -43,7 +43,7 @@ Team Blue
 Team Cybersecurity
 * Robin - Red. [Cloud Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
 * Karim - Blue. [Cloud Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
-* Nail - Blue. [AWS Cloud Infra](https://github.com/domits1/Domits/issues/946), [Data](https://github.com/domits1/Domits/milestone/20), [Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
+* Nail - Red. [AWS Cloud Infra](https://github.com/domits1/Domits/issues/946), [Data](https://github.com/domits1/Domits/milestone/20), [Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
 * Mourad - Red. [Cloud Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
 
 HR
