@@ -29,7 +29,6 @@ Team Red
 * Majd H. - Red. Developer. [Unified Inbox with AI](https://github.com/domits1/Domits/issues/767)
 * Okojie S. - Red. Product, Growth. [Tech Customer Success](https://github.com/domits1/Domits/issues/1500), [onboarding clients accelerator](https://github.com/domits1/Domits/issues/2501)
 * Nail - Red. [AWS Cloud Infra](https://github.com/domits1/Domits/issues/946), [Data](https://github.com/domits1/Domits/milestone/20), [Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
-
 * Mourad - Red. [Cloud Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
 
 Team Blue
