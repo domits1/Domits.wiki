@@ -23,7 +23,7 @@ Dev talent pool from 02/2026
 -
 Team Red
 * Valentijn J. - Red. Scrum Master. Web/App, Technical vision, Team alignment, SysAdmin [Host Experience](https://github.com/orgs/domits1/projects/11)
-* Hadeel A. - Red. Developer. [Reservations](https://github.com/orgs/domits1/projects/7/), [Guest Experience](https://github.com/orgs/domits1/projects/22)
+* Hadeel A. - Red. Developer. [Guest Experience](https://github.com/orgs/domits1/projects/22), [Reservations](https://github.com/orgs/domits1/projects/7/)
 * Majd H. - Red. Developer. [Unified Inbox with AI](https://github.com/orgs/domits1/projects/25)
 * Srinath G. - Red. Developer. [Channel Manager](https://github.com/orgs/domits1/projects/9)
 * Yusuf C. - Red. Developer. [QA testing](https://github.com/domits1/Domits/issues/88), Frontend
