@@ -57,22 +57,20 @@ Team Finance
 Dev talent pool from 09/2025
 -
 Team Red
-* Gurpreet - Red. Scrum Master. Web/App, Technical vision, Team alignment, SysAdmin [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Host finance & Guest payments ](https://github.com/domits1/Domits/issues/163), [Revenues](https://github.com/domits1/Domits/issues/436)
-* Burak - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), Frontend
-* Moncef - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [Messaging (Unified Inbox)](https://github.com/domits1/Domits/milestone/16), [App Android/iOS](https://github.com/domits1/Domits/milestone/11)
-* Yusuf - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440)
-* Stephanie - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [App Android/iOS](https://github.com/domits1/Domits/milestone/11)
-* Asif - Red. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142)), [Messaging (Unified Inbox)](https://github.com/domits1/Domits/milestone/16), Frontend
+* Gurpreet - Red. Scrum Master. [Host finance & Guest payments](https://github.com/domits1/Domits/issues/163)
+* Burak - Red. [Reservations](https://github.com/domits1/Domits/issues/501)
+* Moncef - Red. [Messaging (Unified Inbox)](https://github.com/domits1/Domits/milestone/16), [App Android/iOS](https://github.com/domits1/Domits/milestone/11)
+* Yusuf - Red. [Ical](https://github.com/domits1/Domits/issues/587)
+* Stephanie - Red. [App Android/iOS](https://github.com/domits1/Domits/milestone/11)
+* Asif - Red. Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619)
 
 Team Blue
-* Ahasanul - Blue. Scrum Master. Web/App, Technical vision, Team alignment, SysAdmin, [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501),[Multi-Calendar & Prices](https://github.com/domits1/Domits/issues/154) , [Dynamic Pricing](https://github.com/domits1/Domits/issues/505), 
-* Tom van den Braak - Blue. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440)
-* Mark - Blue. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [QA testing](https://github.com/domits1/Domits/issues/88)
-* Alessio - Blue. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [Search & filters](https://github.com/domits1/Domits/issues/18), QA, [Revenues](https://github.com/domits1/Domits/issues/436),
-* Ken - Blue. UX/UI Design/frontend, [QA testing](https://github.com/domits1/Domits/issues/88), [Pages](https://github.com/domits1/Domits/issues/162), Frontend
-* Sem - Blue. UX/UI design/frontend, [QA testing](https://github.com/domits1/Domits/issues/88), [Pages](https://github.com/domits1/Domits/issues/162), Frontend
-* Dawid - Blue. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [QA testing](https://github.com/domits1/Domits/issues/88), Frontend
-* Open - [Tech Customer Success](https://github.com/domits1/Domits/issues/1500)
+* Ahasanul - Blue. [Multi-Calendar & Prices](https://github.com/domits1/Domits/issues/154) , [Dynamic Pricing](https://github.com/domits1/Domits/issues/505)
+* Tom van den Braak - Blue. [Channel management](https://github.com/domits1/Domits/issues/440)
+* Mark - Blue. [QA testing](https://github.com/domits1/Domits/issues/88)
+* Alessio - Blue. [Revenues](https://github.com/domits1/Domits/issues/436),
+* Ken - Blue. UX/UI Design/frontend
+* Sem - Blue. UX/UI design/frontend
 
 Team Cybersecurity
 * Robin - Red. [Cybersecurity wiki](https://github.com/domits1/Domits/wiki/Cyber-Security), Cybersecurity Domits/Niagaros docs
