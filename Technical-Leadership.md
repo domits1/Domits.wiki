@@ -33,9 +33,9 @@ Team Red
 Team Blue
 * Chiel v H. - Blue. Tech Product Manager & Vision. [Software planning](https://github.com/domits1/Domits/issues/2489), [onboarding clients accelerator](https://github.com/domits1/Domits/issues/2501)
 * Denisa M. - Blue. [UX/UI Design System Architect](https://github.com/domits1/Domits/issues/2089)
-* Aytek C. - Blue. Developer. [Channel management](https://github.com/domits1/Domits/issues/440)
 * Ameen A. - Blue. Developer. [Finance](https://github.com/domits1/Domits/issues/163), [Integrations](https://github.com/domits1/Domits/issues/433)
 * Omer U. - Blue. Tech Product Manager.[Revenues](https://github.com/domits1/Domits/issues/436)
+* Aytek C. - Blue. Developer. [Channel management](https://github.com/domits1/Domits/issues/440)
 * Dawid - Blue. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [QA testing](https://github.com/domits1/Domits/issues/88), Frontend
 * Karim - Blue. [Cloud Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
 
