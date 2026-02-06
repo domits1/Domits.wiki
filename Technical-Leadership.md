@@ -37,7 +37,7 @@ Team Blue
 * Omer U. - Blue. Product & Developer.[Revenues](https://github.com/domits1/Domits/issues/436)
 * Ameen A. - Blue. Developer. [Finance](https://github.com/domits1/Domits/issues/163), [Integrations](https://github.com/domits1/Domits/issues/433)
 * Aytek C. - Blue. Developer. [Channel management](https://github.com/domits1/Domits/issues/440)
-* Dawid - Blue. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [QA testing](https://github.com/domits1/Domits/issues/88), Frontend
+* Dawid - Blue. [QA testing](https://github.com/domits1/Domits/issues/88), Frontend
 * Karim - Blue. [Cloud Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
 
 Team Cybersecurity
