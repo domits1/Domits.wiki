@@ -22,19 +22,20 @@ Current technical leadership that can ensure technical excellence, foster innova
 Dev talent pool from 02/2026
 -
 Team Red
-* Valentijn J. - Red. Scrum Master. Web/App, Technical vision, Team alignment, SysAdmin [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Host finance & Guest payments ](https://github.com/domits1/Domits/issues/163),[Channel management](https://github.com/domits1/Domits/issues/440), [Revenues](https://github.com/domits1/Domits/issues/436)
-* Joan L. - Red. Tech Product Manager & Vision. [Software planning](https://github.com/domits1/Domits/issues/2489), [onboarding clients accelerator](https://github.com/domits1/Domits/issues/2501), [Revenues](https://github.com/domits1/Domits/issues/436)
-* Srinath G. - Red. Developer. [Channel management](https://github.com/domits1/Domits/issues/440), [Revenues](https://github.com/domits1/Domits/issues/436)
-* Yusuf C. - Red. Developer. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), [QA testing](https://github.com/domits1/Domits/issues/88), Frontend
+* Valentijn J. - Red. Scrum Master. Web/App, Technical vision, Team alignment, SysAdmin [PMS](https://github.com/domits1/Domits/issues/149),[Channel management](https://github.com/domits1/Domits/issues/440), [Revenues](https://github.com/domits1/Domits/issues/436)
+* Hadeel A. - Red. Developer[Reservations](https://github.com/domits1/Domits/issues/501)
 * Majd H. - Red. Developer. [Unified Inbox with AI](https://github.com/domits1/Domits/issues/767)
-* Okojie S. - Red. Product, Growth. [Tech Customer Success](https://github.com/domits1/Domits/issues/1500), [onboarding clients accelerator](https://github.com/domits1/Domits/issues/2501)
+* Srinath G. - Red. Developer. [Channel management](https://github.com/domits1/Domits/issues/440)
+* Yusuf C. - Red. Developer. [QA testing](https://github.com/domits1/Domits/issues/88), Frontend
+* Joan L. - Red. Product Manager [Revenues](https://github.com/domits1/Domits/issues/436)
+* Okojie S. - Red. Product, Growth. [Tech Customer Success](https://github.com/domits1/Domits/issues/1500)
 * Mourad - Red. [Cloud Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
 
 Team Blue
-* Chiel v H. - Blue. Tech Product Manager & Vision. [Software planning](https://github.com/domits1/Domits/issues/2489), [onboarding clients accelerator](https://github.com/domits1/Domits/issues/2501)
+* Chiel v H. - Blue. Tech Product Manager & [Vision](https://github.com/orgs/domits1/projects/19/views/1). [Software planning](https://github.com/domits1/Domits/issues/2489), [onboarding clients accelerator](https://github.com/domits1/Domits/issues/2501)
 * Denisa M. - Blue. [UX/UI Design System Architect](https://github.com/domits1/Domits/issues/2089)
+* Omer U. - Blue. Product & Developer.[Revenues](https://github.com/domits1/Domits/issues/436)
 * Ameen A. - Blue. Developer. [Finance](https://github.com/domits1/Domits/issues/163), [Integrations](https://github.com/domits1/Domits/issues/433)
-* Omer U. - Blue. Tech Product Manager.[Revenues](https://github.com/domits1/Domits/issues/436)
 * Aytek C. - Blue. Developer. [Channel management](https://github.com/domits1/Domits/issues/440)
 * Dawid - Blue. [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [QA testing](https://github.com/domits1/Domits/issues/88), Frontend
 * Karim - Blue. [Cloud Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
@@ -43,7 +44,7 @@ Team Cybersecurity
 * Robin - Red. [Cloud Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
 * Karim - Blue. [Cloud Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
 * Mourad - Red. [Cloud Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
-* Daniil S - Red. [Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
+* Daniil S. - Red. [Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
 
 HR
 * Dan S. - HR, Recruitment
