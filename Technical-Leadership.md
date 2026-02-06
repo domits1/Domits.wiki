@@ -32,7 +32,7 @@ Team Red
 * Mourad - Red. [Cloud Security, Compliance](https://github.com/orgs/domits1/projects/20), Docs Domits/Niagaros
 
 Team Blue
-* Chiel v H. - Blue. Tech Product Manager & [Vision](https://github.com/orgs/domits1/projects/19). [Software planning](https://github.com/domits1/Domits/issues/2489), [onboarding clients accelerator](https://github.com/domits1/Domits/issues/2501)
+* Chiel v H. - Blue. Tech Product Manager, [Vision](https://github.com/orgs/domits1/projects/19), [Planning](https://github.com/domits1/Domits/issues/2489), [onboarding clients accelerator](https://github.com/domits1/Domits/issues/2501)
 * Denisa M. - Blue. [UX/UI Design System Architect](https://github.com/domits1/Domits/issues/2089)
 * Omer U. - Blue. Product & Developer.[Revenues](https://github.com/domits1/Domits/issues/436)
 * Ameen A. - Blue. Developer. [Finance](https://github.com/orgs/domits1/projects/21), [Integrations](https://github.com/domits1/Domits/issues/433)
