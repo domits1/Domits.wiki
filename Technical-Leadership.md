@@ -43,6 +43,7 @@ Team Cybersecurity
 * Robin - Red. [Cloud Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
 * Karim - Blue. [Cloud Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
 * Mourad - Red. [Cloud Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
+* Daniil S - Red. [Security, Compliance](https://github.com/domits1/Domits/issues/2495), Docs Domits/Niagaros
 
 HR
 * Dan S. - HR, Recruitment
