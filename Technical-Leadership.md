@@ -26,15 +26,16 @@ Team Red
 * Majd H. - Red. Developer. [Unified Inbox with AI](https://github.com/orgs/domits1/projects/25)
 * Srinath G. - Red. Developer. [Channel Manager](https://github.com/orgs/domits1/projects/9)
 * Sakhi A. - Red. Developer. [Finance](https://github.com/orgs/domits1/projects/21), [QA testing](https://github.com/domits1/Domits/issues/2279)
+* Hadeel A. - Red. Developer. [Guest Experience](https://github.com/orgs/domits1/projects/22), [Reservations](https://github.com/orgs/domits1/projects/7/)
 * Yusuf C. - Red. Developer. [QA testing](https://github.com/domits1/Domits/issues/2279), Frontend
-* Joan L. - Red. Product Manager [Revenues](https://github.com/orgs/domits1/projects/14)
-* Okojie S. - Red. Product, Growth. [Channel Manager](https://github.com/orgs/domits1/projects/9)
 * Mourad - Red. [Cloud Security, Compliance](https://github.com/orgs/domits1/projects/20), Docs Domits/Niagaros
 
 Team Blue
 * Chiel v H. - Blue. Tech Product Manager, [Vision](https://github.com/orgs/domits1/projects/19), [Planning](https://github.com/domits1/Domits/issues/2489), [onboarding clients accelerator](https://github.com/domits1/Domits/issues/2501)
 * Denisa M. - Blue. [UX/UI Design System Architect](https://github.com/domits1/Domits/issues/2089)
 * Omer U. - Blue. Product & Developer.[Revenues](https://github.com/domits1/Domits/issues/436)
+* Joan L. - Blue. Product Manager [Revenues](https://github.com/orgs/domits1/projects/14)
+* Solomon - Blue. Product, Growth. [Channel Manager](https://github.com/orgs/domits1/projects/9)
 * Ameen A. - Blue. Developer. [Finance](https://github.com/orgs/domits1/projects/21), [Integrations](https://github.com/domits1/Domits/issues/433)
 * Aytek C. - Blue. Developer. [Channel Manager](https://github.com/orgs/domits1/projects/9)
 * Dawid - Blue. [QA testing](https://github.com/domits1/Domits/issues/2279), Frontend
