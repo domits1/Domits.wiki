@@ -25,6 +25,7 @@ Team Red
 * Valentijn J. - Red. Scrum Master. Web/App, Technical vision, Team alignment, SysAdmin [Host Experience](https://github.com/orgs/domits1/projects/11)
 * Majd H. - Red. Developer. [Unified Inbox with AI](https://github.com/orgs/domits1/projects/25)
 * Srinath G. - Red. Developer. [Channel Manager](https://github.com/orgs/domits1/projects/9)
+* Sakhi A. - Red. Developer. 
 * Yusuf C. - Red. Developer. [QA testing](https://github.com/domits1/Domits/issues/88), Frontend
 * Joan L. - Red. Product Manager [Revenues](https://github.com/orgs/domits1/projects/14)
 * Okojie S. - Red. Product, Growth. [Channel Manager](https://github.com/orgs/domits1/projects/9)
