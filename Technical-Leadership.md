@@ -36,8 +36,7 @@ Team Blue
 * Omer U. - Blue. Product & Developer.[Revenues](https://github.com/domits1/Domits/issues/436)
 * Joan L. - Blue. Product Manager [Revenues](https://github.com/orgs/domits1/projects/14)
 * Solomon - Blue. Product, Growth. [Channel Manager](https://github.com/orgs/domits1/projects/9)
-* Ameen A. - Blue. Developer. [Finance](https://github.com/orgs/domits1/projects/21), [Integrations](https://github.com/domits1/Domits/issues/433)
-* Aytek C. - Blue. Developer. [Channel Manager](https://github.com/orgs/domits1/projects/9)
+* Ameen A. - Blue. Developer. [Channel Manager](https://github.com/orgs/domits1/projects/9), [Finance](https://github.com/orgs/domits1/projects/21)
 * Dawid - Blue. [QA testing](https://github.com/domits1/Domits/issues/2279), Frontend
 * Karim - Blue. [Cloud Security, Compliance](https://github.com/orgs/domits1/projects/20), Docs Domits/Niagaros
 
