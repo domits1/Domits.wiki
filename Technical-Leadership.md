@@ -22,7 +22,7 @@ Current technical leadership that can ensure technical excellence, foster innova
 Dev talent pool from 02/2026
 -
 Team Red
-* Valentijn J. - Red. Scrum Master. Web/App, Technical vision, Team alignment, SysAdmin [Host Experience](https://github.com/orgs/domits1/projects/11)
+* Valentijn J. - Red. Scrum Master, Technical vision. [Host Experience](https://github.com/orgs/domits1/projects/11)
 * Majd H. - Red. Developer. [Unified Inbox with AI](https://github.com/orgs/domits1/projects/25)
 * Srinath G. - Red. Developer. [Channel Manager](https://github.com/orgs/domits1/projects/9)
 * Sakhi A. - Red. Developer. [Finance](https://github.com/orgs/domits1/projects/21), [QA testing](https://github.com/domits1/Domits/issues/2279)
