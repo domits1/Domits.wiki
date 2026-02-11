@@ -28,7 +28,6 @@ Team Red
 * Sakhi A. - Red. Developer. [Calendar](https://github.com/orgs/domits1/projects/18/), [Finance](https://github.com/orgs/domits1/projects/21)
 * Ameen A. - Red. Developer. [Data Improvements](https://github.com/orgs/domits1/projects/15/views/3)
 * Yusuf C. - Red. Developer. [QA Testing](https://github.com/domits1/Domits/issues/2279), Frontend
-* Mourad - Red. [Cloud Security, Compliance](https://github.com/orgs/domits1/projects/20), Docs Domits/Niagaros
 
 Team Blue
 * Chiel v H. - Blue. Tech Product Manager, [Vision](https://github.com/orgs/domits1/projects/19), [Planning](https://github.com/domits1/Domits/issues/2489), [onboarding clients accelerator](https://github.com/domits1/Domits/issues/2501)
