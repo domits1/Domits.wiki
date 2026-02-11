@@ -26,7 +26,7 @@ Team Red
 * Majd H. - Red. Developer. [Unified Inbox with AI](https://github.com/orgs/domits1/projects/25)
 * Srinath G. - Red. Developer. [Channel Manager](https://github.com/orgs/domits1/projects/9)
 * Sakhi A. - Red. Developer. [Finance](https://github.com/orgs/domits1/projects/21), [QA testing](https://github.com/domits1/Domits/issues/2279)
-* Ameen A. - Red. Developer. [Channel Manager](https://github.com/orgs/domits1/projects/9), [Finance](https://github.com/orgs/domits1/projects/21)
+* Ameen A. - Red. Developer. [Data foundation improvements](https://github.com/orgs/domits1/projects/15/views/3)
 * Yusuf C. - Red. Developer. [QA testing](https://github.com/domits1/Domits/issues/2279), Frontend
 * Mourad - Red. [Cloud Security, Compliance](https://github.com/orgs/domits1/projects/20), Docs Domits/Niagaros
 
