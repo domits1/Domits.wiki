@@ -25,7 +25,7 @@ Team Red
 * Valentijn J. - Red. Scrum Master, Technical vision. [Host Experience](https://github.com/orgs/domits1/projects/11)
 * Majd H. - Red. Developer. [Unified Inbox with AI](https://github.com/orgs/domits1/projects/25)
 * Srinath G. - Red. Developer. [Channel Manager](https://github.com/orgs/domits1/projects/9)
-* Sakhi A. - Red. Developer. [Finance](https://github.com/orgs/domits1/projects/21), [QA testing](https://github.com/domits1/Domits/issues/2279)
+* Sakhi A. - Red. Developer. [Calendar](https://github.com/orgs/domits1/projects/18/), [Finance](https://github.com/orgs/domits1/projects/21)
 * Ameen A. - Red. Developer. [Data Improvements](https://github.com/orgs/domits1/projects/15/views/3)
 * Yusuf C. - Red. Developer. [QA Testing](https://github.com/domits1/Domits/issues/2279), Frontend
 * Mourad - Red. [Cloud Security, Compliance](https://github.com/orgs/domits1/projects/20), Docs Domits/Niagaros
