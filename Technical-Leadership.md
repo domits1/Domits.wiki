@@ -36,7 +36,6 @@ Team Blue
 * Joan L. - Blue. Product Manager [Revenues](https://github.com/orgs/domits1/projects/14)
 * Solomon - Blue. Product, Growth. [Channel Manager](https://github.com/orgs/domits1/projects/9)
 * Dawid - Blue. [QA testing](https://github.com/domits1/Domits/issues/2279), Frontend
-* Karim - Blue. [Cloud Security, Compliance](https://github.com/orgs/domits1/projects/20), Docs Domits/Niagaros
 
 Team Cybersecurity
 * Robin - Red. [Cloud Security, Compliance](https://github.com/orgs/domits1/projects/20), Docs Domits/Niagaros
