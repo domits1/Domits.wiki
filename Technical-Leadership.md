@@ -28,6 +28,7 @@ Team Red
 * Sakhi A. - Red. Developer. [Guest Experience](https://github.com/orgs/domits1/projects/22/)
 * Ameen A. - Red. Developer. [Data Improvements](https://github.com/orgs/domits1/projects/15/views/3)
 * Yusuf C. - Red. Developer. [QA Testing](https://github.com/domits1/Domits/issues/2279), Frontend
+* Hadeel A. - Red. Developer. [Host Experience](https://github.com/orgs/domits1/projects/11)
 
 Team Blue
 * Chiel v H. - Blue. Tech Product Manager, [Vision](https://github.com/orgs/domits1/projects/19), [Planning](https://github.com/domits1/Domits/issues/2489), [onboarding clients accelerator](https://github.com/domits1/Domits/issues/2501)
