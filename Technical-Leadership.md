@@ -27,16 +27,15 @@ Team Red
 * Srinath G. - Red. Developer. [Channel Manager](https://github.com/orgs/domits1/projects/9)
 * Sakhi A. - Red. Developer. [Guest Experience](https://github.com/orgs/domits1/projects/22/)
 * Ameen A. - Red. Developer. [Data Improvements](https://github.com/orgs/domits1/projects/15/views/3)
-* Yusuf C. - Red. Developer. [QA Testing](https://github.com/domits1/Domits/issues/2279), Frontend
 * Hadeel A. (start 2-3-26) - Red. Developer. [Compliance (Property/Host/Guest)](https://github.com/orgs/domits1/projects/31/)
 
 Team Blue
 * Chiel v H. - Blue. Tech Product Manager, [Vision](https://github.com/orgs/domits1/projects/19), [Planning](https://github.com/domits1/Domits/issues/2489), [onboarding clients accelerator](https://github.com/domits1/Domits/issues/2501)
 * Denisa M. - Blue. [UX/UI Design System Architect](https://github.com/domits1/Domits/issues/2089)
 * Omer U. - Blue. Product & Developer.[Revenues](https://github.com/domits1/Domits/issues/436)
-* Joan L. - Blue. Product Manager [Revenues](https://github.com/orgs/domits1/projects/14)
+* Yusuf C. - Blue. Developer. [QA Testing](https://github.com/domits1/Domits/issues/2279), Frontend
 * Solomon - Blue. Product, Growth. [Channel Manager](https://github.com/orgs/domits1/projects/9)
-* Dawid - Blue. [QA testing](https://github.com/domits1/Domits/issues/2279), Frontend
+* Dawid - Blue. [Task management](https://github.com/domits1/Domits/issues/503)
 
 Team Cybersecurity
 * Robin - Red. [Cloud Security, Compliance](https://github.com/orgs/domits1/projects/20), Docs Domits/Niagaros
