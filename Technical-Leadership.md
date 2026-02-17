@@ -27,7 +27,7 @@ Team Red
 * Srinath G. - Red. Developer. [Channel Manager](https://github.com/orgs/domits1/projects/9)
 * Sakhi A. - Red. Developer. [Guest Experience](https://github.com/orgs/domits1/projects/22/)
 * Ameen A. - Red. Developer. [Data Improvements](https://github.com/orgs/domits1/projects/15/views/3)
-* Hadeel A. (start 2-3-26) - Red. Developer. [Compliance (Property/Host/Guest)](https://github.com/orgs/domits1/projects/31/)
+* Hadeel A. (start 2-3-26) - Red. Developer. [Host Experience](https://github.com/orgs/domits1/projects/11), [Compliance (Property/Host/Guest)](https://github.com/orgs/domits1/projects/31/)
 
 Team Blue
 * Chiel v H. - Blue. Tech Product Manager, [Vision](https://github.com/orgs/domits1/projects/19), [Planning](https://github.com/domits1/Domits/issues/2489), [onboarding clients accelerator](https://github.com/domits1/Domits/issues/2501)
