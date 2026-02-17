@@ -31,8 +31,8 @@ Team Red
 
 Team Blue
 * Chiel v H. - Blue. Tech Product Manager, [Vision](https://github.com/orgs/domits1/projects/19), [Planning](https://github.com/domits1/Domits/issues/2489), [onboarding clients accelerator](https://github.com/domits1/Domits/issues/2501)
-* Denisa M. - Blue. [UX/UI Design System Architect](https://github.com/domits1/Domits/issues/2089)
 * Omer U. - Blue. Product & Developer.[Revenues](https://github.com/domits1/Domits/issues/436)
+* Denisa M. - Blue. [UX/UI Design System Architect](https://github.com/domits1/Domits/issues/2089)
 * Yusuf C. - Blue. Developer. [QA Testing](https://github.com/domits1/Domits/issues/2279), Frontend
 * Solomon - Blue. Product, Growth. [Channel Manager](https://github.com/orgs/domits1/projects/9)
 * Dawid - Blue. [Task management](https://github.com/domits1/Domits/issues/503)
