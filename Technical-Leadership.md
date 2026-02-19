@@ -35,7 +35,7 @@ Team Blue
 * Denisa M. - Blue. [UX/UI Design System Architect](https://github.com/domits1/Domits/issues/2089)
 * Yusuf C. - Blue. Developer. [QA Testing](https://github.com/domits1/Domits/issues/2279), Frontend
 * Solomon - Blue. Product, Growth. [Channel Manager](https://github.com/orgs/domits1/projects/9)
-* Dawid - Blue. [Task management](https://github.com/domits1/Domits/issues/503)
+* Dawid - Blue. [Task management](https://github.com/orgs/domits1/projects/26/views/1)
 
 Team Cybersecurity
 * Robin - Red. [Cloud Security, Compliance](https://github.com/orgs/domits1/projects/20), Docs Domits/Niagaros
