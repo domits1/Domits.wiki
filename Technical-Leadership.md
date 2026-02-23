@@ -24,7 +24,6 @@ Dev talent pool from 02/2026
 Team Red
 * Valentijn J. - Red. Scrum Master, Technical vision. [Host Experience](https://github.com/orgs/domits1/projects/11)
 * Majd H. - Red. Developer. [Unified Inbox with AI](https://github.com/orgs/domits1/projects/25)
-* Srinath G. - Red. Developer. [Channel Manager](https://github.com/orgs/domits1/projects/9)
 * Sakhi A. - Red. Developer. [Guest Experience](https://github.com/orgs/domits1/projects/22/)
 * Ameen A. - Red. Developer. [Data Improvements](https://github.com/orgs/domits1/projects/15/views/3)
 * Hadeel A. (start 2-3-26) - Red. Developer. [Host Experience](https://github.com/orgs/domits1/projects/11), [Finance](https://github.com/orgs/domits1/projects/21)
@@ -33,6 +32,7 @@ Team Blue
 * Chiel v H. - Blue. Tech Product Manager, [Vision](https://github.com/orgs/domits1/projects/19), [Planning](https://github.com/domits1/Domits/issues/2489), [onboarding clients accelerator](https://github.com/domits1/Domits/issues/2501)
 * Omer U. - Blue. Product & Developer.[Revenues](https://github.com/domits1/Domits/issues/436)
 * Denisa M. - Blue. [UX/UI Design System Architect](https://github.com/domits1/Domits/issues/2089)
+* Srinath G. - Blue. Developer. [QA Testing](https://github.com/domits1/Domits/issues/2279)
 * Yusuf C. - Blue. Developer. [QA Testing](https://github.com/domits1/Domits/issues/2279), Frontend
 * Solomon - Blue. Product, Growth. [Channel Manager](https://github.com/orgs/domits1/projects/9)
 * Dawid - Blue. [Task management](https://github.com/orgs/domits1/projects/26/views/1)
