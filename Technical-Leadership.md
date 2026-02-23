@@ -27,7 +27,7 @@ Team Red
 * Srinath G. - Red. Developer. [Channel Manager](https://github.com/orgs/domits1/projects/9)
 * Sakhi A. - Red. Developer. [Guest Experience](https://github.com/orgs/domits1/projects/22/)
 * Ameen A. - Red. Developer. [Data Improvements](https://github.com/orgs/domits1/projects/15/views/3)
-* Hadeel A. (start 2-3-26) - Red. Developer. [Host Experience](https://github.com/orgs/domits1/projects/11), [Compliance (Property/Host/Guest)](https://github.com/orgs/domits1/projects/31/)
+* Hadeel A. (start 2-3-26) - Red. Developer. [Host Experience](https://github.com/orgs/domits1/projects/11), [Finance](https://github.com/orgs/domits1/projects/21)
 
 Team Blue
 * Chiel v H. - Blue. Tech Product Manager, [Vision](https://github.com/orgs/domits1/projects/19), [Planning](https://github.com/domits1/Domits/issues/2489), [onboarding clients accelerator](https://github.com/domits1/Domits/issues/2501)
@@ -94,7 +94,7 @@ Team Blue
 * Marijn - Blue. Host Experience ([Onboarding](https://github.com/domits1/Domits/issues/182), [PMS](https://github.com/domits1/Domits/issues/149)), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440), Reporting, BI
 * Kacper - Blue. [Search & filters](https://github.com/domits1/Domits/issues/18), QA, Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142)), [PMS](https://github.com/domits1/Domits/issues/149), [Reservations](https://github.com/domits1/Domits/issues/501), [Channel management](https://github.com/domits1/Domits/issues/440)
 * Randy - Blue. [Channel management](https://github.com/domits1/Domits/wiki/Research-Document-for-channel-management)
-* Sebastiaan - Blue. [DevOps](https://github.com/domits1/Domits/wiki/DevOps), [Security](https://github.com/domits1/Domits/wiki/Cyber-Security), Identity, [Compliance](https://github.com/domits1/Domits/issues/761)
+* Sebastiaan - Blue. [DevOps](https://github.com/domits1/Domits/wiki/DevOps), [Security](https://github.com/domits1/Domits/wiki/Cyber-Security), Identity, [Compliance (Property/Host/Guest)](https://github.com/orgs/domits1/projects/31/)
 * Maria - Blue. [QA testing](https://github.com/domits1/Domits/issues/88), Cypress, [Pages](https://github.com/domits1/Domits/issues/162), Features, Guest Experience ([Booking Engine](https://github.com/domits1/Domits/issues/619) & [Dashboard](https://github.com/domits1/Domits/issues/142))
 * Karim - Blue. [Security](https://github.com/domits1/Domits/wiki/Cyber-Security), Identity, [Compliance](https://github.com/domits1/Domits/issues/761)
 * Tim H. - Blue. UX/UI Design, Product Owner Guest/Host Experience
