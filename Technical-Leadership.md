@@ -26,11 +26,11 @@ Team Red
 * Majd H. - Red. Developer. [Unified Inbox with AI](https://github.com/orgs/domits1/projects/25)
 * Sakhi A. - Red. Developer. [Guest Experience](https://github.com/orgs/domits1/projects/22/)
 * Ameen A. - Red. Developer. [Data Improvements](https://github.com/orgs/domits1/projects/15/views/3)
+* Omer U. - Red. Developer.[Revenues](https://github.com/domits1/Domits/issues/436)
 * Hadeel A. (start 2-3-26) - Red. Developer. [Host Experience](https://github.com/orgs/domits1/projects/11), [Finance](https://github.com/orgs/domits1/projects/21)
 
 Team Blue
 * Chiel v H. - Blue. Tech Product Manager, [Vision](https://github.com/orgs/domits1/projects/19), [Planning](https://github.com/domits1/Domits/issues/2489), [onboarding clients accelerator](https://github.com/domits1/Domits/issues/2501)
-* Omer U. - Blue. Product & Developer.[Revenues](https://github.com/domits1/Domits/issues/436)
 * Denisa M. - Blue. [UX/UI Design System Architect](https://github.com/domits1/Domits/issues/2089)
 * Srinath G. - Blue. Developer. [QA Testing](https://github.com/domits1/Domits/issues/2279)
 * Yusuf C. - Blue. Developer. [QA Testing](https://github.com/domits1/Domits/issues/2279), Frontend
