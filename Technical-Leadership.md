@@ -26,7 +26,7 @@ Team Red
 * Majd H. - Red. Developer. [Unified Inbox with AI](https://github.com/orgs/domits1/projects/25)
 * Sakhi A. - Red. Developer. [Guest Experience](https://github.com/orgs/domits1/projects/22/)
 * Ameen A. - Red. Developer. [Data Improvements](https://github.com/orgs/domits1/projects/15/views/3)
-* Omer U. - Red. Developer.[Revenues](https://github.com/domits1/Domits/issues/436)
+* Omer U. - Red. Developer. [Finance](https://github.com/orgs/domits1/projects/21/views/1)
 * Hadeel A. - Red. Developer. [Reservations](https://github.com/orgs/domits1/projects/7/views/4)
 
 Team Blue
@@ -65,7 +65,7 @@ Team Blue
 * Ahasanul - Blue. [Multi-Calendar & Prices](https://github.com/domits1/Domits/issues/154) , [Dynamic Pricing](https://github.com/domits1/Domits/issues/505)
 * Tom van den Braak - Blue. [Channel management](https://github.com/domits1/Domits/issues/440)
 * Mark - Blue. [QA testing](https://github.com/domits1/Domits/issues/88)
-* Alessio - Blue. [Revenues](https://github.com/domits1/Domits/issues/436),
+* Alessio - Blue. [Revenues](https://github.com/domits1/Domits/issues/436)
 * Ken - Blue. UX/UI Design/frontend
 * Sem - Blue. UX/UI design/frontend
 
