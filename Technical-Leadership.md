@@ -27,7 +27,7 @@ Team Red
 * Sakhi A. - Red. Developer. [Guest Experience](https://github.com/orgs/domits1/projects/22/)
 * Ameen A. - Red. Developer. [Data Improvements](https://github.com/orgs/domits1/projects/15/views/3)
 * Omer U. - Red. Developer.[Revenues](https://github.com/domits1/Domits/issues/436)
-* Hadeel A. (start 2-3-26) - Red. Developer. [Host Experience](https://github.com/orgs/domits1/projects/11), [Finance](https://github.com/orgs/domits1/projects/21)
+* Hadeel A. - Red. Developer. [Reservations](https://github.com/orgs/domits1/projects/7/views/4)
 
 Team Blue
 * Chiel v H. - Blue. Tech Product Manager, [Vision](https://github.com/orgs/domits1/projects/19), [Planning](https://github.com/domits1/Domits/issues/2489), [onboarding clients accelerator](https://github.com/domits1/Domits/issues/2501)
