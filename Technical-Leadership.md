@@ -6,7 +6,7 @@ Current technical leadership that can ensure technical excellence, foster innova
 
 * Stefan - CEO/Head of Product
 * Robert - Dev Advisor
-* Sander G, Bekir, Raman, Gurpreet, - Former Core Contributors/ Advisors
+* Valentijn, Sander G, Bekir, Raman, Gurpreet, - Former Core Contributors/ Advisors
 * - CTO (Technical vision, Cross-functional Alignment, Leadership Development)
 * - SysOps Admin
 * - Product Owner/Manager
@@ -17,6 +17,36 @@ Current technical leadership that can ensure technical excellence, foster innova
 * - AI/ML Engineer
 * - DevOps Engineer
 * - QA Testing Engineer
+
+---
+
+Dev talent pool from 09/2026
+-
+Team Red
+* Enes - Red. Developer.
+* Mounir - Red. Developer.
+* Noach - Red. Developer. 
+* Karim - Red. Developer. 
+
+Team Blue
+* Ilan - Blue. Tech Product Manager
+* Terkuma - Blue. Developer
+* Mehedi - Blue. Developer. 
+* Daan - Blue. Developer. 
+* Achraf - Blue. Developer
+
+Team Cybersecurity
+* Daniil S. - Red. [Cloud Security, Compliance](https://github.com/orgs/domits1/projects/20), Docs Domits/Niagaros
+* Mourad - Red. [Cloud Security, Compliance](https://github.com/orgs/domits1/projects/20), Docs Domits/Niagaros
+* Sofyan - Red.
+* Karim - Red.
+
+HR
+* Dan S. - HR, Recruitment
+
+Team Finance
+* Min - Financial Forecasting
+* Mario - Financial Reporting
 
 ---
 Dev talent pool from 02/2026
@@ -38,10 +68,10 @@ Team Blue
 * Dawid - Blue. [Task management](https://github.com/orgs/domits1/projects/26/views/1)
 
 Team Cybersecurity
+* Daniil S. - Red. [Cloud Security, Compliance](https://github.com/orgs/domits1/projects/20), Docs Domits/Niagaros
 * Robin - Red. [Cloud Security, Compliance](https://github.com/orgs/domits1/projects/20), Docs Domits/Niagaros
 * Karim - Blue. [Cloud Security, Compliance](https://github.com/orgs/domits1/projects/20), Docs Domits/Niagaros
 * Mourad - Red. [Cloud Security, Compliance](https://github.com/orgs/domits1/projects/20), Docs Domits/Niagaros
-* Daniil S. - Red. [Cloud Security, Compliance](https://github.com/orgs/domits1/projects/20), Docs Domits/Niagaros
 
 HR
 * Dan S. - HR, Recruitment
