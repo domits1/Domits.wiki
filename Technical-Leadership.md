@@ -41,13 +41,6 @@ Team Cybersecurity
 * Sofyan - Red. [Trust Center](https://github.com/niagaros/repo/issues/258), [Questionnaire Automation](https://github.com/niagaros/repo/issues/259), [Audit Management](https://github.com/niagaros/repo/issues/260), MCP Claude/LLMs
 * Hachim - Red. [Onboarding](https://github.com/niagaros/repo/issues/270), Strengthen Core Capabilities, MCP Claude/LLMs
 
-HR
-* Dan S. - HR, Recruitment
-
-Team Finance
-* Min - Financial Forecasting
-* Mario - Financial Reporting
-
 ---
 Dev talent pool from 02/2026
 -
