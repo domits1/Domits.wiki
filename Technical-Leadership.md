@@ -22,18 +22,14 @@ Current technical leadership that can ensure technical excellence, foster innova
 
 Dev talent pool from 09/2026
 -
-Team Red
-* Enes - Red. Developer.
-* Mounir - Red. Developer.
-* Noach - Red. Developer. 
-* Karim - Red. Developer. 
-
-Team Blue
+Team Engineering
 * Ilan - Blue. Tech Product Manager
-* Terkuma - Blue. Developer
+* Enes - Red. Developer.
+* Karim - Red. Developer. 
+* Mounir - Red. Developer.
+* Achraf - Blue. Developer.
 * Mehedi - Blue. Developer. 
 * Daan - Blue. Developer. 
-* Achraf - Blue. Developer
 
 Team Cybersecurity
 * Daniil S. - Red. [Cloud Security, Compliance](https://github.com/orgs/domits1/projects/20), Docs Domits/Niagaros
