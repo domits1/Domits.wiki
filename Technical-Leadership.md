@@ -24,18 +24,18 @@ Dev talent pool from 09/2026
 -
 Team Engineering
 * Ilan - Blue. Tech Product Manager
-* Enes - Red. Developer.
-* Karim - Red. Developer. 
-* Mounir - Red. Developer.
-* Achraf - Blue. Developer.
-* Mehedi - Blue. Developer. 
-* Daan - Blue. Developer. 
+* Enes - Red. Developer. Distribution Channels.
+* Karim - Red. Developer. Distribution Direct Bookings.
+* Achraf - Blue. Developer. Operations Messaging
+* Mounir - Red. Developer. Finance Suite.
+* Mehedi - Blue. Developer. Onboarding & Operations
+* Daan - Blue. Developer. Operations Automation
 
 Team Cybersecurity
 * Daniil S. - Red. [Cloud Security, Compliance](https://github.com/orgs/domits1/projects/20), Docs Domits/Niagaros
 * Mourad - Red. [Cloud Security, Compliance](https://github.com/orgs/domits1/projects/20), Docs Domits/Niagaros
 * Sofyan - Red. [Trust Center](https://github.com/niagaros/repo/issues/258), [Questionnaire Automation](https://github.com/niagaros/repo/issues/259), [Audit Management](https://github.com/niagaros/repo/issues/260), MCP Claude/LLMs
-* Hachim - Red. [Onboarding](https://github.com/niagaros/repo/issues/270), Strengthen Core Capabilities, MCP Claude/LLMs
+* Hicham - Red. [Onboarding](https://github.com/niagaros/repo/issues/270), Strengthen Core Capabilities, MCP Claude/LLMs
 
 ---
 Dev talent pool from 02/2026
