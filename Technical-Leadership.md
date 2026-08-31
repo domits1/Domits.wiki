@@ -23,11 +23,12 @@ Current technical leadership that can ensure technical excellence, foster innova
 Dev talent pool from 09/2026
 -
 Team Engineering
-* Enes - Red. Developer. Distribution Channels.
-* Karim - Red. Developer. Distribution Direct Bookings.
-* Achraf - Blue. Developer. Operations Automation & Messaging
-* Mounir - Red. Developer. Finance Suite.
-* Mehedi - Blue. Developer. Onboarding & Operations Automation
+* Enes - Red. Developer. [Distribution Channels](https://github.com/domits1/Domits/issues/440).
+* Karim - Red. Developer. [Distribution Direct Bookings](https://github.com/domits1/Domits/issues/2600) & [Reservations](https://github.com/domits1/Domits/issues/501)
+* Achraf - Blue. Developer. [Operations Automation](https://github.com/domits1/Domits/issues/149) & [Messaging](https://github.com/orgs/domits1/projects/25).
+* Mounir - Red. Developer. [Finance Suite](https://github.com/domits1/Domits/issues/163).
+* Mehedi - Blue. Developer. [Onboarding](https://github.com/domits1/Domits/issues/2501) & [Operations Automation](https://github.com/domits1/Domits/issues/149).
+* Puok - Red. Developer. [Revenue](https://github.com/domits1/Domits/issues/436) & [Enterprise](https://github.com/domits1/Domits/issues/3154)
 
 Team Cybersecurity
 * Sofyan - Red. [Trust Center](https://github.com/niagaros/repo/issues/258), [Questionnaire Automation](https://github.com/niagaros/repo/issues/259), [Audit Management](https://github.com/niagaros/repo/issues/260), MCP Claude/LLMs
