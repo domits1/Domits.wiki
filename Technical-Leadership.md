@@ -28,7 +28,7 @@ Team Engineering
 * Achraf - Blue. Developer. [Operations Automation](https://github.com/domits1/Domits/issues/149) & [Messaging](https://github.com/orgs/domits1/projects/25).
 * Mounir - Red. Developer. [Finance Suite](https://github.com/domits1/Domits/issues/163).
 * Mehedi - Blue. Developer. [Onboarding](https://github.com/domits1/Domits/issues/3150) & [Operations Automation](https://github.com/domits1/Domits/issues/149).
-* Puok - Red. Developer. [Revenue](https://github.com/domits1/Domits/issues/436) & [Enterprise](https://github.com/domits1/Domits/issues/3154)
+* Puok - Red. Developer. [Enterprise](https://github.com/domits1/Domits/issues/3154)
 
 Team Cybersecurity
 * Sofyan - Red. [Trust Center](https://github.com/niagaros/repo/issues/258), [Questionnaire Automation](https://github.com/niagaros/repo/issues/259), [Audit Management](https://github.com/niagaros/repo/issues/260), MCP Claude/LLMs
