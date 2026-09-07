@@ -23,10 +23,10 @@ Current technical leadership that can ensure technical excellence, foster innova
 Dev talent pool from 09/2026
 -
 Team Engineering
-* Enes - Red. Developer. [Distribution Channels](https://github.com/domits1/Domits/issues/440).
-* Karim - Red. Developer. [Distribution Direct Bookings](https://github.com/domits1/Domits/issues/2600) & [Reservations](https://github.com/domits1/Domits/issues/501)
-* Achraf - Blue. Developer. [Operations Automation](https://github.com/domits1/Domits/issues/149) & [Messaging](https://github.com/orgs/domits1/projects/25).
-* Mounir - Red. Developer. [Finance Suite](https://github.com/domits1/Domits/issues/163).
+* Enes - Red. Developer. [Distribution Channels](https://github.com/domits1/Domits/issues/440) & [Enterprise](https://github.com/domits1/Domits/issues/3154)
+* Karim - Red. Developer. [Distribution Direct Bookings](https://github.com/domits1/Domits/issues/2600) & [Enterprise](https://github.com/domits1/Domits/issues/3154)
+* Achraf - Blue. Developer. [Messaging](https://github.com/orgs/domits1/projects/25) & [Enterprise](https://github.com/domits1/Domits/issues/3154)
+* Mounir - Red. Developer. [Finance Suite](https://github.com/domits1/Domits/issues/163) & [Enterprise](https://github.com/domits1/Domits/issues/3154)
 * Mehedi - Blue. Developer. [Onboarding](https://github.com/domits1/Domits/issues/182), [Settings](https://github.com/domits1/Domits/issues/2793) & [Operations Automation](https://github.com/domits1/Domits/issues/149).
 * Puok - Red. Developer. [Onboarding](https://github.com/domits1/Domits/issues/182), [Enterprise](https://github.com/domits1/Domits/issues/3154)
 
