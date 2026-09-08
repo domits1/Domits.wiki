@@ -28,7 +28,7 @@ Team Engineering
 * Achraf - Blue. Developer. [Messaging](https://github.com/orgs/domits1/projects/25) & [Enterprise](https://github.com/domits1/Domits/issues/3154)
 * Mounir - Red. Developer. [Finance Suite](https://github.com/domits1/Domits/issues/163) & [Enterprise](https://github.com/domits1/Domits/issues/3154)
 * Mehedi - Blue. Developer. [Onboarding](https://github.com/domits1/Domits/issues/182), [Settings](https://github.com/domits1/Domits/issues/2793) & [Operations Automation](https://github.com/domits1/Domits/issues/149).
-* Puok - Red. Developer. [Onboarding](https://github.com/domits1/Domits/issues/182), [Non-Function Req](https://github.com/domits1/Domits/issues/2506), Calculators, [Enterprise](https://github.com/domits1/Domits/issues/3154)
+* Puok - Red. Developer. [Onboarding](https://github.com/domits1/Domits/issues/182), [Non-Function Req](https://github.com/domits1/Domits/issues/2506), [Calculators](https://github.com/domits1/Domits/issues/2964), [Enterprise](https://github.com/domits1/Domits/issues/3154)
 
 Team Cybersecurity
 * Sofyan - Red. [Niagaros Enterprise Capabilities](https://github.com/niagaros/repo/issues/237), MCP Claude/LLMs
