@@ -23,12 +23,17 @@ Current technical leadership that can ensure technical excellence, foster innova
 Dev talent pool from 09/2026
 -
 Team Engineering
-* Enes - Red. Developer. [Distribution Channels](https://github.com/domits1/Domits/issues/440) & [Enterprise](https://github.com/domits1/Domits/issues/3154)
+* Enes - Red. Developer. Scrum Master, Technical vision. [Distribution Channels](https://github.com/domits1/Domits/issues/440) & [Enterprise](https://github.com/domits1/Domits/issues/3154)
 * Karim - Red. Developer. [Distribution Direct Bookings](https://github.com/domits1/Domits/issues/2600) & [Enterprise](https://github.com/domits1/Domits/issues/3154)
 * Achraf - Blue. Developer. [Messaging](https://github.com/orgs/domits1/projects/25) & [Enterprise](https://github.com/domits1/Domits/issues/3154)
 * Mounir - Red. Developer. [Finance Suite](https://github.com/domits1/Domits/issues/163) & [Enterprise](https://github.com/domits1/Domits/issues/3154)
 * Mehedi - Blue. Developer. [Onboarding](https://github.com/domits1/Domits/issues/182), [Settings](https://github.com/domits1/Domits/issues/2793), [Guest Experience](https://github.com/orgs/domits1/projects/22/views/1) & [Operations Automation](https://github.com/domits1/Domits/issues/149).
 * Puok - Red. Developer. [Automated Testing](https://github.com/domits1/Domits/issues/3186), [Enterprise](https://github.com/domits1/Domits/issues/3154)
+* Rakib - Developer. [Guest Experience](https://github.com/orgs/domits1/projects/22/) & [Enterprise](https://github.com/domits1/Domits/issues/3154)
+* Nishchal - Developer. [Reviews ](https://github.com/orgs/domits1/projects/36) & [Enterprise](https://github.com/domits1/Domits/issues/3154)
+* Name - Developer. [AI Suite - Agentic Hospitality Workforce](https://github.com/orgs/domits1/projects/32)
+* Name - Developer. [Marketplace for integrations](https://github.com/domits1/Domits/issues/433)
+* Name - Developer. [Revenue](https://github.com/orgs/domits1/projects/14) 
 
 Team Cybersecurity
 * Sofyan - Red. [Niagaros Enterprise Capabilities](https://github.com/niagaros/repo/issues/237), MCP Claude/LLMs
