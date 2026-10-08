@@ -29,9 +29,9 @@ Team Engineering
 * Mounir - Red. Developer. [Finance Suite](https://github.com/domits1/Domits/issues/163) & [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
 * Tufan - Red. Developer. [Distribution Channels Siteminder](https://github.com/orgs/domits1/projects/9/views/1), [Connectivity Marketplace for integrations](https://github.com/orgs/domits1/projects/13) & [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
 * Nishchal - Red. Developer. [Tasks](https://github.com/orgs/domits1/projects/26), [Domits Distribution API](https://github.com/orgs/domits1/projects/9/views/1) & [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
+* Rakib - Red. Developer. [Guest Experience](https://github.com/orgs/domits1/projects/22/), [External PMS Integrations](https://github.com/orgs/domits1/projects/13) & [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
 * Mehedi - Blue. Developer. [Enterprise Onboarding](https://github.com/domits1/Domits/issues/3288), [Settings](https://github.com/domits1/Domits/issues/2793), [Guest Experience](https://github.com/orgs/domits1/projects/22/views/1) & [Operations Automation](https://github.com/domits1/Domits/issues/149).
-* Puok - Blue. Developer. [Reviews ](https://github.com/orgs/domits1/projects/36), [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
-* Rakib - Blue. Developer & Product Management. [Guest Experience](https://github.com/orgs/domits1/projects/22/) & [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
+* Puok - Blue. Developer. [Reviews](https://github.com/orgs/domits1/projects/36), [Connectivity Marketplace for integrations](https://github.com/orgs/domits1/projects/13), [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
 * Name - Developer. [AI Suite - Agentic Hospitality Workforce](https://github.com/orgs/domits1/projects/32), [Marketplace for integrations](https://github.com/domits1/Domits/issues/433), [Revenue](https://github.com/orgs/domits1/projects/14), [Automated Testing](https://github.com/domits1/Domits/issues/3186)
 
 Team Cybersecurity
