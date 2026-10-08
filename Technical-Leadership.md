@@ -23,11 +23,11 @@ Current technical leadership that can ensure technical excellence, foster innova
 Dev talent pool from 09/2026
 -
 Team Engineering
-* Enes - Red. Developer. Scrum Master, Technical vision. [Distribution Channels](https://github.com/domits1/Domits/issues/440) & [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
-* Karim - Red. Developer. Technical vision. [Distribution Direct Bookings](https://github.com/domits1/Domits/issues/2600) & [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
+* Enes - Red. Developer. Scrum Master, Technical vision. [Distribution Channels](https://github.com/orgs/domits1/projects/9/views/1) & [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
+* Karim - Red. Developer. Technical vision. [Distribution Direct Bookings](https://github.com/orgs/domits1/projects/29/views/3) & [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
 * Achraf - Blue. Developer. [Messaging](https://github.com/orgs/domits1/projects/25) & [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
 * Mounir - Red. Developer. [Finance Suite](https://github.com/domits1/Domits/issues/163) & [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
-* Mehedi - Blue. Developer. [Onboarding](https://github.com/domits1/Domits/issues/182), [Settings](https://github.com/domits1/Domits/issues/2793), [Guest Experience](https://github.com/orgs/domits1/projects/22/views/1) & [Operations Automation](https://github.com/domits1/Domits/issues/149).
+* Mehedi - Blue. Developer. [Enterprise Onboarding](https://github.com/domits1/Domits/issues/3288), [Settings](https://github.com/domits1/Domits/issues/2793), [Guest Experience](https://github.com/orgs/domits1/projects/22/views/1) & [Operations Automation](https://github.com/domits1/Domits/issues/149).
 * Puok - Blue. Developer. [Reviews ](https://github.com/orgs/domits1/projects/36), [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
 * Rakib - Blue. Developer & Product Management. [Guest Experience](https://github.com/orgs/domits1/projects/22/) & [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
 * Nishchal - Blue. Developer & Product Management. [Tasks](https://github.com/orgs/domits1/projects/26) & [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
