@@ -31,6 +31,7 @@ Team Engineering
 * Puok - Blue. Developer. [Reviews ](https://github.com/orgs/domits1/projects/36), [Enterprise](https://github.com/domits1/Domits/issues/3154)
 * Rakib - Blue. Developer & Product Management. [Guest Experience](https://github.com/orgs/domits1/projects/22/) & [Enterprise](https://github.com/domits1/Domits/issues/3154)
 * Nishchal - Blue. Developer & Product Management. [Tasks](https://github.com/orgs/domits1/projects/26) & [Enterprise](https://github.com/domits1/Domits/issues/3154)
+* Tufan - Red. Developer. [Connectivity Marketplace for integrations](https://github.com/orgs/domits1/projects/13) & [Enterprise](https://github.com/domits1/Domits/issues/3154)
 * Name - Developer. [AI Suite - Agentic Hospitality Workforce](https://github.com/orgs/domits1/projects/32), [Marketplace for integrations](https://github.com/domits1/Domits/issues/433), [Revenue](https://github.com/orgs/domits1/projects/14), [Automated Testing](https://github.com/domits1/Domits/issues/3186)
 
 Team Cybersecurity
