@@ -26,7 +26,7 @@ Team Engineering
 * Enes - Red. Developer. Scrum Master, Technical vision. [Distribution Channels](https://github.com/orgs/domits1/projects/9/views/1) & [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
 * Karim - Red. Developer. Technical vision. [Distribution Direct Bookings](https://github.com/orgs/domits1/projects/29/views/3) & [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
 * Tufan - Red. Developer. [Distribution Channels Siteminder](https://github.com/orgs/domits1/projects/9/views/1), [Connectivity Marketplace for integrations](https://github.com/orgs/domits1/projects/13) & [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
-* Nishchal - Red. Developer. [Tasks](https://github.com/orgs/domits1/projects/26), [Domits Distribution API](https://github.com/orgs/domits1/projects/9/views/1) & [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
+* Nishchal - Red. Developer. [Tasks](https://github.com/orgs/domits1/projects/26), [Domits OTA Connectivity](https://github.com/orgs/domits1/projects/2) & [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
 * Rakib - Red. Developer. [Guest Experience](https://github.com/orgs/domits1/projects/22/), [Domits OTA Distribution](https://github.com/orgs/domits1/projects/16/views/2) & [Domits OTA Connectivity](https://github.com/orgs/domits1/projects/2/views/4)
 * Achraf - Red. Developer. [Messaging](https://github.com/orgs/domits1/projects/25) & [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
 * Mounir - Red. Developer. [Finance Suite](https://github.com/domits1/Domits/issues/163) & [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
