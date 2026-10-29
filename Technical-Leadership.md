@@ -20,8 +20,40 @@ Current technical leadership that can ensure technical excellence, foster innova
 
 ---
 
+Dev talent pool from 02/2027
+-
+
+Team Engineering
+* - Name - CTO (Technical vision, Cross-functional Alignment, Leadership Development)
+* - Name - SysOps Admin
+* - Name - Technical Product Manager / Product Visionary
+* - Name - PMS Software Engineer (Fullstack Javascript Web/App, AWS, AI)
+* - Name - Distribution Software Engineer 
+* - Name - Connectivity Software Engineer 
+* - Name - Direct Bookings Software Engineer 
+* - Name - Financials Software Engineer 
+* - Name - Communications Software Engineer 
+* - Name - Enterprise Software Engineer 
+* - Name - Mobile APP Developer iOS/Android
+* - Name - UX/UI Designer / Experience Architect
+* - Name - Data Engineer
+* - Name - Sec Engineer
+* - Name - Cloud Engineer
+* - Name - AI/ML Engineer
+* - Name - DevOps Engineer
+* - Name - QA Testing Engineer
+* - Name - Customer Experience CX Specialist (AI, Automation, Tools)
+
+GTM
+* - Name - GTM System Builder
+* - Name - Performance Marketer
+* - Name - Sales Rep
+* - Name - Enterprise Account Executive
+* - Name - Partner and Alliance Manager
+
 Dev talent pool from 09/2026
 -
+
 Team Engineering
 * Ilan - [Technical Product Manager / Product Visionary](https://bookdomits.com/technical-product-manager-visionary/). [Backlogs, Roadmaps, Vision](https://github.com/orgs/domits1/projects?is_search=true&query=is%3Aopen?type=new&query=is:open%20sort:title-asc)
 * Enes - Red. Developer. Scrum Master, Technical vision. [Distribution Channels](https://github.com/orgs/domits1/projects/9/views/1) & [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
