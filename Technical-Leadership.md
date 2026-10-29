@@ -23,6 +23,7 @@ Current technical leadership that can ensure technical excellence, foster innova
 Dev talent pool from 09/2026
 -
 Team Engineering
+* Ilan - [Technical Product Manager / Product Visionary](https://bookdomits.com/technical-product-manager-visionary/). [Backlogs, Roadmaps, Vision](https://github.com/orgs/domits1/projects?is_search=true&query=is%3Aopen?type=new&query=is:open%20sort:title-asc)
 * Enes - Red. Developer. Scrum Master, Technical vision. [Distribution Channels](https://github.com/orgs/domits1/projects/9/views/1) & [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
 * Karim - Red. Developer. Technical vision. [Distribution Direct Bookings](https://github.com/orgs/domits1/projects/29/views/3) & [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
 * Tufan - Red. Developer. [Distribution Channels Siteminder](https://github.com/orgs/domits1/projects/9/views/1), [Connectivity Marketplace for integrations](https://github.com/orgs/domits1/projects/13) & [Enterprise](https://github.com/orgs/domits1/projects/38/views/1)
